@@ -74,6 +74,8 @@ Regardless of difficulty, we don't allow these games:
 - Games that don't meet our [quality guidelines](#quality-guidelines)
 - Digitally-distributed games without a developer-provided download option for the game
   - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc.), or hosted on a developer's website/similar.
+- Games that contain little to no content by themselves, and most (if not all) of its gameplay is outsourced to an external activity.
+  - As examples, this may take the form of a gamified sit up exercise game, a punching bag strength testing game, or a Rubik's cube game that connects to a smart cube. In all instances, the game acts as a 'wrapper' for the external activity, rather than inherently being a "video game" in and of itself.
 
 Games on Early Access are subject to some scrutiny. It'd be better if **their core gameplay loop is finished or abandoned**, otherwise they may be left on hold.
 
