@@ -85,7 +85,7 @@ For normal suggestion tickets, this subsection may not apply as strongly.
 
 In the context of suspicions of cheating, staff may mention that a cheat report is being processed if the subject matter comes up. However, they may not state any details on its proceedings or speculations on the possible outcome and consequences. The provided assurance that the matter is being handled shall serve as a justification that further discussion of the matter within channels moderated by staff may be prohibited.
 
-However, the mention of any cheat report having been submitted or being processed is prohibited. The anonymity of those who submit a cheat report is to be protected as much as reasonably possible.
+However, disclosing who submitted a cheat report, or any details of it, is prohibited. The anonymity of those who submit a cheat report is to be protected as much as reasonably possible.
 
 Additionally, those who submit a server report are also subjected to such anonymity if the situation deems so.
 
@@ -119,26 +119,26 @@ With the integration of the ticket system, cheat reports are to be submitted via
 
 The accuser is the person who opens the ticket and brings the subject into the table.
 
-If the accuser is a mod or category representative, they will not function as a mod or rep within the context of the processing of the report.
+If the accuser is a mod, they will not function as a mod within the context of the processing of the report.
 
 **2.2.2 Accused**
-The accused is the subject of the accusation and is incentivised to respond to it, once they are added to the conversation. Their participation, based on their preference, may either be in the form of being added to the thread or by having one mod or category rep act as a mediator between them and the thread.
+The accused is the subject of the accusation and is incentivised to respond to it, once they are added to the conversation. Their participation, based on their preference, may either be in the form of being added to the thread or by having one mod act as a mediator between them and the thread.
 
-If the accused is a moderator or a category representative, they will not serve as such within the processing of the report.
+If the accused is a moderator, they will not serve as such within the processing of the report.
 
-**2.2.3 Mods and category reps**
+**2.2.3 Mods**
 
-Mods and representatives of the relevant category serve to process the cheat report from start to finish while keeping the discourse clean. In the context of cheat reports, they have an equal say.
+Mods serve to process the cheat report from start to finish while keeping the discourse clean. In the context of cheat reports, they have an equal say.
 
-The participating mods or reps are initially decided by the accuser. However, the mods or reps may add additional staff members to process the report, if necessary.
+The participating mods are initially decided by the accuser. However, the mods may add additional staff members to process the report, if necessary.
 
 **2.2.4 Game experts**
 
-Additional experts on the relevant game(s) may be added to the thread to add more insight and dispel misinformation. These are added to the thread by the mods or reps. Accusers and accused may ask for them to be added.
+Additional experts on the relevant game(s) may be added to the thread to add more insight and dispel misinformation. These are added to the thread by the mods. Accusers and accused may ask for them to be added.
 
 **2.2.5 Mediator**
 
-If the accused decides against joining the thread, they may still participate in the discourse through a mediator. This mediator is a mod or rep who is tasked with communicating between the thread and the accused and present their points of view in an unmistakable manner.
+If the accused decides against joining the thread, they may still participate in the discourse through a mediator. This mediator is a mod who is tasked with communicating between the thread and the accused and present their points of view in an unmistakable manner.
 
 However, even the mediator has to adhere to the Codes of Conduct, meaning that they shall not share screen caps or quotations of messages without the agreement of all involved.
 
@@ -198,7 +198,7 @@ Unlike cheat reports, it’s not mandatory for a server report to be submitted v
 
 The accuser is the person who opens the ticket and brings the subject into the table.
 
-If the accuser is a mod or category rep, they will not function as a mod or rep within the context of the processing of the report.
+If the accuser is a mod, they will not function as a mod within the context of the processing of the report.
 
 Unlike with cheat reports, the accuser issuing a server report is allowed to ask for the thread to be deleted at any point during and after the processing of the report. If done so, the thread must be deleted. Furthermore, server reports as a whole do not have to be submitted in a ticket if the accuser feels it won’t work.
 
@@ -208,8 +208,7 @@ The accused is the subject of the accusation. Due to the potentially sensitive n
 
 **3.2.3 Mods**
 
-Mods serve to process the server report from start to finish while keeping the discourse clean. Category representatives usually do not get to see these kind of reports.
-
+Mods serve to process the server report from start to finish while keeping the discourse clean.
 Initially all the mod staff participates or gets a chance to see the ticket. However, the staff may add/remove additional members to process the report, if necessary.
 
 **3.2.4 Mediator**
@@ -250,7 +249,7 @@ Additionally, the thread will be archived if allowed.
 
 **3.4.4 Unmodding**
 
-Special subsection: if the staff deems the circumstances surrounding a staff-related accused critical enough to take action, the accused will be stripped of its mod or rep permissions in any component of the site, server or Steam channel, along with any other consequences.
+Special subsection: if the staff deems the circumstances surrounding a staff-related accused critical enough to take action, the accused will be stripped of its mod permissions in any component of the site, server or Steam channel, along with any other consequences.
 
 Additionally, the thread will be archived if allowed.
 
