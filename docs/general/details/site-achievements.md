@@ -12,7 +12,7 @@ A complete list of all site achievements can be found on the relevant game page 
 
 #### Categories of site achievements
 
-This page aims to document the site achievements as at 2025/12/22 (when this page last edited), and categorise them for ease of access.  
+This page aims to document the site achievements as at 22 December 2026 (when this page was last edited), and categorise them for ease of access.  
 
 These are split into the following categories of achievement:
 
@@ -57,12 +57,12 @@ At present there are 13 site achievements relating to interacting with the CE si
 
 ## Game completions
 
-At present there are 9 site achievements relating to completing games (obtaining all POs).
+At present there are 15 site achievements relating to completing games (obtaining all POs).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
 |![23eb08d0-11ab-4917-9c67-0851a5b9008c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/86e96cbfb4e05dcd9753b9885b3bb31cc373ad34.jpg){width=65px height=65px}| Challenge Sequence | Complete all primary objectives in a game worth 5 points, do the same for each increment of 5 up to and including 100. |
-|![497345b5-275b-4d65-973a-fd49321c4c55](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/b59aae0f5c1d05a2b6c59a9afd8ebf4c16441c5a.jpg){width=65px height=65px}| Female Empowerment | Complete all primary objectives in 15 different site listed games where the main character is a woman. |
+|![497345b5-275b-4d65-973a-fd49321c4c55](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/b59aae0f5c1d05a2b6c59a9afd8ebf4c16441c5a.jpg){width=65px height=65px}| Girl Boss | Complete all primary objectives in 15 different site listed games where the main character is a woman. |
 |![0bab7d97-e1e0-420c-84dc-11308604ba8d](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/2f730b40cfbc9e5570458a459e90eaf5dc7f46aa.jpg){width=65px height=65px}| Flash of Nostalgia | Complete all primary objectives in 10 different site listed games that were originally a flash game, or derived from one. |
 |![e3583024-a762-46c2-a0b5-92aa0a3df5e8](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/3f9849cb1b0e2d260be9251cd773330a3d162e10.jpg){width=65px height=65px}| Follow the Masses | Complete all primary objectives in 10 different games on CE that have been completed by 100 or more people. |
 |![261c44fb-7ce7-4257-9e56-bf1ef36f2fae](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/2b8f1a1aa9e2b0a62dd973b9b7252fff6f4cbca5.jpg){width=65px height=65px}| Immersive Difficulty | Complete all primary objectives in 5 separate site listed games that can only be completed in VR. |
@@ -72,11 +72,15 @@ At present there are 9 site achievements relating to completing games (obtaining
 |![01219982-d4fe-440f-8563-e629e79603d2](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/185c12f30061e62b12f5b1309707f6b50ceee21e.jpg){width=65px height=65px}| Steam Roller | Complete all Primary Objectives in 100 separate games on Steam. |
 |![c8102cd3-05b8-496f-b35b-c7e281dd6629](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/858dc235fe4c796ce2b6dc51186a568571bc0f39.jpg){width=65px height=65px}| This Pain is Free | Complete all primary objectives in 10 separate site listed games that cost no money on Steam. |
 |![b6ceac8f-8632-454d-8d4d-4ee6f5772a1d](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/dc45515992fa76bde881419333ae07842038202c.jpg){width=65px height=65px}| Zookeeper | Complete all primary objectives in 15 different site listed games where the main character is a non-human animal. |
+|![7fe3d368-cc9c-482b-b447-446dbb19efed](https://shared.steamstatic.com/community_assets/images/apps/1466860/be6b32ebe789165f3a5990978c6aace12f8bd945.jpg){width=65px height=65px}| Challenge Lexicographer | Complete all primary objectives in a site-listed Tier 4 (or higher) game that you recommended for addition. |
+|![ebc2cd3d-ab2b-4d11-a7a7-c6b9d4529c23](https://shared.steamstatic.com/community_assets/images/apps/1466860/5cba2118e0c7a011b8d4fc085d105ed87ce1b278.jpg){width=65px height=65px}| Game Journalist | Complete all primary objectives in 15 different site-listed games that you recommended for addition. |
+|![c1685c84-1e80-4618-9497-93b4e69ee451](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| For the Love of the Game | Complete all primary and secondary objectives in a T3 or lower game with a median completion time of greater than 100 hours. |
+|![e738e76a-28d0-4dc5-854f-baea2ad5457b](https://cdn.steamstatic.com/steamcommunity/public/images/apps/1466860/14a4b712fdd93a1eefad60a39d10bee537862f6e.jpg){width=65px height=65px}| Point-and-Click Proficiency | Complete all primary objectives in 10 different site listed games with the "Mouse Focused" informational tag. |
 
 
 ## Objectives-based
 
-At present there are 11 site achievements relating to completing objectives (but not necessarily completing games).
+At present there are 12 site achievements relating to completing objectives (but not necessarily completing games).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -87,8 +91,11 @@ At present there are 11 site achievements relating to completing objectives (but
 |![9d1e39a8-c9f9-47a5-a22c-8eb69dbbf4fa](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/155f9cb49ad9b12e9ea4d69fb49f5115b58d58e3.jpg){width=65px height=65px}| Free Advertising | Complete at least one primary objective in a game from each background video loop on the front page of CE. |
 |![4da3521a-2fb6-4bc5-b012-fd489995feac](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/d4b2e5fed982de8528491412d87878f97c976e73.jpg){width=65px height=65px}| Objectively Cracked | Complete 100 or more objectives worth 10 or more points. |
 |![57a7bbbf-faf7-4c6c-9fd5-b37321d0aed3](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/df8bcb1d1529a3ed823621b47003fc0155a42e8e.jpg){width=65px height=65px}| Puzzle Grandmaster | Complete 10 separate objectives from the "Puzzle Games" list. |
-|![e9421910-c617-4625-ab6c-98b6997c5954](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/31404cbfdbb5983f3596637f74fd6bac194181d5.jpg){width=65px height=65px}| Tag Team | Obtain 5 Primary Objectives on the site in which completion requires or strongly implies the assistance of another player. |
-|![e43ef5a7-6168-4748-b1fc-268b02ca8ec1](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/6a43db62184e72810d9e422fea2546f8cb1a7aa7.jpg){width=65px height=65px}| This is to Go Even Further Beyond | Obtain 400 points or more from a single game.  |
+|![e9421910-c617-4625-ab6c-98b6997c5954](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/31404cbfdbb5983f3596637f74fd6bac194181d5.jpg){width=65px height=65px}| Tag Team | Obtain 5 Primary Objectives on the site, across at least 3 games, in which completion requires or strongly implies the assistance of another player. |
+|![e43ef5a7-6168-4748-b1fc-268b02ca8ec1](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/6a43db62184e72810d9e422fea2546f8cb1a7aa7.jpg){width=65px height=65px}| Pushing the Limit | Obtain 400 points or more from a single game. |
+|![a28d917e-24ed-405a-bf31-dd6c9a7c9611](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| SO Cool | Earn enough Secondary Objectives to overflow to a second line on your profile (15 total). |
+|![2ada69ee-b679-455f-8fb3-5b769dc947ab](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| Sweet 16 | Using any combination of filters, complete at least 1 PO in each of the 16 games shown on the games list. |
+|![018770e5-75f4-4bec-85db-731193702399](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| Why Not Both? | Obtain at least 1 Primary Objective from 5 games of DIFFERENT category combinations. |
 
 
 
@@ -178,5 +185,49 @@ At present there are 8 site achievements relating to CE Rating.
 |![a55f85be-9f3f-41ca-9599-704dce6c853f](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/0e5b489000f11bcbe8658f8c62c27852460387be.jpg){width=65px height=65px}| Savant of Diversity | Obtain a CR of 1000 or more in Arcade games. |
 |![592a2696-3d95-48b6-9718-9788652909f9](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/1de07b7c3740bd60421272c9b9779fe9e164b669.jpg){width=65px height=65px}| True Last Boss | Obtain a CR of 1000 or more in Bullet Hell games. |
 |![8aa7a255-0480-4003-a060-8440c66cce45](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/4760dbe9940b3cfff83ded39455cae560982f611.jpg){width=65px height=65px}| Weapon of Mass Destruction | Obtain a CR of 1000 or more in Action games. |
-|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1500 or more in a single category. |
+|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1500 or more in a single category. Exceptions exist for Strategy (1100+) and Action (1000+), due to available high-valued games. |
 |![dc5e3598-bb08-46a1-9d6c-fbdc02797496](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/62d1323f74770e4bceaa2023df1aa345b1cb2046.jpg){width=65px height=65px}| Off the Charts | Obtain an overall CR of 5000 or more. |
+
+
+## Genre
+
+At present there are 36 site achievements relating to [genre tags](/general/details/tags#genre-tags). Each requires earning 250 points across at least 10 games in the named genre.
+
+| Name | Genre |
+| :-- | :-- |
+| Adventurer | Action-Adventure |
+| Aiming Low, Shooting High | Vertical Shoot 'Em Up |
+| Arena Champion | Arena Shooter |
+| Brawler | Beat 'Em Up |
+| Darkest Soul | Souls-like |
+| Deep Thinker | Puzzle |
+| Environmentally Aware | Puzzle Platformer |
+| Fearless | Horror |
+| Final Boss | Boss Rush |
+| Hack Slinging Slasher | Hack & Slash |
+| Heart of the Cards | Deck-Builder |
+| Juggle Act | Multitasking |
+| Jumpman | 2D Platformer |
+| Kusogod | Awkward Movement |
+| Metroidvaniac | Metroidvania |
+| Mini-Gamer | Mini-games |
+| Mountain Climber | Foddian |
+| Olympian | Sports |
+| Perpetual Motion Machine | Autorunner |
+| Persistent Reincarnator | Rogue-like |
+| Polyglot | Miscellaneous |
+| Quick Thinker | (Arcade/Action) Puzzler |
+| Run 'n Gunner | Run & Gun |
+| Score Attacker | Score Attack |
+| Sharpshooter | First Person Shooter |
+| Sideways Shooter | Horizontal Shoot 'Em Up |
+| Spatial Navigator | 3D Platformer |
+| Sticking Around | Twin Stick |
+| Stomper | Action-Platformer |
+| Swinger | Grappler |
+| Symphony Master | Rhythm |
+| Table Turner | Turn-Based |
+| Top Gear | Racing |
+| Traceur | First Person Movement |
+| Ultra Instinct | Reflex/Reaction |
+| Well Rounded | Marble |
