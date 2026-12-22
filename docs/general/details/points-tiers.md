@@ -89,6 +89,6 @@ The hours listed above are not rules but rather general guidelines and averages.
 Hours here are defined as *the amount of time spent specifically working towards the challenging aspects of the game*; the elements associated with casual playthroughs, idling, grinds, or other non-challenge related content are only partially considered, depending on how they expose you to the core mechanics and/or committing the game to memory. The average times are also typically only considered for group members, or those who engage with challenging content often. 
 
 
-It is worth noting that Tier 6 and Tier 7 games have a scalar penalty applied to them where the amount of points that can be earned slowly decreases the higher an amount of hours is required. This is to balance their leaderboards impact (both points, and CR) with games in lower tiers.
+It is worth noting that Tier 6 and Tier 7 games have a scalar penalty applied to them: the points available decrease gradually as the hours required increase. This is to balance their leaderboard impact (both points and CR) with games in lower tiers.
 
 

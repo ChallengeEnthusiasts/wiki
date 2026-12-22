@@ -11,7 +11,7 @@ The moniker 'casino' comes from a game, or list of games, being randomly rolled 
 There is no gambling of real world currency involved, but there is a notional ```Casino Score``` (**CS**) which can be earned through completing rolls.  
 For many rolls, there is a CS cost associated with non-completion (in the case of timed rolls), or with re-rolling (in the case of rolls without time limits). 
 
-A user's first completion of each of which awards a corresponding [Site Achievement](/general/details/site-achievements).  
+A user's first completion of each roll awards a corresponding [Site Achievement](/general/details/site-achievements).  
 A user may also choose to undertake a given roll multiple times, to increase their CS (or for the fun of it!).
 
 Details on how to access the casino rolls are [set out in full at the end](/general/details/casino#accessing-casino-rolls).

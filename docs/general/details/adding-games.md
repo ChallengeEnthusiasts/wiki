@@ -52,14 +52,14 @@ You just have to list the achievements or in-game feats the game has, which woul
 
 ## Game additions
 
-This is the basis from the site is built upon.
+This is the basis upon which the site is built.
 
 A game is a candidate for being added as long as the game presents enough challenge to meet at least the [Tier 1](/general/details/points-tiers#tier-1) threshold.
 
 Include the [tier](/general/details/points-tiers#tiers), [category](/general/details/categories), and point estimate for the game along with the suggested objectives and which achievements / in game feats should be included. Optionally, you're free to include a suggested name and icon along with each objective.
 
 ### Details to consider
-- You must have completed ALL or AT LEAST ONE relevant challenge/objective in the game for your suggestion to be valid. This is meant both as a confirmation that you know about the game and its value, and because otherwise it's no different than suggesting it for potentials.
+- You must have completed at least one relevant challenge/objective in the game for your suggestion to be valid. This is meant both as a confirmation that you know about the game and its value, and because otherwise it's no different than suggesting it for potentials.
 - Check that the game isn't in the rejected list ([Rejection list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=664460343)). If it is, then check its rejection date and the reason. If you're confident that the circumstances have changed or it's been wrongly classified, you may proceed.
 
 ### Games that WILL be rejected
@@ -100,13 +100,13 @@ The general rules still apply: talking about point values in any non-speculative
 
 ## Removals
 
-A removal is a term used to put a game into our [Rejection list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=664460343). It can be done for potential games, or for any random games you can find on Steam/RA. It's more commonly used to paramount for removing games from our site, though.
+A removal is a term used to put a game into our [Rejection list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=664460343). It can be done for potential games, or for any random games you can find on Steam/RA. It is more commonly used for removing games from the site, though.
 
 Removals sound scary. They're certainly not a positive thing to bring up in any case. And in the case of site removals, they're rather rare so it has to be justified.
 
 There are various reasons to call for a site removal:
 - The game has gone through a massive overhaul, and none of the available challenges are worth a minimum anymore.
-- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations.html#tier-1-leniency) depending on the case).
+- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations#tier-1-leniency) depending on the case).
 - The game is extremely inconsistent for no reason and/or suffers from serious quality issues (random consistent crashes, extreme jank).
 - The game is directly not playable anymore (do not confuse with delisted games, which are a separate matter).
 

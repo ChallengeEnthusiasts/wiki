@@ -9,7 +9,7 @@ For each game on the CE website, a minimum of one tag should be found on the gam
 
 ## Interacting with tags
 
-On the main games page, it is expected that the user will be able to apply filters to games, similar to how games can be filtered by [Tier](/general/details/points-tiers#tiers) or [Category](/general/details/categories).
+On the main games page, you can filter games by tag, in the same way as games can be filtered by [Tier](/general/details/points-tiers#tiers) or [Category](/general/details/categories).
 
 This may be used to help identify:
 - a particular subset of games in a given category (e.g. Foddian games within the Platformer category)

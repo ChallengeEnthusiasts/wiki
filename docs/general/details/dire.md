@@ -91,7 +91,7 @@ The end of each level has a 'CEO time' shown - beating it has no in-game, nor St
 
 
 #### What isn't developer encouragement?
-Where a challenge is implied or referenced by a character within the game (irrespective of whether that implication or reference is made in-character [e.g. boasting/gloating], tongue-in-cheek, portrayed as a joke, or made in passing), and where the developer does not provide a reward/recognition for accomplishing the challenge.
+A challenge that is merely implied or referenced by a character in the game is not developer encouragement, whether the reference is made in-character (e.g. boasting or gloating), tongue-in-cheek, as a joke or in passing, provided the developer offers no reward or recognition for accomplishing it.
 
 
 #### Examples include:

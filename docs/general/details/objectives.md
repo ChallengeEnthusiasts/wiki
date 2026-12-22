@@ -5,11 +5,11 @@ description: Definition of objectives and all their possible types and reasoning
 
 # Objectives
 
-Objectives usually consist of one or several challenges grouped together under a game. Completing its requirements will award you the objective if you both can prove it and own the game.
+Objectives usually consist of one or several challenges grouped together under a game. You are awarded an objective once you complete its requirements, provided you own the game and can prove it.
 
 We follow the [**DIRE** framework](/general/details/dire), which stands for "<u>**D**</u>eveloper <u>**I**</u>ntended, <u>**R**</u>ecognised, or <u>**E**</u>ncouraged" - this is the overarching criteria for an objective to be point-valued on the site.
 
-Objectives in games tend to be ordered top-to-bottom, with the intended progression meant to be starting from the bottom and climbing up.  
+On a game's page, objectives are usually listed in the expected order of progression, with the objective typically first-obtained at the bottom. This ordering reflects the [CE Mountain](/general/details/ce_mountain) motif, where you climb to the top.  
 In some rare cases, objectives may be grouped according to modes, but the objectives inside these modes will be sorted as previously described.
 
 [[toc]]
@@ -197,7 +197,7 @@ In all cases, the SO may be paired with difficulty (typically, the highest diffi
 
 ## Community Objectives (COs)
 
-COs are objectives that would be recognised on the site if they hypothetically fell within the DIRE framework, and are not otherwise PO or SO. You can imagine this as the community recognising a challenge rather than the developer. Otherwise, these still follow some of the same rules as other objective types.
+COs are challenges recognised by the community rather than the developer. They fall outside the DIRE framework, so they are neither POs nor SOs and award no points, but they still follow some of the same rules as other objective types.
 
 Examples:
 - ✅ Community recognised milestones, such as a sub-30 minute Celeste speedrun, or 1100 in [Devil Daggers](https://cedb.me/game/f572d3dd-20b2-4ef2-9dfb-067201c408fd).

@@ -24,7 +24,7 @@ Retro bounties [can be found on this Google sheet document](https://docs.google.
 
 ### Retro and Unlisted bounties
 
-Bounties listed under the "Potentials" tab of the Retro sheet may increment in value over time, however any game on the sheet listed as a "-1" or "0" will grant 1 point for confirming (by playing) that it has no [PO or SO](/general/details/objectives) capable challenges, and moving the status to "-2".
+Retro bounties (listed under the "Potentials" tab of the Retro sheet) may increase in value over time. Games listed with a value of "-1" or "0" are worth 1 point if you confirm, by playing, that they have no [PO or SO](/general/details/objectives) capable challenges; the game's status is then changed to "-2".
 
 If you add a game to the site and it's not on any list, you may earn 1 bounty point as long as you link to your thread in ```#the-saloon```.
 

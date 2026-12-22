@@ -9,9 +9,9 @@ This is a leaderboard-specific weighted point system which gives greater weight 
 
 The formula for CR works as follows: 
 
-```Σ(0, n): (0.9 ^ n) * min{V,1000}``` 
+```CR = Σ (0.9^i × min(V_i, 1000))``` 
 
-where **n** is the ordering of your games by value (your highest game is considered the 0th highest, and no penalty is applied), and **V** is the value of the game.
+where your games are sorted by value from highest to lowest, **i** is a game's position in that order (starting at 0 for your highest-value game, which receives no penalty), and **V_i** is the value of that game.
 
 The maximum amount a game can contribute to the CR calculation is 1000, and any game worth more than 1,000 points will be assumed to be worth 1,000 points for the purpose of calculating CR.
 

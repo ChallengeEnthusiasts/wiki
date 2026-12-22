@@ -18,7 +18,7 @@ The Challenge Enthusiasts staff is split between a few select roles that handle 
 
 [[toc]]
 
-A line between a list separates active members from former members in a role.
+A horizontal line within a list separates current members of a role from former members.
 
 Dates represent the period in which the member had that role. If a member is listed in the "former" category, they may have either been promoted, demoted or retired.
 
@@ -245,7 +245,7 @@ Community representatives, colloquially called "reps", were divided by category.
 
 
 ## Retired Staff
-The dates here determine their full time of roleship. These members have no leadership roles anymore.
+The dates here show each person's full time in staff roles. These members have no leadership roles anymore.
 
 - [Chebyshevrolet](https://cedb.me/user/0f00b344-3ccf-4941-a974-0f2ddeade40e) (February 2020 - March 2022?)
 - [Shiny](https://cedb.me/user/371b35d4-bec4-4844-b13a-2a4c215fbaa7) (March 2021 - April 2022)
