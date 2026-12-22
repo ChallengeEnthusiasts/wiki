@@ -2,6 +2,8 @@
 prev:
     text: Other Considerations
     link: /general/details/other-considerations
+    text: Other Considerations
+    link: /general/details/other-considerations
 
 next:
     text: An introduction to our server bots
