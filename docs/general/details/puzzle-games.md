@@ -5,9 +5,9 @@ description: Encouraging games that fit in our ambition but can't be given point
 
 # Puzzle Games
 
-Puzzle games by their very nature of being static and wholly guideable are not suited for being on the site; every user's ability to open a guide and successfully complete the game does not represent a 'challenge', and therefore cannot be recognised with [points](/general/details/points-tiers).
+Puzzle games by their very nature of being static and wholly guidable are not suited for being on the site; every user's ability to open a guide and successfully complete the game does not represent a 'challenge', and therefore cannot be recognised with [points](/general/details/points-tiers).
 
-CE does, however, recognise that engaging with puzzle games the way they were designed (that is, without using a guide) can be an exceptionally challenging experience. As such, we wanted to ensure there a way to recognise these games on the site.
+CE does, however, recognise that engaging with puzzle games the way they were designed (that is, without using a guide) can be an exceptionally challenging experience. As such, we wanted to ensure there is a way to recognise these games on the site.
 
 ## The Puzzle Games site entry
 
@@ -16,7 +16,7 @@ The place where puzzle games are acknowledged on the site is in the entry:
 
 This page serves as a list of puzzle games on Steam curated by CE. Each game listed will require you to either complete all/specific achievements in the game, or complete all in-game puzzles offered.
 
-The difficulty of these games are ranked on a three-tier system, which is voted on by Discord participants:
+The difficulty of these games is ranked on a three-tier system, which is voted on by Discord participants:
 - Moderate (🟨)
 - Challenging (🟥)
 - Extreme (⬛)

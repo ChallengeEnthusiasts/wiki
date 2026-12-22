@@ -127,7 +127,7 @@ In the context of objective types, the R0 process relates to seeking a re-catego
 This may be from 'CO to SO', 'PO to CO' etc.
 
 The process by which this would be undertaken is as follows:
-- A member of at least A rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+- A member of A rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
   - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
   - Once created, the Admins and the QA Team will be tagged into the thread.
 - A list of members eligible to vote will be established. An eligible member is one who:
@@ -139,7 +139,7 @@ The process by which this would be undertaken is as follows:
   - The answer and rationale of each person will be shared with the other Admins, and/or the QA Team if deemed relevant, for verification.
 
 Once the poll has concluded, the override may take place if:
-- the poll receives a super majority (75%+) of support in favour of the override; **AND**
+- the poll receives a supermajority (75%+) of support in favour of the override; **AND**
 - at least half of the QA Team at the time of the vote agree; **AND**
 - at least one Admin agrees.
 

@@ -172,7 +172,7 @@ Please ping ```@folkius``` in ```#casino``` with your list of six games (see bel
 
 ## Co-op rolls
 
-A list of the available co-operative rolls, their criteria, and the casino score bonus/cost are set out below. 
+A list of the available co-operative rolls, their criteria, and the casino score bonuses/costs are set out below. 
 
 ### Soul Mates
 
@@ -218,7 +218,7 @@ The two participants may choose how to split the games between them. Eg:
 Player A could complete 1 game and Player B completes 3 games.  
 Player A could complete all 4 games.
 
-Player A and B cannot split the objectives within a single game, however; all POs in a given game much be completed by a single person.
+Player A and B cannot split the objectives within a single game, however; all POs in a given game must be completed by a single person.
 :::
 
 -----
@@ -254,7 +254,7 @@ You may have up to 5 concurrent Destiny Alignment rolls, with different partners
 
 The [CE Assistant Bot](/general/ce-bots#casino-rolls) is the way to access these Casino rolls, within the ```#casino``` channel of the CE Discord.
 
-Using the ```/solo-roll``` command, a user can select from any of the below-listed solo rolls.
+Using the ```/solo-roll``` command, a user can select from any of the above-listed solo rolls.
 
 ![Solo1](/casino/casino01.png)
 

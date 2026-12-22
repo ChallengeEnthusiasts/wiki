@@ -5,7 +5,7 @@ description: Definition of objectives and all their possible types and reasoning
 
 # Objectives
 
-Objectives usually consist in one or several challenges grouped together under a game. Completing its requirements will award you the objective if you both can prove it and own the game.
+Objectives usually consist of one or several challenges grouped together under a game. Completing its requirements will award you the objective if you both can prove it and own the game.
 
 We follow the [**DIRE** framework](/general/details/dire), which stands for "<u>**D**</u>eveloper <u>**I**</u>ntended, <u>**R**</u>ecognised, or <u>**E**</u>ncouraged" - this is the overarching criteria for an objective to be point-valued on the site.
 
@@ -18,9 +18,9 @@ In some rare cases, objectives may be grouped according to modes, but the object
 Challenges presented by the developer of a game in an unambiguous manner, aligning with the [DIRE framework](/general/details/dire). Typically in forms associated with primary gameplay progression.
 
 Examples of POs include:
-- Steam achievements, Playstation Trophies, XBOX Achievements. Any achievement that was published by the developer of the game.
+- Steam achievements, PlayStation Trophies, Xbox Achievements. Any achievement that was published by the developer of the game.
 - Completing difficulties and modes (that terminate).
-- Assigned unambiguous thresholds of competency (grades, medals, ranks, badges). May be paired with difficulties and modes. For example, two modes, - Campaign and Boss Rush, both have Normal and Hard difficulties, the player is awarded a grade based on performance from D-A, A ranks would be PO in both modes on Hard. These do not need to be permanent.
+- Assigned unambiguous thresholds of competency (grades, medals, ranks, badges). May be paired with difficulties and modes. For example, two modes (Campaign and Boss Rush) both have Normal and Hard difficulties, the player is awarded a grade based on performance from D-A, A ranks would be PO in both modes on Hard. These do not need to be permanent.
 - Readily accessed physical content that is not deeply hidden or obscure. Bonus levels.
 - Tracked collectables (the collectables must be permanent, a mode that terminates itself under criteria other than intentional manual deletion are exempt).
 - Completing a 1CC (1 credit clear) if doing so is displayed somewhere permanently as having been completed. In some cases it may be ambiguous enough to be SO, even with permanent recognition.
@@ -78,7 +78,7 @@ Important definitions for this SO consideration:
   - a kill screen that can, unambiguously, not be proceeded beyond at the end of developer-designed content (e.g. a wall of impassable explosives)
 
 Points of ambiguity that cannot be automatically-accepted as an SO:
-- If there is a a point where the level's design acts as a 'forced kill screen' through increasingly challenging developer-designed obstacles that eventually become physically impossible to overcome within the game.
+- If there is a point where the level's design acts as a 'forced kill screen' through increasingly challenging developer-designed obstacles that eventually become physically impossible to overcome within the game.
   - Given the ambiguity of where a defined "kill screen" threshold might be, these circumstances would require case-by-case consideration as to SO eligibility.
 
 
@@ -174,12 +174,11 @@ For example, if you initiate "Normal" and "Hard" difficulty by selecting them at
 Any challenges normally paired with difficulties that are defined as PO (earning ranks, collectibles, boss rush etc.) for SO-based difficulties are themselves also fair game for SO.
 
 A notable example would be [Rabi-Ribi](https://cedb.me/game/f349949e-5606-48c8-b9a0-12a78d9ed71f), which has several hidden difficulties - a PO for beating Boss Rush on the highest normally-selectable difficulty is also present as an SO for each of the (harder) hidden difficulties.
-**Completing <u>all Primary Objectives</u> in a game is the basis for completion.** This also requires all 0-point primary objectives (whether uncleared or unvalued) if they exist.
 
 ### One credit clear (1CC)
 Completing a game in a single life/credit is not of-itself a means for a 1CC objective to be eligible beyond a Community Objective.
 
-For a 1CC objective's eligibility as an SO, then one of the following criteria needs to be met:
+For a 1CC objective's eligibility as an SO, one of the following criteria needs to be met:
 - If failing would result in some penalty, such as:
   - Score being reset
   - Being locked out of an alternate route
@@ -207,7 +206,7 @@ Examples:
 - ✅ Self-imposed challenges, such as obtaining all collectibles during a YOLO.
 - ✅ Mode/Modifier combinations that don't fall under DIRE or are not otherwise PO/SO ([Hades](https://cedb.me/game/847d86f5-65c6-4f68-b5a7-ed0c8de895f4) 64 Heat).
 - ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5 point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
-- ✅ Beating a static developer time that is not recognised in-game or a well known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
+- ✅ Beating a static developer time that is not recognised in-game or a well-known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
 - ✅ Obtaining all RetroAchievements, as these typically include content that is not recognised by the original developers.
 - ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognised)
 - ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (eg: [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
@@ -260,4 +259,4 @@ If it helps, it's a challenging set of considerations even for more seasoned CE 
 Back when we had either POs or COs, there were several hypothetical situations that would tread a fine line between what could be a PO or CO (absent the 'SO' category existing). The result was potentially a (more) arbitrary choice.
 Including SOs on the list means that not only these obtuse situations (colloquially called "tomatoes" :tomato:) can be solved without much issue, but that we can actually have a much more solid definition for what we consider the main focus of a game (the POs).
 
-Look at it in another way: nothing has been demoted from what would have been a PO originally to a CO. If anything, there are a few stuff that originally were COs that can now be included as SOs.
+Look at it in another way: nothing has been demoted from what would have been a PO originally to a CO. If anything, there are a few things that originally were COs that can now be included as SOs.

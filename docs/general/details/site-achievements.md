@@ -30,7 +30,7 @@ To be eligible for these achievements, please follow the below instructions:
 
 3. Launch "A CHALLENGE" for a few minutes so it shows in your 'recently played' games list on your Steam profile.
 
-4. Update your CE profile - the site should should then associate your the page with your CE profile.
+4. Update your CE profile - the site should then associate that page with your CE profile.
 
 
 
@@ -45,8 +45,8 @@ At present there are 13 site achievements relating to interacting with the CE si
 |![07df85d0-d166-4b96-95e7-5af2f97c2123](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/1a053cd1cfc43523ee9c7843f61c747a73c3fa99.jpg){width=65px height=65px}| Appraised for Days | Obtain "P" Rank. |
 |![66de7445-efa8-40c8-8945-bc87c1022532](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/c354c9b88a130be1d0934fab624f085aeea3d915.jpg){width=65px height=65px}| Behind the Scenes (Retiring -> Award) | Give feedback in an official poll or feedback form. |
 |![a5b7deef-a34c-43ba-bebb-0f8164b29b73](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/7d500bc24063b45a4023e8bc877f73cc702247a6.jpg){width=65px height=65px}| Chase the Rainbow | Obtain a role of every colour (see verification requirements for specific required colors). |
-|![5b225cd8-3148-4168-a885-ec437008b933](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8c8e0d5a5a98a4d91e74129dc263b57a3e4fa33a.jpg){width=65px height=65px}| Happy Anniversary | Be a continuous member of the discord for over a year. |
-|![3227393c-ca6d-4683-bf9f-cae5d15ced54](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6b5497b8f1c5b3cc5ddfdbb5abd73e8f7623f54a.jpg){width=65px height=65px}| Insert Tired Old Meme Here | Send over 9000 total messages in the discord. |
+|![5b225cd8-3148-4168-a885-ec437008b933](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8c8e0d5a5a98a4d91e74129dc263b57a3e4fa33a.jpg){width=65px height=65px}| Happy Anniversary | Be a continuous member of the Discord server for over a year. |
+|![3227393c-ca6d-4683-bf9f-cae5d15ced54](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6b5497b8f1c5b3cc5ddfdbb5abd73e8f7623f54a.jpg){width=65px height=65px}| Insert Tired Old Meme Here | Send over 9000 total messages in the Discord server. |
 |![dca000ee-39b7-4cfe-a7ca-c7205dc47e8a](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8fcc324a6b4c3f0383f1a3737353e9dff11f941d.jpg){width=65px height=65px}| Supporter (Retiring -> Award) | Have one of the Patreon Supporter roles or the Nitro Booster role. |
 |![f0970569-68bb-4f8f-8142-c5cb8d32a958](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/a33966b1aa06c1ff9c62c22dffc8413f589dafa6.jpg){width=65px height=65px}| Trivia Master | Obtain 1000 or more points from the CE Objective Quiz bot. |
 |![5fe47b6f-79c4-4471-aef1-6d6b28939089](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/416623ff9cd63202c5b685c12a923330ecef9601.jpg){width=65px height=65px}| Veteran | Be a member of the discord for over 3 years. |

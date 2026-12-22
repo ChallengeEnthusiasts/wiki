@@ -39,7 +39,7 @@ description: Steps to register and start chasing challenges.
 ## RetroAchievements linkage
 To add a [RetroAchievements (RA)](https://retroachievements.org/) profile to your CE profile, browse to "Settings" in your profile dropdown (top-right of the CE website).
 
-There is a field where you can enter the your RA account's username; once entered, click the "Verify" button.
+There is a field where you can enter your RA account's username; once entered, click the "Verify" button.
 
 A verification popup message will appear, requesting you enter a specific string of characters to your RA profile's 'motto'.
 ![RA verification Part One](/pages/RA_verification.png)

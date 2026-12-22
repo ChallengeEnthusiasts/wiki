@@ -15,7 +15,7 @@ Imagine climbing a mountain is worth 100 points. There are two checkpoints befor
 
 Typically when games are valued, it's common for "the entire trip" to be valued at once, and then the total value is divided up amongst the checkpoints.  
 There are also cases where you hike to the first checkpoint, and consider it to be a trek worth 40 points, and then when you reach the top you are confident the total journey was 100 points, but you gained some perspective along the way that changed your mind about the difficulty of an earlier checkpoint.  
-You maybe saw a different path you could have taken that would have made it easier, or some other realisation about the perceived difficulty of the hikes to checkpoints at the time.
+Maybe you saw a different path you could have taken that would have made it easier, or some other realisation about the perceived difficulty of the hikes to checkpoints at the time.
 
 If every game is its own mountain, each one may have several checkpoints en route to the top; some will have no checkpoints, and only the summit.  
 + Some mountains are summitted and valued, and then given checkpoints years afterwards.  
@@ -66,7 +66,7 @@ So from a CE perspective, the flat road hike would not receive a (greater than 0
 A mountain may have an odd shape, such as the following:
 ![Mountain 03](/valuing/value_mtn03.png)
 
-The base of the mountain is at the end of a long and casual walk on a signposted trail. While it make take some time to get to the base of th emountain, the walk to that point isn't challenging, and wouldn't be given a value/checkpoint.
+The base of the mountain is at the end of a long and casual walk on a signposted trail. While it may take some time to get to the base of the mountain, the walk to that point isn't challenging, and wouldn't be given a value/checkpoint.
 
 The first checkpoints still only exist once the mountain becomes steep.
 
@@ -143,4 +143,4 @@ You may choose to visualise these checkpoints using the 'difficulty x effort' an
 2. A difficulty of 10 and an effort of 9 (a notional 'CE value' of ```90```)
 3. A difficulty of 7 and an effort of 7 (a notional 'CE value' of ```49```)
 
-Whilst the relativity of this hypothetical allocation of difficulty and effort don't align perfectly to the relativity of objective points, they provide an indication of how the objectives' relative values might be determined.  
+Whilst the relativity of this hypothetical allocation of difficulty and effort doesn't align perfectly to the relativity of objective points, they provide an indication of how the objectives' relative values might be determined.  

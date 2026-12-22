@@ -31,7 +31,7 @@ These titles / roles are awarded based on total points earned.
 | C Rank | 250+ total points | Green |
 | B Rank | 500+ total points | Blue |
 | A Rank | 1,000+ total points | Purple |
-| S Rank | 2,500 total points | Orange |
+| S Rank | 2,500+ total points | Orange |
 | SS Rank | 5,000+ total points | Yellow |
 | SSS Rank | 7,500+ total points | Red |
 | EX Rank | 10,000+ total points | Black |
@@ -120,7 +120,7 @@ The category-specific titles/roles are awarded based on total earned points, irr
 | Strategy Master | 1000+ points in Strategy games | Red |
 | Strategy Grandmaster | 2000+ points in Strategy games | Black |
 
-It is possible to have an 'Expert' role without having fully cleared any individual game (eg: points from lower-POs in T5+ games)
+It is possible to have an 'Expert' role without having fully cleared any individual game (eg: points from lower-POs in T5+ games).
 
 ::: warning Role hierarchy
 Within each category, higher threshold roles/titles will replace the one below it once achieved.  
@@ -187,7 +187,7 @@ A user <u>does not need to have earned all SOs</u> to be eligible for a higher t
 
 For example, at the time of writing, [Rabi-Ribi](https://cedb.me/game/f349949e-5606-48c8-b9a0-12a78d9ed71f) has POs worth 100 points, and secondary objectives collectively worth over 300 points, bringing the game to over 400 total. Depending on the SOs earned, the 'Bunny Lover' role could be earned as an Orange, Yellow or Black title.
 
-These SO-dependant titles/roles will only be available on the site once implemented, rather than as a Discord role (due to role space limitations in the server).
+These SO-dependent titles/roles will only be available on the site once implemented, rather than as a Discord role (due to role space limitations in the server).
 :::
 
 
@@ -367,13 +367,13 @@ In addition, the following Discord-only roles are available to be 'purchased' us
 
 | Role | Description | Colour |
 | :----------- | :---- | :---- |
-| Abyss | Purchaseable for 25 bounty points | Some kind of dark blue |
-| Aquamarine | Purchaseable for 25 bounty points | Some kind of light blue |
-| Blood | Purchaseable for 25 bounty points | Some kind of dark red |
-| Cotton Candy | Purchaseable for 25 bounty points | Some kind of pink |
-| Forest | Purchaseable for 25 bounty points | Some kind of dark green |
-| Ice | Purchaseable for 25 bounty points | Some kind of other blue |
-| Nuclear | Purchaseable for 25 bounty points | Some kind of fluoro green |
+| Abyss | Purchasable for 25 bounty points | Some kind of dark blue |
+| Aquamarine | Purchasable for 25 bounty points | Some kind of light blue |
+| Blood | Purchasable for 25 bounty points | Some kind of dark red |
+| Cotton Candy | Purchasable for 25 bounty points | Some kind of pink |
+| Forest | Purchasable for 25 bounty points | Some kind of dark green |
+| Ice | Purchasable for 25 bounty points | Some kind of other blue |
+| Nuclear | Purchasable for 25 bounty points | Some kind of fluoro green |
 
 
 

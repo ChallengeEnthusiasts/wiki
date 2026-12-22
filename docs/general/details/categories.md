@@ -28,7 +28,7 @@ It is important to note that the following do not constitute Action attributes, 
   - Shoot 'em Up games - Destroying enemies is a standard gameplay mechanic of these games. Whilst there are multiple ways to engage with enemies (shooting/bombing, focused attacks etc), these games are explicitly categorised as Bullet Hell.
   - [Spelunky 2](https://cedb.me/game/3f2fc86a-dd04-4d7d-bd38-21522ce7865f) - This game is characterised by navigating through a hazardous environment, where the enemies act as dynamic obstacles to that navigation. Whilst combat as a primary focus does exist at points (bosses, Sun Challenge), it is not the primary focus of the game as a whole.
   - Games where optimal play doesn't have a lot of combat depth.  
-  E.g. [Pizza Tower](https://cedb.me/game/50d89c40-3346-4ec2-a83e-6417c8630b72)'s P ranks requires combo maintenance, and barging through enemies to maintain that combo - the enemies act as a target to reach and break, rather than enemies with whom combat is engaged (i.e. navigating an environment)
+  E.g. [Pizza Tower](https://cedb.me/game/50d89c40-3346-4ec2-a83e-6417c8630b72)'s P ranks require combo maintenance, and barging through enemies to maintain that combo - the enemies act as a target to reach and break, rather than enemies with whom combat is engaged (i.e. navigating an environment)
 - The existence of bosses, or a 'boss rush' mode.
   - If engaging with a boss is primarily characterised as platforming  
   (see: [I Wanna Be The Cat](https://cedb.me/game/d7a3d2ca-c07f-4aca-b3c2-dac8736795ce) - platforming/avoidance-based boss design),  
@@ -44,7 +44,7 @@ Arcade refers to a collection of loosely related sub-categories which we refer t
 - **Record** - score attack games / arcade puzzlers (eg: [Tetris](https://cedb.me/game/10bf9fae-37b9-4ef3-a39b-686edd4433ef) / [LUMINES](https://cedb.me/game/34adb440-4ae5-4e56-8266-0d376b0cc042) / [Petal Crash](https://cedb.me/game/970f15f0-11d4-42f4-beb5-71b6626fd409))
 - **Remaining** - everything else that can't easily fit into a different category / true variety  (eg: [Welcome to the Game](https://cedb.me/game/217382c2-1cf6-4412-81f1-c71f74cb4aa8) / [Aim Climb](https://cedb.me/game/30b7a3a7-460e-46b4-8ed6-3acba5585d2c) / [Eggcelerate!](https://cedb.me/game/8f9a223b-cd2e-4600-b216-a04d9c68ba0b))
 
-Arcade was originally used as a kind of dumping ground for anything that couldn't easily be put into the other categories, but more quickly became identified with rhythm and games where reflex and scoring are what defines the difficulty.
+Arcade was originally used as a kind of dumping ground for anything that couldn't easily be put into the other categories, but quickly became identified with rhythm and games where reflex and scoring are what defines the difficulty.
 
 Additional points of clarification:
 - A game where a player's character is awkward to control, and that is a defining feature of the game, does not immediately meet the R6 criteria for Arcade categorisation above.
@@ -71,7 +71,7 @@ Site examples include: [DOOM Eternal](https://cedb.me/game/5d268c17-5bd0-4eeb-b4
 Platformer refers to any games where difficulty is primarily based on mastering movement through a hazardous environment or from learning how to control your character effectively.
 
 Generally speaking, platformers in CE follow a set of rules for inclusion:
-- Platformer games typically challenge the player by asking them to become familiar, comfortable, and or consistent with the physics, movement and environment. Usually requiring precision, memorisation, or familiarity with difficult or non-traditional controls.
+- Platformer games typically challenge the player by asking them to become familiar, comfortable, and/or consistent with the physics, movement and environment. Usually requiring precision, memorisation, or familiarity with difficult or non-traditional controls.
 - Some element of gravity must be affecting the player character, including situations where the player moves by controlling gravity itself (such as [VVVVVV](https://cedb.me/game/e7b09b01-e52f-443e-97a3-cd1aac854b3f) or [Gravity Den](https://cedb.me/game/3d9bbf65-b6f2-47e9-a552-952661ded96f)).
 - The character must interact with surfaces as a primary element of gameplay.
    - [Odium to the Core](https://cedb.me/game/5c0aced2-5141-4cf4-8eaa-cf15a673cf4c), for example, is a game where surface interaction is either non-existent or minimal. In these cases, a game may otherwise embody all of the characteristics of platformers, but are excluded on this rule.
@@ -91,7 +91,7 @@ Strategy refers to games where difficulty comes from challenging the player's ab
 A strategy game on CE must not be guidable in the sense that a "solved" set of actions will guarantee a win. Learning and understanding the core concepts and interactions of the game is a large component.
 
 Strategy games will typically require some form of RNG in order to be considered site worthy.  
-Any games where RNG is not present means it is likely solveable and or a guide can be used to give all future clears a free path to completion.
+Any games where RNG is not present means it is likely solvable and/or a guide can be used to give all future clears a free path to completion.
 
 However, RNG cannot be so overwhelming that victory comes down to a matter of luck. As a rough rule of thumb, if the game would be unwinnable less than a quarter of the time to a person with infinite working knowledge of the game, then the RNG is potentially too overwhelming to be considered viable for CE.
 
@@ -120,7 +120,7 @@ In this case, with no defining major category, it is most likely to fall into Ar
 
 Due to the implications set out above, it is unlikely a game higher than Tier 1 will be approved to have more than 2 categories.
 
-#### Applying multiple categories to a high-value games
+#### Applying multiple categories to a high-value game
 
 For the same reasons as set out above, the potential implications of multiple categories being applied to a high-tier game can be material to a number of aspects of CE.
 
@@ -143,6 +143,6 @@ They are ordered alphabetically. Nothing deeper behind it than that.
 
 ### Why do we specifically have these 6 categories?
 
-Ultimately, the six categories aim to group games with similar characteristics. There have been proponents to the separation of particular sub-categories (eg: rhythm within Arcade), but equally there is beauty in conciseness.
+Ultimately, the six categories aim to group games with similar characteristics. There have been proponents of the separation of particular sub-categories (eg: rhythm within Arcade), but equally there is beauty in conciseness.
 
-The [genre](/general/details/tags) listings against games aims to assist in identifying core gameplay characteristics that a user may be seeking, with more granularity than that of the category level.
+The [genre](/general/details/tags) listings against games aim to assist in identifying core gameplay characteristics that a user may be seeking, with more granularity than that of the category level.

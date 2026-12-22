@@ -30,7 +30,7 @@ If you add a game to the site and it's not on any list, you may earn 1 bounty po
 
 ## What are Bounty Seasons?
 
-Bounty seasons are 3 month blocks of time in which the highest earner over the course of the three month period will earn the ```Champion``` (green role) title, a $25 steam gift card, and a key from the key list.
+Bounty seasons are 3 month blocks of time in which the highest earner over the course of the three month period will earn the ```Champion``` (green role) title, a $25 Steam gift card, and a key from the key list.
 
 Bounty seasons may have unique modifiers that give a different feel to each next season.
 
@@ -63,13 +63,13 @@ You must be ```C Rank``` or higher to claim a bounty and earn points.
 
 To claim a **Potentials** bounty:
 - You only need to complete enough of the challenges in the game that would be worth at least 5 points so that the game may be added to the site, however, you MUST detail all possible challenges in the game, including those you did not do. When this happens, the game begins to *Retire*.
-   - A *Retiring* bounty is one that has been claimed, and will be removed from the bounty lists one month from when it was claimed. Anyone who would claim the bounty in that time are awarded half the value of the bounty.
+   - A *Retiring* bounty is one that has been claimed, and will be removed from the bounty lists one month from when it was claimed. Anyone who claims the bounty in that time is awarded half the value of the bounty.
 - You may also claim a **Potentials** bounty by confirming that the game has no PO or SO capable challenges, or determining that it is too easy to add to the site.
 
 To claim an **Uncleared** bounty:
 - You need to complete one of the objectives for the game that are listed as "UNCLEARED", once this happens, if there are any remaining "UNCLEARED" objectives for the game, the value of the Uncleared bounty is reset to 5, otherwise the bounty retires immediately.
 
-To claim a **Low-Clear** bounty:
+To claim a **Low Clear** bounty:
 - You must complete all POs for the game.
 
 If you are claiming a bounty, make a recommendation thread as though you were normally recommending a game be [added to the site](/general/details/adding-games) and simply link your recommendation thread in either the current season's thread, or in ```#the-saloon```.
@@ -89,6 +89,6 @@ These bounties could be set with rewards in the form of:
 - Monetary rewards
 - Bounty points (requires approval from Jarvis)
 - Cute pics of your pet
-- Other rewards as you see fit (but please keep it PG13...)
+- Other rewards as you see fit (but please keep it PG-13...)
 
 Past bounties have included scouting out Sega Genesis potentials, for completing Deathless Dungeon (a 1.5h YOLO), Speedrun bounties in Celaria, traditional Rogue-likes (ADOM, and Rogue).

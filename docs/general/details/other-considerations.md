@@ -1,6 +1,6 @@
 ---
 title: Other Considerations 
-description: Miscellanous components that can't be defined in a binary manner.
+description: Miscellaneous components that can't be defined in a binary manner.
 ---
 
 # Other Considerations
@@ -105,7 +105,7 @@ Cheating can encompass any of the following from a CE perspective:
 
 Effectively, any action that may lead to an objective on the site being earned without having accomplished it in good faith.
 
-CE operate on the assumption that these kinds of foul play are not utilised. If you are found to have cheated it there may be severe consequences.
+CE operates on the assumption that these kinds of foul play are not utilised. If you are found to have cheated, there may be severe consequences.
 
 ::: tip Past Cheating
 CE recognises that users go through many phases in life, and may have cheated achievements (or similar) in the past for a number of reasons.
@@ -127,9 +127,9 @@ Each user only has a chance to appeal once for active cheating, and if repeated 
 For high value games, even if a game lacks any in-game methods of "cheating" (accessibility options, exploits, or otherwise), we often require video proof of challenges when/where it is reasonable to do so. In some cases you may get partial points for having the achievements and then require proof in order to get the full value of the objective.
 
 ## Guides & Puzzle Games 
-It goes without saying that guides can massively effect the difficulty of games and skew expected playtimes. In general, all games are valued assuming guides are used. This is necessary in order to even the playing field and simplify the process of valuing games. As a consequence, puzzle games are not currently valued on the site at all, though they do exist in their own little ecosystem here: https://cedb.me/game/27578157-10b2-4f29-acee-452c2dc59477 
+It goes without saying that guides can massively affect the difficulty of games and skew expected playtimes. In general, all games are valued assuming guides are used. This is necessary in order to even the playing field and simplify the process of valuing games. As a consequence, puzzle games are not currently valued on the site at all, though they do exist in their own little ecosystem here: https://cedb.me/game/27578157-10b2-4f29-acee-452c2dc59477 
 
-There are cases where puzzle games are valued on the site. EX: The Witness, Portal, Braid. However these games are not valued for the puzzle solving element of the game and only for the portion of the game that can not be fully trivialised by a guide. This often includes some form of randomisation or a speedrun/deathless challenge of some kind.
+There are cases where puzzle games are valued on the site. eg: The Witness, Portal, Braid. However these games are not valued for the puzzle solving element of the game and only for the portion of the game that cannot be fully trivialised by a guide. This often includes some form of randomisation or a speedrun/deathless challenge of some kind.
 
 ## Dynamic / PvP challenges 
 

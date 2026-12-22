@@ -8,7 +8,7 @@ icon: /icons/ce_points.png
 
 Points are the main metric used on the site. They are represented by a grey star. ![Grey star](/icons/ce_points.png){width=32px height=32px} 
 
-The primary use for points are:
+The primary uses for points are:
 - positioning on the leaderboard (including filtered leaderboards by [category](/general/details/categories));
 - calculating [CE Rating](/general/details/ce-rating);
 - categorising games into [tiers](/general/details/points-tiers#tiers);

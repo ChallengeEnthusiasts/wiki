@@ -24,7 +24,7 @@ Genre tags are not pulled from Steam / RetroAchievements, but rather will be man
 
 They don't really have strict definitions like the categories, and are meant to help filter the site further into the types of games that a user might be interested in or looking for.
 
-Each of the tags will come with new site achievements, leaderboards, and roles.
+Many of the genres have an associated [site achievement](/general/details/site-achievements#genre) and leaderboard.
 
 The current list of supported genres, and a brief description, are detailed below:
 
@@ -32,7 +32,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | :-- | :-- |
 | 2D Platformer | A platformer game in 2D or 2.5D, where the game is played across a horizontal or vertical plane. |
 | 3D Platformer | A platformer game in 2.5D or 3D, where the game is played on a 3-dimensional plane. |
-| Action-Adventure | A game that focuses on action (combat/destruction of enemies) where exploration and adventure is a core part of the gamplay. |
+| Action-Adventure | A game that focuses on action (combat/destruction of enemies) where exploration and adventure is a core part of the gameplay. |
 | Action-Platformer | A game that focuses on action (combat/destruction of enemies) where platforming is a core part of the gameplay. |
 | Aim Trainer | Aim trainers enable a user to practice isolated skills relevant to first person (shooter) games, often focusing on a few core skillsets (shooting, tracking, switching). |
 | Arena Shooter | A (first-person) shooting game where you play in a fixed location with limited space, while enemies spawn and attempt to defeat you. |
@@ -51,21 +51,21 @@ The current list of supported genres, and a brief description, are detailed belo
 | Grappler | Games where movement is made through use of a grappling hook (or similar object with similar behaviour). |
 | Hack & Slash | A game characterised by gameplay that emphasises combat with melee-based weapons (such as swords or blades), and large hordes of enemies. |
 | Horizontal Shoot 'Em Up | Shoot 'Em Up games where the playable character fires/moves horizontally. |
-| Horror | Horror games are typically centred on horror fiction and is typically designed to scare the player, whether through jump-scares, or through atmospheric/supernatural themes. |
-| Juggler | Jugglers are typically platformer games where the player's focus is on moving/controlling/manoeuvering an object through a level. |
+| Horror | Horror games are typically centred on horror fiction and are typically designed to scare the player, whether through jump-scares, or through atmospheric/supernatural themes. |
+| Juggler | Jugglers are typically platformer games where the player's focus is on moving/controlling/manoeuvring an object through a level. |
 | Marble | Games whose gameplay focuses on controlling the motion of a marble or ball, which is affected by physics, through a game level. |
 | Metroidvania | A subgenre of action-adventure games defined by a large, interconnected world that players explore non-linearly, and gaining new abilities that unlock previously inaccessible areas that encourages backtracking. |
-| Mini-games | Game that houses a collection of smaller games as the core feature. |
+| Mini-games | A game that houses a collection of smaller games as the core feature. |
 | Miscellaneous | The 'catch-all' category for games that don't immediately fall into one of the other genres. |
 | Multitasking | Games where the player's ability to manage multiple tasks concurrently is the core gameplay mechanic. |
 | Puzzle | Games where puzzle mechanics are employed as the core gameplay mechanic, without time-pressure. |
-| Puzzle Platformer | Puzzle-Platfomers often have the player attempt to overcome obstacles and get to the exit in a series of rooms, often by use of a unique gameplay mechanic. |
+| Puzzle Platformer | Puzzle-Platformers often have the player attempt to overcome obstacles and get to the exit in a series of rooms, often by use of a unique gameplay mechanic. |
 | (Arcade/Action) Puzzler | Games where puzzle mechanics are employed as the core gameplay mechanic, but often with a layer of time-pressure associated with it. |
 | Racing | Games where the user controls a vehicle (such as a car, motorcycle, boat, or aircraft) to compete against opponents, or the clock. |
 | Real-Time Strategy | (RTS) games are a subgenre of Strategy games which do not progress incrementally in turns, but allow all players (whether human-controlled or otherwise) to play simultaneously, in "real time". |
 | Reflex/Reaction | Games with gameplay heavily characterised by a player responding quickly to randomly generated obstacles. |
 | Resource Management | Games with gameplay that heavily relies on the strategic allocation, collection, and utilisation of various in-game assets, which can include time, currency, energy, or raw materials. |
-| Rhythm | Music-themed games that challenges a player's sense of rhythm. Games typically focus on the simulated performance of musical instruments, and require players to press buttons in a dictated sequence in time with music |
+| Rhythm | Music-themed games that challenges a player's sense of rhythm. Games typically focus on the simulated performance of musical instruments, and require players to press buttons in a dictated sequence in time with music. |
 | Rhythm - VSRG | A subset of the Rhythm genre, relating to games with vertically-scrolling notes in defined lanes (Vertically Scrolling Rhythm Games). |
 | Rogue-like | Games characterised with in-game skills that may be acquired across a given run, but which are lost on player death, restarting you from the start of the game. May include "Roguelites", where persistent upgrades may span runs. |
 | Run & Gun | Games with gameplay characterised by fast-paced action and minimal emphasis on strategy; players typically control a character who moves quickly through levels or environments while continuously firing weapons at enemies. |

@@ -29,7 +29,7 @@ CE Assistant is the bot companion of the Discord server, meant to enhance everyo
 
 ### Registering
 
-__To use most features of the bot, you need to use the ```/register``` command__, alongside with the **complete** link to your CE profile, just like if you were posting it to be admitted to our server. Doesn't matter where, as the command sends ephemeral messages.
+__To use most features of the bot, you need to use the ```/register``` command__, alongside the **complete** link to your CE profile, just like if you were posting it to be admitted to our server. Doesn't matter where, as the command sends ephemeral messages.
 
 
 ### Automatic features
@@ -101,13 +101,13 @@ Only functional in the ```#bot-room``` channel. Type ```!cehelp``` there to get 
 
 ### Timed Quiz
 By typing ```!cequiz``` or ```!ceplay```, you'll receive a mysterious image, and asked a question associated with it.
-The image can be either a game header or the icon of an objective. You must answer between 30 seconds.
+The image can be either a game header or the icon of an objective. You must answer within 30 seconds.
 
 ![Question with limited time](/pages/cequiz_message1.jpg)
 
 The questions range between the name of game/objective, the amount of objectives in a game or the amount of CE points the game/objective is worth.
 
-As you answer questions correctly, you will earn (bot-specific) points. Some types of questions award more points than other. If you manage to get 1000 points, you will get a little award...!
+As you answer questions correctly, you will earn (bot-specific) points. Some types of questions award more points than others. If you manage to get 1000 points, you will get a little award...!
 
 ### Image Puzzle
 

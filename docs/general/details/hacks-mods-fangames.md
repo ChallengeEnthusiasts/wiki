@@ -5,7 +5,7 @@ description: Defining the core types of custom playable content, and delineating
 
 # Custom playable content
 
-There are a near-infinite quantity of playable custom gaming content available.
+There is a near-infinite quantity of playable custom gaming content available.
 
 This page aims to define the core types of custom playable content, and delineate how the CE system interacts with each type.
 
@@ -45,7 +45,7 @@ Depending on how the developer chooses to present/package/promote user-created c
 
 A game inspired by another is not explicitly excluded from being added to CE.
 
-Where there are many games of a broadly-similar nature, drawing from the same source inspiration, potential additions would be subject to a higher quality bar than a typically addition (see: [Quality Guidelines](/general/details/adding-games#low-effort)).  
+Where there are many games of a broadly-similar nature, drawing from the same source inspiration, potential additions would be subject to a higher quality bar than a typical addition (see: [Quality Guidelines](/general/details/adding-games#low-effort)).  
 This threshold will be inherently subjective and difficult to articulate, but will take into account the quantity of potential games fitting the above description, and the extent to which the proposed addition solidifies its own unique identity.
 
 ### Releases on Steam

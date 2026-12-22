@@ -18,7 +18,7 @@ The Challenge Enthusiasts staff is split between a few select roles that handle 
 
 A line between a list separates active members from former members in a role.
 
-Dates represent the period in which the member had that role. If a member is listed in the "former" category, they may have either promoted, demoted or retired.
+Dates represent the period in which the member had that role. If a member is listed in the "former" category, they may have either been promoted, demoted or retired.
 
 ## Administrators
 Administrators handle the system. They oversee elevated issues from lower teams and assist in product development decision making. They may also contribute on any of the other roles as desired.
@@ -31,7 +31,7 @@ Administrators handle the system. They oversee elevated issues from lower teams 
 - [Vantier](https://cedb.me/user/150799a6-9f03-48e2-8724-25f69405ce27) (September 2022 - February 2023)
 
 ## Webmaster
-An unique, non-applicable position that handles the CE website server (hosting + security) and manages the CE GitHub organisation. Essentially IT.
+A unique, non-applicable position that handles the CE website server (hosting + security) and manages the CE GitHub organisation. Essentially IT.
 - [lauriys](https://cedb.me/user/b760c114-ab77-46b3-be8b-cbda5aa8b3f9) (2020 - present)
 
 ## Moderators
@@ -128,7 +128,7 @@ Contributors help assist CE in various features, including but not limited to: c
 - [Tayson](https://cedb.me/user/2c44af30-9caa-4019-ab18-37d412e09919) (April 2026 - present)
 
 ## Potential Managers
-Potential managers scout and catalogue games that don't currently exist on CE, which serves as a useful reference for users and other staff members, and may (potentially)be added as Tier 0 games in a future.
+Potential managers scout and catalogue games that don't currently exist on CE, which serves as a useful reference for users and other staff members, and may (potentially) be added as Tier 0 games in the future.
 - [Apollo](https://cedb.me/user/835afaad-0059-4e39-b24f-24b2c76b1d08) (April 2026 - present)
 - [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 -  present)
 - [Cuttyflame](https://cedb.me/user/0654bd26-c238-4775-95b9-3058e2a1c539) (April 2026 - present)
@@ -172,7 +172,7 @@ Previously, moderators used to do all from Game Additions, contributors, verific
 - [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (September 2025 - March 2026)
 - [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (September 2025 - March 2026)
 - [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (September 2025 - March 2026)
-####  Former globals moderators
+#### Former global moderators
 - [Chebyshevrolet](https://cedb.me/user/0f00b344-3ccf-4941-a974-0f2ddeade40e) (February 2020 - March 2022?)
 - [Shiny](https://cedb.me/user/371b35d4-bec4-4844-b13a-2a4c215fbaa7) (March 2021 - April 2022)
 - [FlashStep](https://cedb.me/user/3be0e29a-43d1-4c7a-bc00-c0f6726b524c) (April 2022 - July 2022)
