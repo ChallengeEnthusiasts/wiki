@@ -36,14 +36,14 @@ A unique, non-applicable position that handles the CE website server (hosting + 
 
 ## Moderators
 Moderators handle the community aspect of the server and the website. They're tasked to keep conversations cordial, timeout users when necessary, handle interpersonal problems, vote on bans and invalidations, among other activities.
-- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 -  present)
-- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 -  present)
-- [Flop](https://cedb.me/user/ee6ab7f7-23df-41d6-a639-6d07e64e9706) (April 2026 -  present)
-- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 -  present)
+- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
+- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 - present)
+- [Flop](https://cedb.me/user/ee6ab7f7-23df-41d6-a639-6d07e64e9706) (April 2026 - present)
+- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 - present)
 - [SakumaDrops](https://cedb.me/user/a2032443-ba6a-416a-8ee3-47e8ab918ff8) (April 2026 - present)
-- [Uzzbuzz](https://cedb.me/user/9e83dc6b-9c6b-4949-9928-722636f749ab) (April 2026 -  present)
+- [Uzzbuzz](https://cedb.me/user/9e83dc6b-9c6b-4949-9928-722636f749ab) (April 2026 - present)
 ---
-- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 -  May 2026)
+- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 - May 2026)
 
 ## Site Developers
 Site developers assist in the development and refinement of new site features (or on applications related to the site).
@@ -62,24 +62,24 @@ Event managers create and manage new and existing events.
 - [Andy](https://cedb.me/user/d7cb0869-5ed9-465c-87bf-0fb95aaebbd5) (April 2026 - present)
 - [Apollo](https://cedb.me/user/835afaad-0059-4e39-b24f-24b2c76b1d08) (April 2026 - present)
 - [Bobthezealot](https://cedb.me/user/0488e477-e660-4787-bb39-f18fd176d998) (April 2026 - present)
-- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 -  present)
+- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 - present)
 - [Randoom](https://cedb.me/user/6e29c9e1-aeac-4156-b0a6-3032c9f3223a) (April 2026 - present)
 - [TheRussianTanker](https://cedb.me/user/81227d6a-c059-41c5-b4a7-c9c134170a2c) (April 2026 - present)
 - [SakumaDrops](https://cedb.me/user/a2032443-ba6a-416a-8ee3-47e8ab918ff8) (April 2026 - present)
 
 ## Game Additions staff (GA)
 GA members handle all matters related to adding games to the site, from approval to further editions.
-- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 -  present)
+- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
 - [Apollo](https://cedb.me/user/835afaad-0059-4e39-b24f-24b2c76b1d08) (April 2026 - present)
-- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 -  present)
+- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
 - [Electrolyte99](https://cedb.me/user/f2870a47-d3e5-4cae-999f-53e099c386f2) (April 2026 - present)
-- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 -  present)
-- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 -  present)
+- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 - present)
+- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 - present)
 - [SakumaDrops](https://cedb.me/user/a2032443-ba6a-416a-8ee3-47e8ab918ff8) (April 2026 - present)
 - [Sartoonel](https://cedb.me/user/42376e0e-5ff2-4fb1-bd86-26be52856570) (April 2026 - present)
 ---
-- [Yesn't](https://cedb.me/user/39b21858-e503-4faf-8889-b5e786bae018) (April 2026 -  April 2026)
-- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 -  May 2026)
+- [Yesn't](https://cedb.me/user/39b21858-e503-4faf-8889-b5e786bae018) (April 2026 - April 2026)
+- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 - May 2026)
 - [Legion](https://cedb.me/user/9b3ba1a6-e3b2-4966-a142-1ffa05002f97) (April 2026 - July 2026)
 - [Razman](https://cedb.me/user/345b76fd-759f-42b5-944c-e40a2aaf03a9) (April 2026 - July 2026)
 - [Zelda](https://cedb.me/user/16e75bae-270a-48f0-abe9-5de4c81d3784) (April 2026 - July 2026)
@@ -87,38 +87,38 @@ GA members handle all matters related to adding games to the site, from approval
 
 ## Quality Assurance staff (QA)
 QA members ensure games meet a quality standard (particularly fangames outside Steam), manage the curation of higher quality games, test new site features and handle edge cases in game additions and ruling, working alongside admins.
-- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 -  present)
-- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 -  present)
-- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 -  present)
+- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
+- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
+- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 - present)
 - [Nimportnawak](https://cedb.me/user/d382f893-be8c-49ca-9462-14dde6788999) (April 2026 - present)
 - [SUM10](https://cedb.me/user/e47db200-15af-48e1-819d-2742c7263648) (April 2026 - present)
-- [Uzzbuzz](https://cedb.me/user/9e83dc6b-9c6b-4949-9928-722636f749ab) (April 2026 -  present)
+- [Uzzbuzz](https://cedb.me/user/9e83dc6b-9c6b-4949-9928-722636f749ab) (April 2026 - present)
 ---
-- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 -  May 2026)
+- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 - May 2026)
 
 ## Verifications
 Verifiers approve proof submissions done by people and contest cheating reports.
 - [Azathoth](https://cedb.me/user/fd31ebb2-c0fc-4276-8073-754638eeab6b) (April 2026 - present)
-- [Blizzy](https://cedb.me/user/d8503a78-4447-4a5c-865d-84f239f768e3) (April 2026 -  present)
-- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 -  present)
-- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 -  present)
-- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 -  present)
+- [Blizzy](https://cedb.me/user/d8503a78-4447-4a5c-865d-84f239f768e3) (April 2026 - present)
+- [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 - present)
+- [Kingconn](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 - present)
+- [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 - present)
 - [hiya](https://cedb.me/user/0d9c9397-44e1-4545-b13e-3b6ec7fe30fb) (April 2026 - present)
-- [Miyu](https://cedb.me/user/99fe2f50-05ce-4ba1-8865-8399d84fed24) (April 2026 -  present)
-- [Ritsuki](https://cedb.me/user/82117366-ed79-4c76-aa11-1c0cc0b03150) (April 2026 -  present)
+- [Miyu](https://cedb.me/user/99fe2f50-05ce-4ba1-8865-8399d84fed24) (April 2026 - present)
+- [Ritsuki](https://cedb.me/user/82117366-ed79-4c76-aa11-1c0cc0b03150) (April 2026 - present)
 - [SakumaDrops](https://cedb.me/user/a2032443-ba6a-416a-8ee3-47e8ab918ff8) (April 2026 - present)
 - [Tayson](https://cedb.me/user/2c44af30-9caa-4019-ab18-37d412e09919) (October 2026 - present)
 ---
-- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 -  May 2026)
-- [brxmellia](https://cedb.me/user/a03e85a3-6bc3-435d-b8c3-cb2e6f852146) (April 2026 -  July 2026)
+- [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 - May 2026)
+- [brxmellia](https://cedb.me/user/a03e85a3-6bc3-435d-b8c3-cb2e6f852146) (April 2026 - July 2026)
 
 
 ## Contributors (News, information, writing, media and art)
 Contributors help assist CE in various features, including but not limited to: creating new video loops for the site's intro page, assisting in writing, working on media/art, writing comprehensive information blocks for games that include guides and relevant information.
 
-- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 -  present)
-- [Blizzy](https://cedb.me/user/d8503a78-4447-4a5c-865d-84f239f768e3) (April 2026 -  present)
-- [DeSert StreaM](https://cedb.me/user/f1a98c45-1b13-47f8-a143-428c74b92a54) (April 2026 -  present)
+- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
+- [Blizzy](https://cedb.me/user/d8503a78-4447-4a5c-865d-84f239f768e3) (April 2026 - present)
+- [DeSert StreaM](https://cedb.me/user/f1a98c45-1b13-47f8-a143-428c74b92a54) (April 2026 - present)
 - [hiya](https://cedb.me/user/0d9c9397-44e1-4545-b13e-3b6ec7fe30fb) (April 2026 - present)
 - [Icondor](https://cedb.me/user/9a813b2a-27a8-4fb7-ac8c-805d14c0d47e) (April 2026 - present)
 - [Randoom](https://cedb.me/user/6e29c9e1-aeac-4156-b0a6-3032c9f3223a) (April 2026 - present)
@@ -130,7 +130,7 @@ Contributors help assist CE in various features, including but not limited to: c
 ## Potential Managers
 Potential managers scout and catalogue games that don't currently exist on CE, which serves as a useful reference for users and other staff members, and may (potentially) be added as Tier 0 games in the future.
 - [Apollo](https://cedb.me/user/835afaad-0059-4e39-b24f-24b2c76b1d08) (April 2026 - present)
-- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 -  present)
+- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
 - [Cuttyflame](https://cedb.me/user/0654bd26-c238-4775-95b9-3058e2a1c539) (April 2026 - present)
 - [DeSert StreaM](https://cedb.me/user/f1a98c45-1b13-47f8-a143-428c74b92a54) (April 2026 - present)
 - [Magmaliss](https://cedb.me/user/638b166b-d2e2-4aa3-9b7f-1b7eebe8b58a) (April 2026 - present)
@@ -144,12 +144,12 @@ Potential managers scout and catalogue games that don't currently exist on CE, w
 
 ## Community Objective Oversight Team (COOTers)
 COOTers are a separate branch from the Game Additions team that focuses on all matters related to adding fun / worthwhile COs into many new and old games in the site. (A rudimentary version of the CO rework)
-- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 -  present)
-- [AkaraWa](https://cedb.me/user/c347141f-fb6c-4512-bc27-63292d943980) (April 2026 -  present)
-- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 -  present)
-- [DeSert StreaM](https://cedb.me/user/f1a98c45-1b13-47f8-a143-428c74b92a54) (April 2026 -  present)
-- [Kiehi](https://cedb.me/user/bc54ac04-976e-4d7b-b24e-bfb52c6db0fa) (April 2026 -  present)
-- [INSANITY](https://cedb.me/user/b74e17f8-dc2d-44ef-99a6-c5b30351562f) (April 2026 -  present)
+- [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
+- [AkaraWa](https://cedb.me/user/c347141f-fb6c-4512-bc27-63292d943980) (April 2026 - present)
+- [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
+- [DeSert StreaM](https://cedb.me/user/f1a98c45-1b13-47f8-a143-428c74b92a54) (April 2026 - present)
+- [Kiehi](https://cedb.me/user/bc54ac04-976e-4d7b-b24e-bfb52c6db0fa) (April 2026 - present)
+- [INSANITY](https://cedb.me/user/b74e17f8-dc2d-44ef-99a6-c5b30351562f) (April 2026 - present)
 - [Randoom](https://cedb.me/user/6e29c9e1-aeac-4156-b0a6-3032c9f3223a) (April 2026 - present)
 ---
 - [Cinnabun](https://cedb.me/user/78f558e9-098e-458b-b3b5-15abe02fcb63) (April 2026 - April 2026)

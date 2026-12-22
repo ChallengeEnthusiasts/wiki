@@ -43,13 +43,13 @@ The following gameplay characteristics are eligible as a basis for inclusion as 
 - Item/weapon unlocks that are not explicitly tracked collectables.
 - Accessing developer-placed Easter eggs (within reason).
 - Levels behaving differently based on a specific and unique play pattern.
-- Ambiguous rewards based on performance (eg: impermanent minor changes in cutscenes).
+- Ambiguous rewards based on performance (e.g. impermanent minor changes in cutscenes).
 
 ### Different playable characters
 Completing existing PO content with alternate characters (or ships, or similar) is eligible for inclusion as SO, subject to the other character(s) playing noticeably differently such as to impact the difficulty.
 
-This does not pair with thresholds of competency (medals / ranks / grades / 1CC completions / etc) unless:
-- uniquely tracked in some way (eg: medals on a character selection screen, or achievements), **or**
+This does not pair with thresholds of competency (medals / ranks / grades / 1CC completions / etc.) unless:
+- uniquely tracked in some way (e.g. medals on a character selection screen, or achievements), **or**
 - the thresholds of competency are balanced by-character.
 
 It is worth noting that any such objective has the possibility to be promoted to PO if there is an unambiguous reward for specifically completing a feat with all characters.
@@ -57,15 +57,15 @@ It is worth noting that any such objective has the possibility to be promoted to
 ### Developer encouragement
 The following examples of developer encouragement are eligible as a basis for inclusion as an SO:
 - Challenges presented by a developer through the platform in which the game was published on. This includes:
-  - Developer made content through the Steam Workshop, with encouragement to attempt it found consistently and unambiguously **within the game** (i.e. not a developer post on Twitter, text in a Steam update, etc)
+  - Developer made content through the Steam Workshop, with encouragement to attempt it found consistently and unambiguously **within the game** (i.e. not a developer post on Twitter, text in a Steam update, etc.)
   - Challenges seen in officially published game manuals.
 - Placement on a leaderboard **found in game** (the existence of a leaderboard acts as an official encouragement to <i>place on</i> the leaderboard)
-- Bonuses obtained through performance that are not directly associated with grades/ranks (eg: 1-ups, extra lives, etc. if obtaining the bonus is hard enough)
+- Bonuses obtained through performance that are not directly associated with grades/ranks (e.g. 1-ups, extra lives, etc. if obtaining the bonus is hard enough)
 - Beating pre-loaded high scores / times that are set by the dev and *<u>consistently visible</u> in a context where beating them is encouraged*.
   - [Disc Room](https://cedb.me/game/01c4fa87-42ec-41ab-9957-dc8dbec8e527)'s dev times do not appear when offline, and with enough friends with the game they can be buried pages deep on the leaderboards. These are not consistently visible, and therefore <u>not eligible</u> for an SO.
   - [Super Lumi Live](https://cedb.me/game/59658bac-7e98-4371-a5c6-0548ab331d8a)'s author (dev) ghosts are consistently presented within the replays/ghosts page, and can be raced against. This <u>is eligible</u> for an SO.
   - [Kururin Squash!](https://cedb.me/game/9b209163-a21a-462d-875e-f3cdd97dbe8e)'s Super Guide times are viewable in a movie theatre, separate to the levels. They are not presented as a time to beat, but rather, an example of how to move quickly through a level. Whilst consistently presented, the context in which it is presented means dev encouragement to beat the time is not deemed to be present, and <u>is not</u> eligible for an SO.
-  - In addition to the above examples, developer's best times (or fewest deaths, high score etc) presented in the credits of a game are deemed to be 'encouragement' to beat the time/deaths/score. As they are presented consistently, beating these is considered <u>eligible</u> for an SO.
+  - In addition to the above examples, developer's best times (or fewest deaths, high score etc.) presented in the credits of a game are deemed to be 'encouragement' to beat the time/deaths/score. As they are presented consistently, beating these is considered <u>eligible</u> for an SO.
 
 ### Reaching the end of developer-designed content
 
@@ -101,14 +101,14 @@ The existence of multiple modifiers that can be enabled at the same time is not,
 
 Combinations of modifiers are not grounds for inclusion as an SO.
 
-If there is other specific indication of developer intent or encouragement for their combination (eg: a reward/achievement for toggling on a certain number of modifiers), this will most likely fall into the PO categorisation.
+If there is other specific indication of developer intent or encouragement for their combination (e.g. a reward/achievement for toggling on a certain number of modifiers), this will most likely fall into the PO categorisation.
 :::
 
 #### Modifier considerations:
 - Where there are multiple difficulties present, the application of a modifier is assumed to be made on the highest difficulty.
 - How the modifier is presented in-game factors into the objective's viability: for instance, if the modifier is presented before the start of each level/run, instead of being found several layers deep into a settings menu, there is a clearer intent to beat levels with the modifier.
 - Where a single modifier has <u>minimal</u> discrete, and finite, thresholds that can be set, the maximum threshold for that single modifier would be the basis for SO-eligibility.
-- Modifiers with a sliding-scale, with more than minimal discrete options selectable, are **NOT** considered SO-eligible absent other developer encouragement (eg: explicitly-coded ranks/accolades/similar for meeting certain modifier thresholds).
+- Modifiers with a sliding-scale, with more than minimal discrete options selectable, are **NOT** considered SO-eligible absent other developer encouragement (e.g. explicitly-coded ranks/accolades/similar for meeting certain modifier thresholds).
   - This may include modifiers for playable character HP or speed, enemy HP or speed, song speed, etc.
 
 
@@ -122,10 +122,10 @@ Examples of features relating to curated community-made content that would <u><b
 
 - [Static-feature] Achieving a judgement-based grade, where the grade is intrinsic to the mechanics of the game. Examples include:
   - A 'full combo' or 'all perfect judgements' outcome in a rhythm game
-  - A 'max grade' in where the grade does not depend on user-input (eg: an 'SS' in [Dustforce](https://cedb.me/game/50faeeb7-afd2-459d-946c-94b9b9b88b5d))
+  - A 'max grade' in where the grade does not depend on user-input (e.g. an 'SS' in [Dustforce](https://cedb.me/game/50faeeb7-afd2-459d-946c-94b9b9b88b5d))
 - [User-set feature] Beating a user-set threshold for a feature rewarded in the underlying game. Examples include:
   - A time-based, or death/lives-based, threshold that awards a medal/rank/grade  
-  (eg: a diamond medal in [Trials Rising](https://cedb.me/game/1e9a0bcc-4211-4ec4-8e93-6cc275dab6db), based on time or faults within a theoretical curated user-made track)
+  (e.g. a diamond medal in [Trials Rising](https://cedb.me/game/1e9a0bcc-4211-4ec4-8e93-6cc275dab6db), based on time or faults within a theoretical curated user-made track)
   - Number of portals used in user-created challenges in the game [Portal](https://cedb.me/game/35d705c9-5dc5-4857-a35e-998da34bd760)
 
 For a challenge <i>within</i> user created content <u><b>to be viable as an SO, it needs to</b></u>:
@@ -186,7 +186,7 @@ For a 1CC objective's eligibility as an SO, one of the following criteria needs 
 - If successfully completing a 1CC, and '1CC' (or similar recognition) is displayed temporarily upon completion.
 - A score bonus is applied for having completed the game in one credit.
 
-In all cases, the SO may be paired with difficulty (typically, the highest difficulty), but may not be paired with multiple characters/weapon types/ships/etc unless tracked in-game at that granularity.
+In all cases, the SO may be paired with difficulty (typically, the highest difficulty), but may not be paired with multiple characters/weapon types/ships/etc. unless tracked in-game at that granularity.
 
 ### SO criteria under consideration
 - Solo mode completions in games built for multiplayer where singleplayer is a selectable option (under consideration)
@@ -205,18 +205,18 @@ Examples:
 - ✅ Stand-out modded content that is expansive enough to be worth a badge (such as Strawberry Jam in [Celeste](https://cedb.me/game/1e866995-6fec-452e-81ba-1e8f8594f4ea), or the pale court mod in [Hollow Knight](https://cedb.me/game/ec1f8e58-b184-496c-a9aa-678876d9dc7b)).
 - ✅ Self-imposed challenges, such as obtaining all collectibles during a YOLO.
 - ✅ Mode/Modifier combinations that don't fall under DIRE or are not otherwise PO/SO ([Hades](https://cedb.me/game/847d86f5-65c6-4f68-b5a7-ed0c8de895f4) 64 Heat).
-- ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5 point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
+- ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5-point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
 - ✅ Beating a static developer time that is not recognised in-game or a well-known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
 - ✅ Obtaining all RetroAchievements, as these typically include content that is not recognised by the original developers.
 - ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognised)
-- ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (eg: [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
+- ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (e.g. [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
 
 - 🚫 PVP or other Dynamic Challenges, as even though these can fall under DIRE, the experience will differ for every player and doesn't provide a consistent challenge. (Subject to consideration)
-- 🚫 Challenges that do not meet the 5 point threshold for difficulty on the site
+- 🚫 Challenges that do not meet the 5-point threshold for difficulty on the site
 - 🚫 Excessive grind that doesn't offer anything new (Such as beating a game 50 times where it's the same experience/challenge every time.)
 - 🚫 Exceedingly arbitrary goals, at the discretion of the CO team
 
-Note that there may be exceptions to these rules at the discretion of the CO and game additions teams, and these guidelines do not necessarily cover every possible CO that could be added to the site. Especially in regards to grind, repetition, and whether these objectives reach the 5 point threshold, there may be certain objectives that "toe the line", but are deemed acceptable for a number of reasons at the discretion of the CO team.
+Note that there may be exceptions to these rules at the discretion of the CO and game additions teams, and these guidelines do not necessarily cover every possible CO that could be added to the site. Especially in regards to grind, repetition, and whether these objectives reach the 5-point threshold, there may be certain objectives that "toe the line", but are deemed acceptable for a number of reasons at the discretion of the CO team.
 
 ::: warning Difficulty thresholds
 Whilst objectives falling under the CO designation do not need to adhere to the DIRE framework, they still need to meet a notional '5 point' level of difficulty to be included as an objective.

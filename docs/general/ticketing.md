@@ -18,7 +18,7 @@ The CE Discord utilises a Ticket Tool for communication with CE staff, which can
 The general purpose of the Ticket Tool is to enable a private (but not anonymous) conversation on matters that warrant it. This includes, but is not limited to:
 - reports of potential cheating
 - reports of behaviour leading to uncomfortable situations
-- private suggestions (e.g.: general feedback, ideas for events, recognition for users etc) 
+- private suggestions (e.g. general feedback, ideas for events, recognition for users etc.) 
 
 A formal document that details the guidelines for use, and general process that will be followed, is available [here](https://docs.google.com/document/d/1-SWjfQD6SkziLagPbbPwL8fX8Qtvr-S3MMSVlfGHAs0/edit?tab=t.0#heading=h.q6dnae6scq4e).  
 It is also linked in the Ticket Tool interaction box (see screenshot in the next section).
@@ -241,7 +241,7 @@ Additionally, the thread will be archived if allowed.
 
 **3.4.3 Quarantine**
 
-If the staff deems the circumstances surrounding the accused critical enough to take action, the accused will be quarantined (read: Q rank) and unable to engage with text messages for a set amount of time. Voice engaging is still allowed on limited channels.
+If the staff deems the circumstances surrounding the accused critical enough to take action, the accused will be quarantined (read: Q Rank) and unable to engage with text messages for a set amount of time. Voice engaging is still allowed on limited channels.
 
 This usually comes with validation enough for a ban if enough further incidents happen.
 

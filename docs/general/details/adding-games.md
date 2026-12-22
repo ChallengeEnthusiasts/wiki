@@ -11,9 +11,9 @@ We use a system of forum posts to add new games to our database or make changes 
 The following sections are an expanded ruling of what you would find in the forum.
 
 ::: warning IMPORTANT
-Only users on *C rank* and above can create a new recommendation post. 
+Only users on *C Rank* and above can create a new recommendation post. 
 
-It is very difficult to be able to talk about values properly when you lack a frame of reference for the value suggestion. As such, we require a user to be C rank to ensure at least some familiarity with the CE values.
+It is very difficult to be able to talk about values properly when you lack a frame of reference for the value suggestion. As such, we require a user to be C Rank to ensure at least some familiarity with the CE values.
 
 Thread discussions are open to everyone though - feel free to contribute!
 :::
@@ -35,7 +35,7 @@ You may want to...
 - Suggest that a game could be challenging enough for the site (a [potential](#potentials)).
 - Suggest a game to be added (a [game addition](#game-additions-1)), subject to our [Quality Guidelines](#quality-guidelines).
 - Suggest some aspects of the game or an objective to be added, changed, buffed or nerfed (an [adjustment](#adjustments)).
-  - If these changes are purely aesthetic (icons, typos, wording, etc), move it to ```#aesthetic-feedback```, which is directly below the recommendations forum. It also has more relaxed rules.
+  - If these changes are purely aesthetic (icons, typos, wording, etc.), move it to ```#aesthetic-feedback```, which is directly below the recommendations forum. It also has more relaxed rules.
 - Suggest a removal of a game from the site (a [removal](#removals)).
 
 
@@ -73,7 +73,7 @@ Regardless of difficulty, we don't allow these games:
 - Games where the challenge can be hidden between thousands of hours of casual gameplay.
 - Games that don't meet our [quality guidelines](#quality-guidelines).
 - Digitally-distributed games without a developer-provided download option for the game.
-  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc), or hosted on a developer's website/similar.
+  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc.), or hosted on a developer's website/similar.
 
 Games on Early Access are subject to some scrutiny. It'd be better if **their core gameplay loop is finished or abandoned**, otherwise they may be left on hold.
 
@@ -94,7 +94,7 @@ There are several reasons you would want to make an adjustment to a game. Some o
 - A game has added challenging content in an update/DLC and you don't see it being included here;
 - You think some achievements are unnecessary to have, or have been nerfed too much to be worth a challenge;
 - An objective could have a different type of proof required due to any circumstances;
-- You have a proposal regarding point values, et cetera.
+- You have a proposal regarding point values, etc.
 
 The general rules still apply: talking about point values in any non-speculative manner would require you to clear a relevant objective for the game.
 
@@ -125,7 +125,7 @@ Include pertinent details as to why the game did not feel sufficiently difficult
 - "The PO(s) took me 2h - An update was made to the game that rebalanced the game, making it too easy"
 
 From there, the Game Additions (GA) staff will seek further feedback, according to this general guidance:
-- If there is a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc)
+- If there is a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc.)
 - If there is a high number of clearers, active users may be pinged for input initially. If there is a general consensus, no further pings to be required.
 
 The number of clearers to ping will be at the discretion of the GA staff member handling the matter, but shouldn't be less than 10-20% of the total number.
@@ -135,7 +135,7 @@ The next step will require a level of judgement, but may take one of several for
 - Seeking further input from clearers not pinged initially, if there is a sufficient user base
 - *(Hypothetical):* Application of the "Site Eligibility Under Dispute" information tag to the game should there be limited available input, or conflicting viewpoints
   - The thread will remain open, and further input from new clearers will be required.
-  - The number of new clearers' input should be informed by the user base (eg: a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3)
+  - The number of new clearers' input should be informed by the user base (e.g. a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3)
 
 
 ## Quality Guidelines

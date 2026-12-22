@@ -12,7 +12,7 @@ For each game on the CE website, a minimum of one tag should be found on the gam
 On the main games page, it is expected that the user will be able to apply filters to games, similar to how games can be filtered by [Tier](/general/details/points-tiers#tiers) or [Category](/general/details/categories).
 
 This may be used to help identify:
-- a particular subset of games in a given category (eg: Foddian games within the Platformer category)
+- a particular subset of games in a given category (e.g. Foddian games within the Platformer category)
 - games that contribute to certain [Site Achievements](/general/details/site-achievements) (identified through Information tags)
 - games that are no longer able to be purchased through Steam
 - various other categorisations!
@@ -44,7 +44,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | Beat 'Em Up | Games featuring hand-to-hand combat against a large number of opponents (may also be known as a 'brawler'). |
 | Boomer Shooter | These first-person games don't have a strict definition, but are characterised by:<br>• Fast movement speed.<br>• A durable playable character - does not go down in a fight instantly from stepping out of cover.<br>• Accurate hipfire shooting.<br>• No/limited need to reload weapons.<br>• Many weapons carried at once. |
 | Boss Rush | A game whose premise / main difficulty comes from fighting boss enemies. |
-| Deck-Builder | Deckbuilder games are games where the construction of a deck of playable cards is the main element of gameplay. May apply to non-card games as well. |
+| Deck-Builder | Deck-Builder games are games where the construction of a deck of playable cards is the main element of gameplay. May apply to non-card games as well. |
 | First Person Movement / Parkour / Platformer | Games that focus on movement in the first-person view. |
 | First Person Shooter | Games that focus on shooting enemies in the first-person view. |
 | Foddian | Games characterised by a single large, typically vertical, map (may be multiple levels with single maps) characterised by the ability to fall and lose substantial progress without 'killing' the player. |
@@ -69,7 +69,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | Rhythm - VSRG | A subset of the Rhythm genre, relating to games with vertically-scrolling notes in defined lanes (Vertically Scrolling Rhythm Games). |
 | Rogue-like | Games characterised with in-game skills that may be acquired across a given run, but which are lost on player death, restarting you from the start of the game. May include "Roguelites", where persistent upgrades may span runs. |
 | Run & Gun | Games with gameplay characterised by fast-paced action and minimal emphasis on strategy; players typically control a character who moves quickly through levels or environments while continuously firing weapons at enemies. |
-| Score Attack | Games where the aim is to achieve the highest possible score before time runs out, or another condition is met (eg: player death). |
+| Score Attack | Games where the aim is to achieve the highest possible score before time runs out, or another condition is met (e.g. player death). |
 | Souls-like | Action games characterised by:<br>• Dying drops something that you can pick up again, unless you die before doing so.<br>• Respawning enemies on rest/HP replenishment.<br>• A focus on world exploration and bosses. |
 | Sports | Kick the ball, hit the ball, run with the ball. Move through water, down mountains, up walls. Games focusing on sports… |
 | Stealth | Games where the player primarily uses stealth to avoid or overcome enemies. |
@@ -95,7 +95,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | Game Info | Requires Co-op | Completion requires or strongly implies the assistance of another player. |
 | Game Info | VR Required | The game, or an objective from the game, *requires* VR to obtain. |
 | Retro | Retro: {Console name} | The specific console the game was released on. |
-| Retro | Retro: Console Group | The console grouping (Nintendo/Sony/etc) per CE's classifications. |
+| Retro | Retro: Console Group | The console grouping (Nintendo/Sony/etc.) per CE's classifications. |
 | Site Achievement | Animal Protagonist | The main character is a non-human animal. |
 | Site Achievement | Female Protagonist | The main character is a human or anthropomorphic female. |
 | Site Achievement | Loop Featured | The game is used on the CE homepage, in one of the loops. |
@@ -122,6 +122,6 @@ The current list of supported genres, and a brief description, are detailed belo
 | Platform | Platform: Steam | The game listing relates to a Steam game |
 | Site Achievement | Flash Game | The game was originally a flash game, or derived from one |
 | Site Achievement | 'Super' | The game contains the word 'Super' |
-| Site Info | Baseline Game | The game is considered a 'baseline' 5 point game. No game in the relevant category may be easier than this game. |
+| Site Info | Baseline Game | The game is considered a 'baseline' 5-point game. No game in the relevant category may be easier than this game. |
 | Site Info | CErtified | [TBD] The value of the game is locked; sufficient discussion and clears support the value, and it will not change. |
-| Site Info | Duplicate | A game with multiple versions/listings on the CE site (Eg: Crimzon Clover, or life is not auto) |
+| Site Info | Duplicate | A game with multiple versions/listings on the CE site (e.g. Crimzon Clover, or life is not auto) |

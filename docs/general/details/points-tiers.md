@@ -39,7 +39,7 @@ A game's first clearer spends 100 hours on a single YOLO run, inclusive of findi
 
 Two more players clear the game, with one of them taking 50 hours, and one of them taking 200 hours. Not enough information on the distribution of clearers' efforts has been achieved, so the value is held at 300.
 
-Five more players clear the game, with each of them taking approximately 50 hours to achieve the same feat. With this information, we infer that the 200 hour clear was an outlier (of CE clears), and the 100 hour clear a longer-than-average clear (possibly impacted by being the first to find strategies etc).
+Five more players clear the game, with each of them taking approximately 50 hours to achieve the same feat. With this information, we infer that the 200 hour clear was an outlier (of CE clears), and the 100 hour clear a longer-than-average clear (possibly impacted by being the first to find strategies etc.).
 
 The game is re-valued at 150 points, or half of the original valuation.
 

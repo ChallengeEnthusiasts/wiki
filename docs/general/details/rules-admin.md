@@ -17,7 +17,7 @@ The use of the CE Website is predicated on adherence to the rules as set out bel
 
 ## Rules - CE Website
 
-1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc).  
+1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc.).  
 
    {1.1} Should objectives have been earned on the CE Website arising from previous instances of cheating (or similar), continued use of the CE Website is permitted only if a [ticket](/general/ticketing) is raised with the Moderation team, identifying impacted games/objectives. The Moderation team will look to work with you to rectify your CE profile.  
    
@@ -82,7 +82,7 @@ Further to these guidelines, the below points are to be followed when utilising 
 	
     {6.3} Messages suggesting suicidal ideation, whether intended only as a joke or otherwise, are not permitted.
 	
-	{6.4} Arguments over things related to CE are going to be fine if kept civil, but if things start getting heated or the conversation relates to a divisive non-gaming topic (eg: politics, the use of AI, etc), we will ask people to take it elsewhere or find another format for discussion
+	{6.4} Arguments over things related to CE are going to be fine if kept civil, but if things start getting heated or the conversation relates to a divisive non-gaming topic (e.g. politics, the use of AI, etc.), we will ask people to take it elsewhere or find another format for discussion
 
 7) The CE Discord is an English language server, so you're encouraged to communicate in English within the server.  
 Messages in other languages aren't prohibited, but sustained conversation in a language other than English is not allowed; all members should be able to follow conversation.  
@@ -127,7 +127,7 @@ In the context of objective types, the R0 process relates to seeking a re-catego
 This may be from 'CO to SO', 'PO to CO' etc.
 
 The process by which this would be undertaken is as follows:
-- A member of A rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+- A member of A Rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
   - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
   - Once created, the Admins and the QA Team will be tagged into the thread.
 - A list of members eligible to vote will be established. An eligible member is one who:
@@ -156,7 +156,7 @@ Should the outcome be in favour of an override being applied, the following will
 2. The overall results of the poll will be shared publicly at an aggregate level; no individual user's response will be made known.
 3. An update will be provided via #game-additions.
 
-The outcome may not be challenged again, absent extenuating circumstances (eg: a material game update), for one year after the closing of the thread.
+The outcome may not be challenged again, absent extenuating circumstances (e.g. a material game update), for one year after the closing of the thread.
 
 ### Unsuccessful override
 

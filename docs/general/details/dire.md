@@ -31,7 +31,7 @@ Typically the 'intended' and 'recognised' components of DIRE are less ambiguous,
 Developer-intended covers elements explicitly included in a game. This may come in the form of:
 - Completion of the game itself (where a finite end exists)
 - Beating in-game times on individual levels set out within the game
-- Finishing a challenging mode that is unlocked after first completion of the game (eg: a higher difficulty, etc)
+- Finishing a challenging mode that is unlocked after first completion of the game (e.g. a higher difficulty, etc.)
 
 #### Examples include:
 -------
@@ -50,10 +50,10 @@ The developer has created the game; beating the final boss on the highest diffic
 Developer-recognised elements of a game are those where something is provided to the player for accomplishing a feat.
 
 This may come in the form of:
-- A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (eg: Ubisoft Connect achievements for Trials Rising)
+- A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (e.g. Ubisoft Connect achievements for Trials Rising)
    - Achievements on the RetroAchievements (**RA**) platform do not in and of themselves represent developer recognition, as the achievements are (typically) set by 'RA developers' not associated with the original game.
    - To the extent that an RA achievement aligns with items intended / recognised / encouraged by the original developers though, these can be used as a proxy for a feat's completion.
-- In-game unlocks or rewards (eg: a new character skin, a medal next to your in-game profile, a new title screen background)
+- In-game unlocks or rewards (e.g. a new character skin, a medal next to your in-game profile, a new title screen background)
 - Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site.
 
 #### Examples include:
@@ -79,7 +79,7 @@ The 'encouraged' component of DIRE is arguably the least clear-cut.
 
 **Developer encouragement** may come in the form of:
 - Comments written within a game's manual
-- Text within credits (eg: "Bet you couldn't beat it under 100 deaths; we couldn't!")
+- Text within credits (e.g. "Bet you couldn't beat it under 100 deaths; we couldn't!")
 - Fixed target times/scores without a reward associated with their being beaten
    - Where and how the time/score is presented may impact whether it is listed as a [Primary](/general/details/objectives#primary-objectives-pos) or [Secondary](/general/details/objectives#secondary-objectives-sos) objective.
    - Being displayed prominently through regular gameplay, or frequent exposure in a user interface which is encountered regularly and consistently throughout the game, would likely see it listed as a Primary Objective.
@@ -91,7 +91,7 @@ The end of each level has a 'CEO time' shown - beating it has no in-game, nor St
 
 
 #### What isn't developer encouragement?
-Where a challenge is implied or referenced by a character within the game (irrespective of whether that implication or reference is made in-character [eg: boasting/gloating], tongue-in-cheek, portrayed as a joke, or made in passing), and where the developer does not provide a reward/recognition for accomplishing the challenge.
+Where a challenge is implied or referenced by a character within the game (irrespective of whether that implication or reference is made in-character [e.g. boasting/gloating], tongue-in-cheek, portrayed as a joke, or made in passing), and where the developer does not provide a reward/recognition for accomplishing the challenge.
 
 
 #### Examples include:

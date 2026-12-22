@@ -110,9 +110,9 @@ The category-specific titles/roles are awarded based on total earned points, irr
 | Bullet Hell Expert | 500+ points in Bullet Hell games | Red |
 | Bullet Hell Master | 1000+ points in Bullet Hell games | Red |
 | Bullet Hell Grandmaster | 2000+ points in Bullet Hell games | Black |
-| First-Person Expert | 500+ points in First-Person games | Red |
-| First-Person Master | 1000+ points in First-Person games | Red |
-| First-Person Grandmaster | 2000+ points in First-Person games | Black |
+| First Person Expert | 500+ points in First Person games | Red |
+| First Person Master | 1000+ points in First Person games | Red |
+| First Person Grandmaster | 2000+ points in First Person games | Black |
 | Platformer Expert | 500+ points in Platformer games | Red |
 | Platformer Master | 1000+ points in Platformer games | Red |
 | Platformer Grandmaster | 2000+ points in Platformer games | Black |
@@ -120,7 +120,7 @@ The category-specific titles/roles are awarded based on total earned points, irr
 | Strategy Master | 1000+ points in Strategy games | Red |
 | Strategy Grandmaster | 2000+ points in Strategy games | Black |
 
-It is possible to have an 'Expert' role without having fully cleared any individual game (eg: points from lower-POs in T5+ games).
+It is possible to have an 'Expert' role without having fully cleared any individual game (e.g. points from lower-POs in T5+ games).
 
 ::: warning Role hierarchy
 Within each category, higher threshold roles/titles will replace the one below it once achieved.  
@@ -181,7 +181,7 @@ Unlike titles/roles in previous sections, if a game has additional POs or requir
 
 ::: warning Interactions with SOs
 To be eligible for a title/role from a high-valued game, the user <u>must have all POs earned</u>.  
-If a user with all POs earned completes Secondary Objectives that push the points earned in the game over a new title/role colour threshold (150, 200, 400 etc), the user will be eligible for the role with the 'higher colour'.
+If a user with all POs earned completes Secondary Objectives that push the points earned in the game over a new title/role colour threshold (150, 200, 400 etc.), the user will be eligible for the role with the 'higher colour'.
 
 A user <u>does not need to have earned all SOs</u> to be eligible for a higher title/role colour.
 
@@ -408,13 +408,13 @@ Games with multiple categories assigned **only count completions towards one of 
 
 | Title / Role | Requirements |
 | :----------- | :---- |
-| C+ | • C Rank<br>• <u>5 point</u> game completed in every category |
-| B+ | • B Rank<br>• <u>5 point</u> game completed in every category<br>• 25 points in every category<br>• At least 1 T3 (or higher) game completed in any category<br>• 3 COs that are not site achievements |
-| A+ | • A Rank<br>• <u>5 point</u> game completed in every category<br>• 50 points in every category<br>• At least 1 T4 (or higher) game completed in any category<br>• 5 COs that are not site achievements<br>• 5 site achievements |
-| S+ | • S Rank<br>• <u>5 point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate genres (each game counts for only one of its genres) |
-| SS+ | • SS Rank<br>• <u>5 point</u> game completed in every category<br>• 250 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least two different categories</u> (min. 2 T5s+)<br>• 15 COs that are not site achievements<br>• 20 site achievements<br>• At least one objective earned from games of 20 separate genres (each game counts for only one of its genres)<br>• Either 25 Bounty Points or 25 Casino Score |
-| SSS+ | • SSS Rank<br>• <u>5 point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• 20 COs that are not site achievements<br>• 30 site achievements<br>• At least one objective earned from games of 30 separate genres (each game counts for only one of its genres)<br>• Either 50 Bounty Points or 50 Casino Score |
-| EX+ | • EX Rank<br>• <u>5 point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• At least 1 T4 or higher game in every category<br>• T4 Enthusiast OR T5 Enthusiast<br>• [Challenge Enthusiast](#tier-specific) OR [(Black) Omnipotent or Grandmaster of All](#category-specific)<br>• 25 COs that are not site achievements<br>• 35 site achievements<br>• At least one objective earned from games of 40 separate genres (each game counts for only one of its genres)<br>• Either 75 Bounty Points or 75 Casino Score, or 50 in both|
+| C+ | • C Rank<br>• <u>5-point</u> game completed in every category |
+| B+ | • B Rank<br>• <u>5-point</u> game completed in every category<br>• 25 points in every category<br>• At least 1 T3 (or higher) game completed in any category<br>• 3 COs that are not site achievements |
+| A+ | • A Rank<br>• <u>5-point</u> game completed in every category<br>• 50 points in every category<br>• At least 1 T4 (or higher) game completed in any category<br>• 5 COs that are not site achievements<br>• 5 site achievements |
+| S+ | • S Rank<br>• <u>5-point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate genres (each game counts for only one of its genres) |
+| SS+ | • SS Rank<br>• <u>5-point</u> game completed in every category<br>• 250 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least two different categories</u> (min. 2 T5s+)<br>• 15 COs that are not site achievements<br>• 20 site achievements<br>• At least one objective earned from games of 20 separate genres (each game counts for only one of its genres)<br>• Either 25 Bounty Points or 25 Casino Score |
+| SSS+ | • SSS Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• 20 COs that are not site achievements<br>• 30 site achievements<br>• At least one objective earned from games of 30 separate genres (each game counts for only one of its genres)<br>• Either 50 Bounty Points or 50 Casino Score |
+| EX+ | • EX Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• At least 1 T4 or higher game in every category<br>• T4 Enthusiast OR T5 Enthusiast<br>• [Challenge Enthusiast](#tier-specific) OR [(Black) Omnipotent or Grandmaster of All](#category-specific)<br>• 25 COs that are not site achievements<br>• 35 site achievements<br>• At least one objective earned from games of 40 separate genres (each game counts for only one of its genres)<br>• Either 75 Bounty Points or 75 Casino Score, or 50 in both|
 
 ### Sage of the Six Paths
 
