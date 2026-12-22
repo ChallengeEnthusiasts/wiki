@@ -108,6 +108,18 @@ Application of multiple categories to a single game should only be made when the
 
 There is a soft "60/40" threshold for the application of 2 categories - if the defining source of difficulty for the game from a single category exceeds 60% (e.g. a 70/30 split), then the game will have just a single category assigned.
 
+### Interaction with Secondary Objectives
+
+A game's category will always be defined by its PO content.
+
+Should a game have [SOs](/general/details/objectives#secondary-objectives-sos) with gameplay elements that are not aligned with its PO content, the game would be eligible to have multiple categories applied should **all** of the following apply:
+- the value of the SOs comprise at least 40% of the game's total value (POs + SOs)
+- were the SOs assessed on their own merits, ignoring the PO content, a non-primary category would be applied
+
+For example, a 10-point Platformer with a single 50-point SO for completing a Shoot 'Em Up [Bullet Hell] - the game would be categorised as both Platformer (due to the POs) and Bullet Hell (due to the SOs).
+
+By contrast, a 200-point Bullet Hell game with a single 40-point Platformer SO would not be eligible to have the Platformer category applied to it, as the Platformer content does not reach the overall "60/40" threshold.
+
 ### Situations requiring Admin approval
 
 #### More than 2 categories
@@ -123,7 +135,7 @@ Due to the implications set out above, it is unlikely a game higher than [Tier 1
 
 For the same reasons as set out above, the potential implications of multiple categories being applied to a high-tier game can be material to a number of aspects of CE.
 
-A game being put forward for multiple categories, **with a value of 100 or more** requires Admin approval.
+A game being put forward for multiple categories **with a value of 100 or more** requires Admin approval.
 
 
 ## FAQ
