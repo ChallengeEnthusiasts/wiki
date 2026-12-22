@@ -73,7 +73,7 @@ Regardless of difficulty, we don't allow these games:
 - Games where the challenge can be hidden between thousands of hours of casual gameplay
 - Games that don't meet our [quality guidelines](#quality-guidelines)
 - Digitally-distributed games without a developer-provided download option for the game
-  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc), or hosted on a developer's website/similar.
+  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc.), or hosted on a developer's website/similar.
 
 Games on Early Access are subject to some scrutiny. It'd be better if **their core gameplay loop is finished or abandoned**, otherwise they may be left on hold.
 
@@ -125,8 +125,8 @@ Include pertinent details as to why the game did not feel sufficiently difficult
 - "The PO(s) took me 2h - An update was made to the game that rebalanced the game, making it too easy"
 
 From there, the [GA staff](/general/staff#game-additions-staff-ga) will seek further feedback, according to this general guidance:
-- If there a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc).
-- If there a high number of clearers, active users may be pinged for input initially. If there a general consensus, no further pings to be required.
+- If there are a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc.).
+- If there are a high number of clearers, active users may be pinged for input initially. If there is a general consensus, no further pings to be required.
 
 The number of clearers to ping will be at the discretion of the GA staff member handling the matter, but shouldn't be less than 10-20% of the total number.
  
@@ -135,7 +135,7 @@ The next step will require a level of judgement, but may take one of several for
 - Seeking further input from clearers not pinged initially, if there is a sufficient user base
 - *(Hypothetical):* Application of the "Site Eligibility Under Dispute" [information tag](/general/details/tags#information-tags) to the game should there be limited available input, or conflicting viewpoints
   - The thread will remain open, and further input from new clearers will be required.
-  - The number of new clearers' input should be informed by the user base (eg: a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3).
+  - The number of new clearers' input should be informed by the user base (e.g. a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3).
 
 
 ## Quality Guidelines
@@ -155,7 +155,7 @@ In general, there are three similar, but slightly distinct concepts:
 - The game has a challenge that is an obvious meme or was designed specifically to not be possible, or extremely unreasonable. An example of this might include a game where it is otherwise well made, but has a challenge to hit the same frame perfect jump every 10 seconds for an hour straight. In this case, if the game has other reasonable challenges, the one challenge in question may be excluded or made into a [CO](/general/details/objectives#community-objectives-cos), and the rest of the challenges can be preserved.
 
 ### Low Effort
-- The game is an obvious asset flip with barely any development put into it. The assets may be stock, the physics are poorly made or clunky, and the developer or series is well known for consistently pushing out similar quality games.
+- The game is an obvious asset flip with barely any development put into it. The assets may be stock, the physics are poorly made or clunky, and the developer or series is well-known for consistently pushing out similar quality games.
 - The game is identical to an already existing more popular game without adding in any kind of novelty. Getting Over It spawned a lot of clones, but in many cases, there are enough differences that they can be considered to have added enough novelty to be worthwhile. This will obviously be subject to context.
 - The game has little to no redeemable gameplay qualities. While this one is highly subjective, there are likely to be cases every so often where the game is just extremely bad all around despite being novel and coded properly. Let this point be reserved for [admins](/general/staff#administrators) and a unanimous Game Additions staff decision. A game simply not being fun is not nearly a justifiable enough reason for removing from the site.
 

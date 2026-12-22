@@ -53,7 +53,7 @@ This may come in the form of:
 - A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (e.g. Ubisoft Connect achievements for Trials Rising)
    - Achievements on the RetroAchievements (**RA**) platform do not in and of themselves represent developer recognition, as the achievements are (typically) set by 'RA developers' not associated with the original game.
    - To the extent that an RA achievement aligns with items intended / recognised / encouraged by the original developers though, these can be used as a proxy for a feat's completion.
-- In-game unlocks or rewards (eg: a new character skin, a medal next to your in-game profile, a new title screen background)
+- In-game unlocks or rewards (e.g. a new character skin, a medal next to your in-game profile, a new title screen background)
 - Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site
 
 #### Examples include:
