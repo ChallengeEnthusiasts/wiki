@@ -20,7 +20,7 @@ A list of the available solo rolls, their criteria, the casino score bonuses/cos
 
 ## Solo rolls - Time-limited
 
-::: info COOLDOWNS
+::: info Cooldowns
 For timed rolls, the listed cooldown only comes into effect if a roll is not completed within the roll's timeframe.
 
 Should a given roll be completed successfully, a user can choose to roll again immediately if desired.
@@ -151,7 +151,7 @@ Should a given roll be completed successfully, a user can choose to roll again i
 -----
 ### Russian Roulette
 
-::: warning BOT IMPLEMENTATION
+::: warning Bot implementation
 This is the only standard (non-event) roll which has yet to be implemented within the CE Bot.
 
 Please ping ```@folkius``` in ```#casino``` with your list of six games (see below).
@@ -191,7 +191,7 @@ Various factors are impacted by the selected Tier, and are set out below:
 | **CS on Win \/ Fail** | +1 / -1 | +2 / -1 | +4 / -2 | +8 / -4 | +20 / -10 |
 | **Reroll cooldown** | 10 weeks | 8 weeks | 6 weeks | 4 weeks | 2 weeks |
 
-::: tip CONCURRENT ROLLS
+::: tip Concurrent rolls
 You may have up to 5 concurrent Soul Mates rolls, with different partners.
 
 Attempting to change tier with the same player will count as a reroll.
@@ -212,7 +212,7 @@ Attempting to change tier with the same player will count as a reroll.
 | **CS on Win \/ Fail** | +10 / -2 |
 | **Reroll cooldown** | Three months (from time of roll) |
 
-::: warning NOTE
+::: warning Note
 The two participants may choose how to split the games between them. For example:
 
 Player A could complete 1 game and Player B completes 3 games.  
@@ -239,11 +239,11 @@ The casino score earned varies based on the tier of game rolled.
 | :----------- | :---- | :---- | :---- | :---- | :---- |
 | **CS on Win \/ Fail** | +1 / -1 | +2 / -1 | +4 / -2 | +8 / -3 | +20 / -7 |
 
-::: info NOTE
+::: info Note
 Each user will only earn the points associated with the game they rolled.
 :::
 
-::: tip CONCURRENT ROLLS
+::: tip Concurrent rolls
 You may have up to 5 concurrent Destiny Alignment rolls, with different partners.
 :::
 

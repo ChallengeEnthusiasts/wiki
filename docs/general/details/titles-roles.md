@@ -8,7 +8,7 @@ description: Explanation of all roles currently present on the server.
 Users registered on the site are eligible to earn titles that will appear on your profile.
 A number of these titles are also awarded as roles to a user's Discord profile on the CE server.
 
-::: warning IMPLEMENTATION
+::: warning Implementation
 As at the time of this page's writing, titles are not yet implemented on the site.
 
 This functionality is expected at a future point in time.
@@ -36,7 +36,7 @@ These titles / roles are awarded based on total points earned.
 | SSS Rank | 7,500+ total points | Red |
 | EX Rank | 10,000+ total points | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 These titles/ranks will be determined based on current point totals. Should a game change in value and a user's earned points reduce, the user will 'drop down' a rank (with an accompanying title/role change).
 :::
 
@@ -48,7 +48,7 @@ In addition to the total points-based ranks above, there are [Rank+ titles/roles
 
 These titles / roles are awarded based on position on the various leaderboards on CE.
 
-::: danger Title / Role retention
+::: danger Title / role retention
 These titles / roles are dynamic, and are only retained if currently meeting the criteria.  
 They can be lost.
 :::
@@ -68,13 +68,13 @@ These titles / roles are awarded based on points earned from completed games (al
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | T1 Enthusiast | Obtain 500+ points from completed T1 games | Green |
-| T2 Enthusiast | Obtain 1000+ points from completed T2 games | Yellow |
-| T3 Enthusiast | Obtain 1500+ points from completed T3 games | Orange |
-| T4 Enthusiast | Obtain 2000+ points from completed T4 games | Red |
-| T5 Enthusiast | Obtain 2500+ points from completed T5 (or higher) games | Black |
+| T2 Enthusiast | Obtain 1,000+ points from completed T2 games | Yellow |
+| T3 Enthusiast | Obtain 1,500+ points from completed T3 games | Orange |
+| T4 Enthusiast | Obtain 2,000+ points from completed T4 games | Red |
+| T5 Enthusiast | Obtain 2,500+ points from completed T5 (or higher) games | Black |
 | Challenge Enthusiast | Obtain all other tier-enthusiast roles | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, these titles cannot be lost.  
 For example, if a game has a new PO added and moves from Tier 3 to Tier 4, 'T3 Enthusiast' would not be lost.
 :::
@@ -85,7 +85,7 @@ For the enthusiast roles, <u>all POs must be completed</u> for a game to be cons
 
 For games with SOs, if earning an SO (after having all POs earned) pushes the total earned points in a game above a certain tier, the game will count for that higher tier for the purposes of the enthusiast roles.
 
-::: info FOR EXAMPLE
+::: info For example
 - [Hollow Knight](https://cedb.me/game/ec1f8e58-b184-496c-a9aa-678876d9dc7b) has one SO worth 150, and POs worth 150.  
    Completing all POs (only) will mean the game contributes to the Tier 4 enthusiast role.  
    Completing the SO will mean the game contributes to the Tier 5 enthusiast role.
@@ -102,23 +102,23 @@ The category-specific titles/roles are awarded based on total earned points, irr
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | Action Expert | 500+ points in Action games | Red |
-| Action Master | 1000+ points in Action games | Red |
-| Action Grandmaster | 2000+ points in Action games | Black |
+| Action Master | 1,000+ points in Action games | Red |
+| Action Grandmaster | 2,000+ points in Action games | Black |
 | Arcade Expert | 500+ points in Arcade games | Red |
-| Arcade Master | 1000+ points in Arcade games | Red |
-| Arcade Grandmaster | 2000+ points in Arcade games | Black |
+| Arcade Master | 1,000+ points in Arcade games | Red |
+| Arcade Grandmaster | 2,000+ points in Arcade games | Black |
 | Bullet Hell Expert | 500+ points in Bullet Hell games | Red |
-| Bullet Hell Master | 1000+ points in Bullet Hell games | Red |
-| Bullet Hell Grandmaster | 2000+ points in Bullet Hell games | Black |
+| Bullet Hell Master | 1,000+ points in Bullet Hell games | Red |
+| Bullet Hell Grandmaster | 2,000+ points in Bullet Hell games | Black |
 | First Person Expert | 500+ points in First Person games | Red |
-| First Person Master | 1000+ points in First Person games | Red |
-| First Person Grandmaster | 2000+ points in First Person games | Black |
+| First Person Master | 1,000+ points in First Person games | Red |
+| First Person Grandmaster | 2,000+ points in First Person games | Black |
 | Platformer Expert | 500+ points in Platformer games | Red |
-| Platformer Master | 1000+ points in Platformer games | Red |
-| Platformer Grandmaster | 2000+ points in Platformer games | Black |
+| Platformer Master | 1,000+ points in Platformer games | Red |
+| Platformer Grandmaster | 2,000+ points in Platformer games | Black |
 | Strategy Expert | 500+ points in Strategy games | Red |
-| Strategy Master | 1000+ points in Strategy games | Red |
-| Strategy Grandmaster | 2000+ points in Strategy games | Black |
+| Strategy Master | 1,000+ points in Strategy games | Red |
+| Strategy Grandmaster | 2,000+ points in Strategy games | Black |
 
 It is possible to have an 'Expert' role without having fully cleared any individual game (e.g. points from lower-POs in T5+ games).
 
@@ -134,7 +134,7 @@ In addition to the titles/roles above, there are a number of titles/roles that r
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | Master of All | 500+ points in all categories simultaneously | Orange |
-| Grandmaster of All | 1000+ points in all categories simultaneously | Black |
+| Grandmaster of All | 1,000+ points in all categories simultaneously | Black |
 | Overpowered | 3,000 or more points in a single category | Red |
 | Omnipotent | Complete\* a T4+ game in each category | Red |
 | Omnipotent | Complete\* a T5 game in each category | Black |
@@ -144,9 +144,9 @@ In addition to the titles/roles above, there are a number of titles/roles that r
 
 Should a game have Secondary Objectives, and the point values from completed Secondary Objectives increase a user's earned points in a game above a given Tier threshold, the game will count towards the higher tier.
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, titles/roles from this section cannot be lost.  
-For example, if a game's value is later reduced and you fall below 2000 points in a category, the 'Grandmaster' title/role will be maintained.
+For example, if a game's value is later reduced and you fall below 2,000 points in a category, the 'Grandmaster' title/role will be maintained.
 :::
 
 
@@ -160,7 +160,7 @@ These titles / roles are awarded based on a user's CE Rating, either by category
 | Legend | Have an overall CR of over 3,000, with a CR of 100 in each category (New TBD) | Red (TBD) |
 | Legend of Legends | Have an overall CR of over 5,000, with a CR of 250 in each category (Change TBD) | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, titles/roles from this section cannot be lost.
 :::
 
@@ -175,7 +175,7 @@ These are split into 4 categories based on point thresholds:
 - Black Roles: 400-795 Points
 - White Roles: 800+ Points
 
-::: danger Title / Role retention
+::: danger Title / role retention
 Unlike titles/roles in previous sections, if a game has additional POs or requirements added, the title/role will not be maintained; the game must be completed (all Primary Objectives earned) to be awarded.
 :::
 
@@ -402,7 +402,7 @@ As with rank/colour roles on the Discord, if you prefer the a lower-tier "Rank+"
 
 The requirements for these titles are set out below; each new tier's requirements build on previous. For completeness, the full cumulative requirements for a given rank are listed out.
 
-::: info NOTE
+::: info Note
 Games with multiple categories assigned **only count completions towards one of them** for these roles, to maintain consistency of a multiple of 6 games required. This category can be your choice.
 :::
 

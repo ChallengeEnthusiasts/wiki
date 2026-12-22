@@ -54,7 +54,7 @@ This will do a full check of your Steam profile, and update your CE profile acco
    - [See below for syncing games played using Family Share](/general/the-basics#family-share-games)
 - Achievements unlocked for those games
 
-::: warning UPDATE FREQUENCY
+::: warning Update frequency
 A full account sync may only be requested every 15 minutes.
 
 This is in-part due to the limits placed upon external site access by Steam, and to assist the site manage its queue of requests to Steam.
@@ -72,7 +72,7 @@ A manual sync is typically faster than a full Steam account sync, given the amou
 
 Games not linked to your CE profile can be added individually this way, and the achievements associated with the game can likewise be synced.
 
-::: info UPDATE FREQUENCY
+::: info Update frequency
 Individual game syncing can be initiated a few times every 2 minutes.
 :::
 

@@ -3,8 +3,6 @@ title: Rules and Administration
 description: Full list of rules for the CE website and Discord server, as well as their principles and consequences of breaking them.
 ---
 
-# Rules and Administration
-
 This page sets out the rules for the use of both the CE Website and CE Discord server, as well as the principles governing these rules.
 
 [[toc]]
@@ -119,7 +117,7 @@ Separate to the rules that apply to the use of the CE Discord server, as set out
    Subject to the above guiding principles and rules being maintained, there should always be an avenue to reconciliation and reinstatement into the community.  
    Banned users seeking reinstatement should DM one of the admins.
 
-## Rule 0 / R0
+# Rule 0 / R0
 
 'Rule 0' is a process that can be summarised as 'an exceptions-based override of the standard CE guidelines documented in this wiki, subject to enough consensus that would warrant an exception'.
 
@@ -127,7 +125,7 @@ In the context of objective types, the R0 process relates to seeking a re-catego
 This may be from 'CO to SO', 'PO to CO' etc.
 
 The process by which this would be undertaken is as follows:
-- A member of A Rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+- A member of A Rank or higher must have a QA Team member create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
   - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
   - Once created, the Admins and the QA Team will be tagged into the thread.
 - A list of members eligible to vote will be established. An eligible member is one who:
@@ -147,17 +145,17 @@ Any game impacted by a Rule 0 override will be noted as an exception, and cannot
 
 Any other such changes would need to follow the same process, on their own specific merits.
 
-### Successful override
+## Successful override
 
 Should the outcome be in favour of an override being applied, the following will be actioned:
 
 1. The game's information box will be updated to note that particular objectives' categorisation has been overridden, and the date the override was made.
     - The impacted objective(s) will have information attached to them (the 'i' icon) specifying the same.
 2. The overall results of the poll will be shared publicly at an aggregate level; no individual user's response will be made known.
-3. An update will be provided via #game-additions.
+3. An update will be provided via ```#game-additions```.
 
 The outcome may not be challenged again, absent extenuating circumstances (e.g. a material game update), for one year after the closing of the thread.
 
-### Unsuccessful override
+## Unsuccessful override
 
 The same override may not be polled again for one year after the closing of the previous thread.

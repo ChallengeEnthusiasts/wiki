@@ -10,7 +10,7 @@ description: CE-designed objectives which attempt to encourage and reward users'
 A complete list of all site achievements can be found on the relevant game page on the site:  
 [- Challenge Enthusiasts -](https://cedb.me/game/76574ec1-42df-4488-a511-b9f2d9290e5d)
 
-#### Categories of site achievements
+### Categories of site achievements
 
 This page aims to document the site achievements as at 22 December 2026 (when this page was last edited), and categorise them for ease of access.  
 
@@ -20,7 +20,7 @@ These are split into the following categories of achievement:
 
 Some information may be present in the 'proof requirement' for each achievement, so it would be best to corroborate with the Site Achievements game page.
 
-#### Instructions to link the underlying game
+### Instructions to link the underlying game
 
 To be eligible for these achievements, please follow the below instructions:
 
@@ -42,7 +42,7 @@ At present there are 13 site achievements relating to interacting with the CE si
 |![5b225cd8-3148-4168-a885-ec437008b933](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8c8e0d5a5a98a4d91e74129dc263b57a3e4fa33a.jpg){width=65px height=65px}| Happy Anniversary | Be a continuous member of the Discord server for over a year. |
 |![3227393c-ca6d-4683-bf9f-cae5d15ced54](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6b5497b8f1c5b3cc5ddfdbb5abd73e8f7623f54a.jpg){width=65px height=65px}| Insert Tired Old Meme Here | Send over 9000 total messages in the Discord server. |
 |![dca000ee-39b7-4cfe-a7ca-c7205dc47e8a](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8fcc324a6b4c3f0383f1a3737353e9dff11f941d.jpg){width=65px height=65px}| Supporter (Retiring -> Award) | Have one of the Patreon Supporter roles or the Nitro Booster role. |
-|![f0970569-68bb-4f8f-8142-c5cb8d32a958](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/a33966b1aa06c1ff9c62c22dffc8413f589dafa6.jpg){width=65px height=65px}| Trivia Master | Obtain 1000 or more points from the CE Objective Quiz bot. |
+|![f0970569-68bb-4f8f-8142-c5cb8d32a958](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/a33966b1aa06c1ff9c62c22dffc8413f589dafa6.jpg){width=65px height=65px}| Trivia Master | Obtain 1,000 or more points from the CE Objective Quiz bot. |
 |![5fe47b6f-79c4-4471-aef1-6d6b28939089](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/416623ff9cd63202c5b685c12a923330ecef9601.jpg){width=65px height=65px}| Veteran | Be a member of the discord for over 3 years. |
 |![5436dae8-9856-4140-811b-96fab5f7ff23](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8a63c7875a70550f661c0292c961459764cf9dcc.jpg){width=65px height=65px}| That Belongs In A Museum! | Be placed on the Hall of Fame. |
 |![530a5240-2575-48ba-b0e0-51fe9e987956](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6bcf98cd683132a4c0f68d74762a35ff39ae1984.jpg){width=65px height=65px}| The 1% | Complete all primary objectives for a game that has a CE completion rate of less than or equal to 1.0%. |
@@ -173,17 +173,17 @@ At present there are 8 site achievements relating to CE Rating.
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
-|![17f057ed-7cce-4c70-ae45-6d40d9a63d46](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/be9faea9417e920aeee47e8f50992868c14b5308.jpg){width=65px height=65px}| Apex Instinct | Obtain a CR of 1000 or more in First Person games. |
-|![3c1f1170-271b-4411-bd22-e1666a1f124c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/b7ac0ab2acb5196196b8e29f9d2ae01f326a75c2.jpg){width=65px height=65px}| Immortal Wanderer | Obtain a CR of 1000 or more in Platformer games. |
-|![871aa97d-6f28-48fa-a237-23b5bb53be02](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/7c37487fa126b788f6b02d193652e71c6a7b43ae.jpg){width=65px height=65px}| Omniscient  | Obtain a CR of 1000 or more in Strategy games. |
-|![a55f85be-9f3f-41ca-9599-704dce6c853f](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/0e5b489000f11bcbe8658f8c62c27852460387be.jpg){width=65px height=65px}| Savant of Diversity | Obtain a CR of 1000 or more in Arcade games. |
-|![592a2696-3d95-48b6-9718-9788652909f9](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/1de07b7c3740bd60421272c9b9779fe9e164b669.jpg){width=65px height=65px}| True Last Boss | Obtain a CR of 1000 or more in Bullet Hell games. |
-|![8aa7a255-0480-4003-a060-8440c66cce45](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/4760dbe9940b3cfff83ded39455cae560982f611.jpg){width=65px height=65px}| Weapon of Mass Destruction | Obtain a CR of 1000 or more in Action games. |
-|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1500 or more in a single category. Exceptions exist for Strategy (1100+) and Action (1000+), due to available high-valued games. |
-|![dc5e3598-bb08-46a1-9d6c-fbdc02797496](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/62d1323f74770e4bceaa2023df1aa345b1cb2046.jpg){width=65px height=65px}| Off the Charts | Obtain an overall CR of 5000 or more. |
+|![17f057ed-7cce-4c70-ae45-6d40d9a63d46](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/be9faea9417e920aeee47e8f50992868c14b5308.jpg){width=65px height=65px}| Apex Instinct | Obtain a CR of 1,000 or more in First Person games. |
+|![3c1f1170-271b-4411-bd22-e1666a1f124c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/b7ac0ab2acb5196196b8e29f9d2ae01f326a75c2.jpg){width=65px height=65px}| Immortal Wanderer | Obtain a CR of 1,000 or more in Platformer games. |
+|![871aa97d-6f28-48fa-a237-23b5bb53be02](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/7c37487fa126b788f6b02d193652e71c6a7b43ae.jpg){width=65px height=65px}| Omniscient  | Obtain a CR of 1,000 or more in Strategy games. |
+|![a55f85be-9f3f-41ca-9599-704dce6c853f](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/0e5b489000f11bcbe8658f8c62c27852460387be.jpg){width=65px height=65px}| Savant of Diversity | Obtain a CR of 1,000 or more in Arcade games. |
+|![592a2696-3d95-48b6-9718-9788652909f9](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/1de07b7c3740bd60421272c9b9779fe9e164b669.jpg){width=65px height=65px}| True Last Boss | Obtain a CR of 1,000 or more in Bullet Hell games. |
+|![8aa7a255-0480-4003-a060-8440c66cce45](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/4760dbe9940b3cfff83ded39455cae560982f611.jpg){width=65px height=65px}| Weapon of Mass Destruction | Obtain a CR of 1,000 or more in Action games. |
+|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1,500 or more in a single category. Exceptions exist for Strategy (1,100+) and Action (1,000+), due to available high-valued games. |
+|![dc5e3598-bb08-46a1-9d6c-fbdc02797496](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/62d1323f74770e4bceaa2023df1aa345b1cb2046.jpg){width=65px height=65px}| Off the Charts | Obtain an overall CR of 5,000 or more. |
 
 
-## Genre
+## Genre tags
 
 At present there are 36 site achievements relating to [genre tags](/general/details/tags#genre-tags). Each requires earning 250 points across at least 10 games in the named genre.
 

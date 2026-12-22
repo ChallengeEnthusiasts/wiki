@@ -11,7 +11,7 @@ For objectives that have no associated achievements, or which ask for video/scre
 
 There is <u>no method of adding proof via the site</u> as at the time of this document's writing.
 
-::: tip INFO REQUIRED
+::: tip Info required
 Post the name of the game, the objective, a link to your CE profile, and the required proof.
 :::
 

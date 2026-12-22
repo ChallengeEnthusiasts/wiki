@@ -13,7 +13,7 @@ The formula for CR works as follows:
 
 where **n** is the ordering of your games by value (your highest game is considered the 0th highest, and no penalty is applied), and **V** is the value of the game.
 
-The maximum amount a game can contribute to the CR calculation is 1000, and any game worth more than 1000 points will be assumed to be worth 1000 points for the purpose of calculating CR.
+The maximum amount a game can contribute to the CR calculation is 1000, and any game worth more than 1,000 points will be assumed to be worth 1,000 points for the purpose of calculating CR.
 
 ::: info Example
  Assume a user had cleared The End is Nigh and Super Meat Boy, and obtained all achievements in Never Give Up except for the permadeath run.

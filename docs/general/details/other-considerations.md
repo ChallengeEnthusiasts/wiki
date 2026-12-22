@@ -106,7 +106,7 @@ Effectively, any action that may lead to an objective on the site being earned w
 
 CE operates on the assumption that these kinds of foul play are not utilised. If you are found to have cheated, there may be severe consequences.
 
-::: tip Past Cheating
+::: tip Past cheating
 CE recognises that users go through many phases in life, and may have cheated achievements (or similar) in the past for a number of reasons.
 
 It is expected that anyone looking to engage with the CE community and website will proactively identify to CE Staff (see: [Contacting Mods/Admins](/general/ticketing) ) instances where past actions have impacted the integrity of their CE profile (e.g. achievements unlocked using external programs).
@@ -114,7 +114,7 @@ It is expected that anyone looking to engage with the CE community and website w
 No 'black mark' will be placed on your CE account, and CE staff will advise on the best course of action to bring the user's CE profile back into good standing.
 :::
 
-::: danger Active Cheating
+::: danger Active cheating
 Any user found to be cheating will go through a process of being returned to E-rank and removed from the leaderboards. This may not be permanent if actions are taken to acknowledge and reverse the cheated games via an appeal ticket in our Discord server, but said user will be subject to more scrutiny during an unspecified period of time.
 
 Each user only has a chance to appeal once for active cheating, and if repeated they will be permanently removed from the leaderboards.

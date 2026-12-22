@@ -16,7 +16,7 @@ description: Built and maintained by our community, these bots are sure to enhan
 Built and maintained by our community, these bots are sure to enhance your experience. A brief introduction and their functionality is detailed below.
 
 
-::: info NOTE
+::: info Note
 The Challenge Enthusiasts staff does not manage these bots, and as a result is not responsible for issues with uptime or bugs you may find.
 :::
 
@@ -107,7 +107,7 @@ The image can be either a game header or the icon of an objective. You must answ
 
 The questions range between the name of game/objective, the amount of objectives in a game or the amount of CE points the game/objective is worth.
 
-As you answer questions correctly, you will earn (bot-specific) points. Some types of questions award more points than others. If you manage to get 1000 points, you will get a little award...!
+As you answer questions correctly, you will earn (bot-specific) points. Some types of questions award more points than others. If you manage to get 1,000 points, you will get a little award...!
 
 ### Image Puzzle
 

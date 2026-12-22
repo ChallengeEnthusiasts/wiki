@@ -10,7 +10,7 @@ We use a system of forum posts to add new games to our database or make changes 
 
 The following sections are an expanded ruling of what you would find in the forum.
 
-::: warning IMPORTANT
+::: warning Important
 Only users on *C Rank* and above can create a new recommendation post. 
 
 It is very difficult to be able to talk about values properly when you lack a frame of reference for the value suggestion. As such, we require a user to be C Rank to ensure at least some familiarity with the CE values.
@@ -22,7 +22,7 @@ Not everyone is going to always agree with your suggestions or assessment of a g
 
 It is ultimately up to the mods to assess the merits brought forward in a recommendation thread - they will more than likely ask you clarifying questions before making a decision, as well as pinging other people who may have also played the game in the group, referencing clear times of other people, etc. 
 
-::: danger BEFORE CREATING A RECOMMENDATION THREAD
+::: danger Before creating a recommendation thread
 1. Check if a thread for the game already exists - reopen an old thread, rather than creating a new one, to consolidate relevant discussion!
 2. Be available to respond to any questions regarding the game, the proposed objective structure etc.
 3. Have patience. The mods are all volunteers and do their best to curate a good addition/change. If it has been a full week without activity you may bump it up again if needed.

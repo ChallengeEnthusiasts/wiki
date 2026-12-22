@@ -51,11 +51,11 @@ An example of such an interaction is set out below.
 
 The below sections replicate the contents of the guidelines document (as linked above) to ensure the content readily available / visible for users.
 
-## 1. General information
+### 1. General information
 
 If the user wants a quick read of what to know / expect before opening a ticket, reading this chapter should suffice.
 
-### 1.1 Purpose
+#### 1.1 Purpose
 
 **1.1.1 Purpose of the ticket system**
 
@@ -71,7 +71,7 @@ This serves to give the accusers, the accused and staff members an orientation o
 
 These guidelines are not binding. However, their adherence is very much recommended for the sake of establishing and maintaining order, clarity and trust.
 
-### 1.2 Code of conduct
+#### 1.2 Code of conduct
 
 This section describes behavioural rules that should be followed.
 
@@ -99,21 +99,21 @@ The members involved should not hurry for a solution, for life is complicated an
 
 Failure to comply with this could mean an early closure of the ticket or removal from the ticket. 
 
-### 1.3 Notes
+#### 1.3 Notes
 
 Once closed and the subject dealt with and a period of time passes, the ticket will be transcribed for archival for the mod staff only unless its contents are deemed too sensitive to keep within the channels of the server.
 
 Tickets may be handled at their own pace.
 
-## 2. Cheat reports
+### 2. Cheat reports
 
 Cheat reports include insights into the potential doubt of the validity of proof submission of a member of the server, or the related achievements of any objective.
 
-### 2.1 Submitting a report
+#### 2.1 Submitting a report
 
 With the integration of the ticket system, cheat reports are to be submitted via the ticket system if possible, since this will be the official way to handle these situations.
 
-### 2.2 Involved parties
+#### 2.2 Involved parties
 
 **2.2.1 Accuser**
 
@@ -142,7 +142,7 @@ If the accused decides against joining the thread, they may still participate in
 
 However, even the mediator has to adhere to the Codes of Conduct, meaning that they shall not share screen caps or quotations of messages without the agreement of all involved.
 
-### 2.3 Process
+#### 2.3 Process
 
 **2.3.1 Accusation**
 
@@ -156,7 +156,7 @@ The accused is notified of the accusation, and will be given an opportunity to c
 
 Staff will consider all available information provided, and communications held, to reach a conclusion on the matter.
 
-### 2.4 Possible consequences
+#### 2.4 Possible consequences
 
 **2.4.1 No consequence**
 
@@ -182,17 +182,17 @@ If the previous conditions against the accused meet and it’s a repeated situat
 
 Furthermore, a member banned in this way may not come back for an extended period of time
 
-## 3. Server reports
+### 3. Server reports
 
 Server reports include reports on the behaviour of other server members.
 
-### 3.1 Submitting a report
+#### 3.1 Submitting a report
 
 With the integration of the ticket system, server reports now possess an official avenue of submission.
 
 Unlike cheat reports, it’s not mandatory for a server report to be submitted via a ticket if the subject matter is deemed too sensitive. However, if the notified staff moderator does not deem the subject matter as too sensitive, they may ask the accuser to submit their report via a ticket instead for further discussion.
 
-### 3.2 Involved parties
+#### 3.2 Involved parties
 
 **3.2.1 Accuser**
 
@@ -217,13 +217,13 @@ If the accused is not added to the thread, they may still participate in the dis
 
 However, even the mediator has to adhere to the Codes of Conduct, meaning that they shall not share screen caps or quotations of messages without the agreement of all involved.
 
-### 3.3 Process
+#### 3.3 Process
 
 The general process has yet to be detailed, but it would generally involve time, many questions being asked and an opportunity for any party to speak to their heart’s content.
 
 After enough information is recompiled, the staff team will come up with a conclusion and announce it to all parties.
 
-### 3.4 Possible consequences
+#### 3.4 Possible consequences
 
 **3.4.1 No consequence**
 
@@ -259,7 +259,7 @@ If the staff deems the circumstances surrounding the accused way too heavy to le
 
 Additionally, the thread will be archived if allowed.
 
-## 4. Suggestions
+### 4. Suggestions
 
 If needing to engage with the staff for private suggestions (for example, something to award to the server, secret ideas of events or just general feedback), a more relaxed ticket is allowed to be created.
 

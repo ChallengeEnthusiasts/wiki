@@ -22,7 +22,7 @@ See the "[CE Mountain Analogy](/general/details/ce_mountain)" for additional det
 
 Points in objectives use a linear ladder in steps of 5. The higher an objective is valued, the higher its difficulty is estimated to be.
 
-::: tip NOTE
+::: tip Note
 The points allocated to an objective aren't necessarily a 1:1 reflection of the effort required to complete the objectives - multiple circumstances are taken into account, such as the variety and/or nature of challenges, multiplier penalty applied for T6s and T7s, intensity, amount of objectives done beforehand, whether there is a substantial amount of non-challenging content, etc.
 :::
 
@@ -30,7 +30,7 @@ The values of games on the site, and especially in the case of high-tier games, 
 
 Rather, the point values are intended to represent an averaged value amongst the clearers at the time, relative to the effort *they* put in, not as an estimate of how hard the game would be to non-clearers.
 
-::: info TO ILLUSTRATE
+::: info To illustrate
 Where a game is only cleared by a single person, the point value will reflect *their* experience with the game. To the extent this person's experience differs materially to subsequent clearers (e.g. due to the presence of new strategies), there might be a large shift in points following subsequent clears.
 :::
 
@@ -43,7 +43,7 @@ Five more players clear the game, with each of them taking approximately 50 hour
 
 The game is re-valued at 150 points, or half of the original valuation.
 
-::: tip NOTE
+::: tip Note
 This hypothetical example is not intended to directly correlate to how the value of games are evaluated, and is for illustration only.
 
 There will inevitably be a level of nuance and judgement required in valuing games, particularly at higher values. This will vary based on the nature of the challenge.
@@ -57,7 +57,7 @@ The 'tier' of a game is informed by its total value. Once the total value of a g
 Tiers aim to group games of broadly similar difficulties/efforts. Whilst there may be debate as to the total value of a given game, unless a game is right on the threshold of moving up/down a tier, there should generally be a consensus that games of a higher tier will require more effort, or be more difficult to fully complete, than a game in a lower tier.
 
 ::: info
-For the below definitions, a person new to the category would be considered anyone who has played few or no games in that category before. A category expert would be someone who has completed a few high tiered games in that category or is at the "master” level (1000+ points).
+For the below definitions, a person new to the category would be considered anyone who has played few or no games in that category before. A category expert would be someone who has completed a few high tiered games in that category or is at the "master” level (1,000+ points).
 :::
 
 ### Tier 1 

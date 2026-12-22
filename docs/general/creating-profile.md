@@ -5,7 +5,7 @@ description: Steps to register and start chasing challenges.
 
 # Creating a profile on the site
 
-::: warning PLEASE NOTE
+::: warning Please note
 **A Steam account is required for your profile to appear on our site.** We don't support other login methods for the time being.
 :::
 
