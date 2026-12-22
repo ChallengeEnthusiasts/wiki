@@ -59,13 +59,14 @@ Two things need to be true for it to be problematic in the context of a CE chall
 2. The action taken by the player returns them to some previous state of the game prior to the situation in which they were likely to die.
 
 Points of clarification:
-- From point 1, if a player uses quit to menu, but are not in a state of guaranteed or likely death, a run would not be disqualified.
+- From point 1, if a player uses quit to menu, but they are not in a state of guaranteed or likely death, a run would not be disqualified.
   - An example would be accidentally selecting a level they'd already completed in a [Super Meat Boy](https://cedb.me/game/3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d) deathless chapter. Leaving to the overworld before having moved your character is not quitting to menu to avoid death.
 - From point 2, if the action a player takes alters the course of gameplay, but does not rewind time, then using it to save yourself from death is acceptable.
   - One example might be a game with multiple characters that can be switched between - if the user is playing as a character who is in the process of falling into a pit, but can pause the game, switch to a character with a double jump, unpause, and then use the mid-air jump to get out of the pit before dying.  
   This is a gameplay mechanic where pausing to perform some action to save yourself would be acceptable.
 - Whilst the term q2m refers to the use of a 'menu', the definition applies to circumstances where a 'restart room' (or similar) action may be bound to a particular key.
-  - For example, the game [Garbanzo Quest](https://cedb.me/game/76ee4be2-007a-4df5-a452-a4fb040553e1) has an option to bind "Restart Room" and "Return to Overworld" to keys on a keyboard/controller. The use of these bound buttons don't explicitly invoke the use of a menu, but enable 'returning to a previous point in gameplay'. As such, they fall within the q2m definition.
+  - Example 1 - [Garbanzo Quest](https://cedb.me/game/76ee4be2-007a-4df5-a452-a4fb040553e1) has an option to bind "Restart Room" and "Return to Overworld" to keys on a keyboard/controller. The use of these bound buttons don't explicitly invoke the use of a menu, but enable 'returning to a previous point in gameplay'. As such, they fall within the q2m definition.
+  - Example 2 - [Katana Zero](https://cedb.me/game/1d41d4eb-b72f-42cf-a02c-e356edb5442e) has a similar room restart feature. Using this at the start of a level/screen, before having moved, to make cycles consistent would be acceptable. By contrast, using the feature after having started the gameplay of a level/screen (e.g. having engaged with enemies but not executed in line one's practiced approach) would not be acceptable.
 
 ### Historical treatment
 
