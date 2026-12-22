@@ -10,9 +10,9 @@ description: CE-designed objectives which attempt to encourage and reward users'
 A complete list of all site achievements can be found on the relevant game page on the site:  
 [- Challenge Enthusiasts -](https://cedb.me/game/76574ec1-42df-4488-a511-b9f2d9290e5d)
 
-#### Categories of site achievements
+### Categories of site achievements
 
-This page aims to document the site achievements as at 2025/12/22 (when this page last edited), and categorise them for ease of access.  
+This page aims to document the site achievements as at 22 December 2026 (when this page was last edited), and categorise them for ease of access.  
 
 These are split into the following categories of achievement:
 
@@ -20,19 +20,13 @@ These are split into the following categories of achievement:
 
 Some information may be present in the 'proof requirement' for each achievement, so it would be best to corroborate with the Site Achievements game page.
 
-#### Instructions to link the underlying game
+### Instructions to link the underlying game
 
 To be eligible for these achievements, please follow the below instructions:
 
-1. Download the game "[A CHALLENGE](http://store.steampowered.com/app/613920)", which is linked to the Site Achievements page on the site.
+1. While logged in to CE, browse to the [- Challenge Enthusiasts -](https://cedb.me/game/76574ec1-42df-4488-a511-b9f2d9290e5d) page.
 
-2. You might need to download ```Steam 360 Video Player```, which should already be in your Steam library under the "Tools" section, and run that first.
-
-3. Launch "A CHALLENGE" for a few minutes so it shows in your 'recently played' games list on your Steam profile.
-
-4. Update your CE profile - the site should should then associate your the page with your CE profile.
-
-
+2. Click the "add to game list" button, located under the Completion Progress information on the right side of the page.
 
 ## Community
 
@@ -44,11 +38,11 @@ At present there are 13 site achievements relating to interacting with the CE si
 |![37e30172-295d-41e8-b7f2-8d89bc45f2d9](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/c5b3b458d21313cbe294773e070d158b56e1e909.jpg){width=65px height=65px}| "I'll add it to the backlog." | Own 365 or more site-listed games. |
 |![07df85d0-d166-4b96-95e7-5af2f97c2123](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/1a053cd1cfc43523ee9c7843f61c747a73c3fa99.jpg){width=65px height=65px}| Appraised for Days | Obtain "P" Rank. |
 |![66de7445-efa8-40c8-8945-bc87c1022532](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/c354c9b88a130be1d0934fab624f085aeea3d915.jpg){width=65px height=65px}| Behind the Scenes (Retiring -> Award) | Give feedback in an official poll or feedback form. |
-|![a5b7deef-a34c-43ba-bebb-0f8164b29b73](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/7d500bc24063b45a4023e8bc877f73cc702247a6.jpg){width=65px height=65px}| Chase the Rainbow | Obtain a role of every color (see verification requirements for specific required colors). |
-|![5b225cd8-3148-4168-a885-ec437008b933](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8c8e0d5a5a98a4d91e74129dc263b57a3e4fa33a.jpg){width=65px height=65px}| Happy Anniversary | Be a continuous member of the discord for over a year. |
-|![3227393c-ca6d-4683-bf9f-cae5d15ced54](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6b5497b8f1c5b3cc5ddfdbb5abd73e8f7623f54a.jpg){width=65px height=65px}| Insert Tired Old Meme Here | Send over 9000 total messages in the discord. |
+|![a5b7deef-a34c-43ba-bebb-0f8164b29b73](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/7d500bc24063b45a4023e8bc877f73cc702247a6.jpg){width=65px height=65px}| Chase the Rainbow | Obtain a role of every colour (see verification requirements for specific required colors). |
+|![5b225cd8-3148-4168-a885-ec437008b933](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8c8e0d5a5a98a4d91e74129dc263b57a3e4fa33a.jpg){width=65px height=65px}| Happy Anniversary | Be a continuous member of the Discord server for over a year. |
+|![3227393c-ca6d-4683-bf9f-cae5d15ced54](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6b5497b8f1c5b3cc5ddfdbb5abd73e8f7623f54a.jpg){width=65px height=65px}| Insert Tired Old Meme Here | Send over 9000 total messages in the Discord server. |
 |![dca000ee-39b7-4cfe-a7ca-c7205dc47e8a](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8fcc324a6b4c3f0383f1a3737353e9dff11f941d.jpg){width=65px height=65px}| Supporter (Retiring -> Award) | Have one of the Patreon Supporter roles or the Nitro Booster role. |
-|![f0970569-68bb-4f8f-8142-c5cb8d32a958](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/a33966b1aa06c1ff9c62c22dffc8413f589dafa6.jpg){width=65px height=65px}| Trivia Master | Obtain 1000 or more points from the CE Objective Quiz bot. |
+|![f0970569-68bb-4f8f-8142-c5cb8d32a958](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/a33966b1aa06c1ff9c62c22dffc8413f589dafa6.jpg){width=65px height=65px}| Trivia Master | Obtain 1,000 or more points from the CE Objective Quiz bot. |
 |![5fe47b6f-79c4-4471-aef1-6d6b28939089](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/416623ff9cd63202c5b685c12a923330ecef9601.jpg){width=65px height=65px}| Veteran | Be a member of the discord for over 3 years. |
 |![5436dae8-9856-4140-811b-96fab5f7ff23](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/8a63c7875a70550f661c0292c961459764cf9dcc.jpg){width=65px height=65px}| That Belongs In A Museum! | Be placed on the Hall of Fame. |
 |![530a5240-2575-48ba-b0e0-51fe9e987956](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/6bcf98cd683132a4c0f68d74762a35ff39ae1984.jpg){width=65px height=65px}| The 1% | Complete all primary objectives for a game that has a CE completion rate of less than or equal to 1.0%. |
@@ -57,12 +51,12 @@ At present there are 13 site achievements relating to interacting with the CE si
 
 ## Game completions
 
-At present there are 9 site achievements relating to completing games (obtaining all POs).
+At present there are 15 site achievements relating to completing games (obtaining all [POs](/general/details/objectives#primary-objectives-pos)).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
 |![23eb08d0-11ab-4917-9c67-0851a5b9008c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/86e96cbfb4e05dcd9753b9885b3bb31cc373ad34.jpg){width=65px height=65px}| Challenge Sequence | Complete all primary objectives in a game worth 5 points, do the same for each increment of 5 up to and including 100. |
-|![497345b5-275b-4d65-973a-fd49321c4c55](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/b59aae0f5c1d05a2b6c59a9afd8ebf4c16441c5a.jpg){width=65px height=65px}| Female Empowerment | Complete all primary objectives in 15 different site listed games where the main character is a woman. |
+|![497345b5-275b-4d65-973a-fd49321c4c55](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/b59aae0f5c1d05a2b6c59a9afd8ebf4c16441c5a.jpg){width=65px height=65px}| Girl Boss | Complete all primary objectives in 15 different site listed games where the main character is a woman. |
 |![0bab7d97-e1e0-420c-84dc-11308604ba8d](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/2f730b40cfbc9e5570458a459e90eaf5dc7f46aa.jpg){width=65px height=65px}| Flash of Nostalgia | Complete all primary objectives in 10 different site listed games that were originally a flash game, or derived from one. |
 |![e3583024-a762-46c2-a0b5-92aa0a3df5e8](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/3f9849cb1b0e2d260be9251cd773330a3d162e10.jpg){width=65px height=65px}| Follow the Masses | Complete all primary objectives in 10 different games on CE that have been completed by 100 or more people. |
 |![261c44fb-7ce7-4257-9e56-bf1ef36f2fae](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/2b8f1a1aa9e2b0a62dd973b9b7252fff6f4cbca5.jpg){width=65px height=65px}| Immersive Difficulty | Complete all primary objectives in 5 separate site listed games that can only be completed in VR. |
@@ -72,11 +66,15 @@ At present there are 9 site achievements relating to completing games (obtaining
 |![01219982-d4fe-440f-8563-e629e79603d2](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/185c12f30061e62b12f5b1309707f6b50ceee21e.jpg){width=65px height=65px}| Steam Roller | Complete all Primary Objectives in 100 separate games on Steam. |
 |![c8102cd3-05b8-496f-b35b-c7e281dd6629](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/858dc235fe4c796ce2b6dc51186a568571bc0f39.jpg){width=65px height=65px}| This Pain is Free | Complete all primary objectives in 10 separate site listed games that cost no money on Steam. |
 |![b6ceac8f-8632-454d-8d4d-4ee6f5772a1d](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/dc45515992fa76bde881419333ae07842038202c.jpg){width=65px height=65px}| Zookeeper | Complete all primary objectives in 15 different site listed games where the main character is a non-human animal. |
+|![7fe3d368-cc9c-482b-b447-446dbb19efed](https://shared.steamstatic.com/community_assets/images/apps/1466860/be6b32ebe789165f3a5990978c6aace12f8bd945.jpg){width=65px height=65px}| Challenge Lexicographer | Complete all primary objectives in a site-listed Tier 4 (or higher) game that you recommended for addition. |
+|![ebc2cd3d-ab2b-4d11-a7a7-c6b9d4529c23](https://shared.steamstatic.com/community_assets/images/apps/1466860/5cba2118e0c7a011b8d4fc085d105ed87ce1b278.jpg){width=65px height=65px}| Game Journalist | Complete all primary objectives in 15 different site-listed games that you recommended for addition. |
+|![c1685c84-1e80-4618-9497-93b4e69ee451](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| For the Love of the Game | Complete all primary and secondary objectives in a T3 or lower game with a median completion time of greater than 100 hours. |
+|![e738e76a-28d0-4dc5-854f-baea2ad5457b](https://cdn.steamstatic.com/steamcommunity/public/images/apps/1466860/14a4b712fdd93a1eefad60a39d10bee537862f6e.jpg){width=65px height=65px}| Point-and-Click Proficiency | Complete all primary objectives in 10 different site listed games with the "Mouse Focused" informational tag. |
 
 
 ## Objectives-based
 
-At present there are 11 site achievements relating to completing objectives (but not necessarily completing games).
+At present there are 12 site achievements relating to completing objectives (but not necessarily completing games).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -87,8 +85,11 @@ At present there are 11 site achievements relating to completing objectives (but
 |![9d1e39a8-c9f9-47a5-a22c-8eb69dbbf4fa](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/155f9cb49ad9b12e9ea4d69fb49f5115b58d58e3.jpg){width=65px height=65px}| Free Advertising | Complete at least one primary objective in a game from each background video loop on the front page of CE. |
 |![4da3521a-2fb6-4bc5-b012-fd489995feac](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/d4b2e5fed982de8528491412d87878f97c976e73.jpg){width=65px height=65px}| Objectively Cracked | Complete 100 or more objectives worth 10 or more points. |
 |![57a7bbbf-faf7-4c6c-9fd5-b37321d0aed3](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/df8bcb1d1529a3ed823621b47003fc0155a42e8e.jpg){width=65px height=65px}| Puzzle Grandmaster | Complete 10 separate objectives from the "Puzzle Games" list. |
-|![e9421910-c617-4625-ab6c-98b6997c5954](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/31404cbfdbb5983f3596637f74fd6bac194181d5.jpg){width=65px height=65px}| Tag Team | Obtain 5 Primary Objectives on the site in which completion requires or strongly implies the assistance of another player. |
-|![e43ef5a7-6168-4748-b1fc-268b02ca8ec1](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/6a43db62184e72810d9e422fea2546f8cb1a7aa7.jpg){width=65px height=65px}| This is to Go Even Further Beyond | Obtain 400 points or more from a single game.  |
+|![e9421910-c617-4625-ab6c-98b6997c5954](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/31404cbfdbb5983f3596637f74fd6bac194181d5.jpg){width=65px height=65px}| Tag Team | Obtain 5 Primary Objectives on the site, across at least 3 games, in which completion requires or strongly implies the assistance of another player. |
+|![e43ef5a7-6168-4748-b1fc-268b02ca8ec1](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/6a43db62184e72810d9e422fea2546f8cb1a7aa7.jpg){width=65px height=65px}| Pushing the Limit | Obtain 400 points or more from a single game. |
+|![a28d917e-24ed-405a-bf31-dd6c9a7c9611](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| SO Cool | Earn enough Secondary Objectives to overflow to a second line on your profile (15 total). |
+|![2ada69ee-b679-455f-8fb3-5b769dc947ab](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| Sweet 16 | Using any combination of filters, complete at least 1 PO in each of the 16 games shown on the games list. |
+|![018770e5-75f4-4bec-85db-731193702399](https://l.iys.io/OQ6EM7.png){width=65px height=65px}| Why Not Both? | Obtain at least 1 Primary Objective from 5 games of DIFFERENT category combinations. |
 
 
 
@@ -114,7 +115,7 @@ At present there are 12 site achievements relating to Retro games.
 
 ## Casino
 
-At present there are 20 site achievements relating to Casino rolls.
+At present there are 20 site achievements relating to [Casino](/general/details/casino) rolls.
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -128,7 +129,7 @@ At present there are 20 site achievements relating to Casino rolls.
 |![5f36f659-ba32-4c53-bbfa-f3118631bf7c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/3cc0eb5742ebdfe18a22c5115b927b00a24444d0.jpg){width=65px height=65px}| Soul Mates | You and another person must agree on a tier, then ask the CE bot to roll a random game for that tier. Both players must then go on to complete all primary objectives in that game within a time limit relative to that tier. |
 |![84735f92-bdc1-4826-b6b6-d1110fa59235](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/fabb023391dd892013d0cc755410b03933cf51ef.jpg){width=65px height=65px}| Teamwork Makes the Dream Work | You and another player ask the CE bot to roll 4 random T3 games. Then between the two of you, have all primary objectives complete within a month. |
 |![74bacccc-c1c3-4da4-a24f-cd1afb630e37](https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/1466860/43e17a766f0052dff2aebdd0e1ecfe47f0398553.jpg){width=65px height=65px}| Winner Takes All (Retiring) | You and another player choose a category and tier, then ask the CE bot to roll random game with those conditions. The first person to obtain all primary objectives in that game earns this achievement. |
-|![60e7f3d3-793c-4bb2-99f3-789c1e640ab4](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/069fa4a2d23aca0f2fdf429214ac139e2ac97b46.jpg){width=65px height=65px}| One Hell of a Day | Ask Folkius to roll a random T1 game, and then complete all primary objectives for it within 24 hours. |
+|![60e7f3d3-793c-4bb2-99f3-789c1e640ab4](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/069fa4a2d23aca0f2fdf429214ac139e2ac97b46.jpg){width=65px height=65px}| One Hell of a Day | Ask the CE bot to roll a random T1 game, and then complete all primary objectives for it within 24 hours. |
 |![103e1f2e-3e8b-4af8-8232-aa0907690941](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/2a7e956878e1b002bf6c6a9e5d45a2237d8e1366.jpg){width=65px height=65px}| One Hell of a Week | Requires "One Hell of a Day": Ask the CE bot to roll a random T1 game for each category, and within a week have all primary objectives for each completed. |
 |![625b2565-cbdf-48f2-87e4-09a0fba3f6ff](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/ab1c411748bf09596e613eb330ee9b5f0c9d2670.jpg){width=65px height=65px}| One Hell of a Month | Requires "One Hell of a Week": Ask the CE bot to roll 5 T1 games from EACH of 5 different categories, then complete all primary objectives for 3 of 5 from each category within a month. |
 |![3e3cddba-37f8-4a5c-8728-7253261ff896](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1466860/4b04c8e4f1697b4209c5de90c412012f59706198.jpg){width=65px height=65px}| Two Week T2 Streak | Ask the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process for a different category. |
@@ -142,7 +143,7 @@ At present there are 20 site achievements relating to Casino rolls.
 
 ## Bounty
 
-At present there are 18 site achievements relating to Bounties.
+At present there are 18 site achievements relating to [Bounties](/general/details/bounty).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -168,15 +169,59 @@ At present there are 18 site achievements relating to Bounties.
 
 ## CE Rating
 
-At present there are 8 site achievements relating to CE Rating.
+At present there are 8 site achievements relating to [CE Rating](/general/details/ce-rating).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
-|![17f057ed-7cce-4c70-ae45-6d40d9a63d46](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/be9faea9417e920aeee47e8f50992868c14b5308.jpg){width=65px height=65px}| Apex Instinct | Obtain a CR of 1000 or more in First Person games. |
-|![3c1f1170-271b-4411-bd22-e1666a1f124c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/b7ac0ab2acb5196196b8e29f9d2ae01f326a75c2.jpg){width=65px height=65px}| Immortal Wanderer | Obtain a CR of 1000 or more in Platformer games. |
-|![871aa97d-6f28-48fa-a237-23b5bb53be02](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/7c37487fa126b788f6b02d193652e71c6a7b43ae.jpg){width=65px height=65px}| Omniscient  | Obtain a CR of 1000 or more in Strategy games. |
-|![a55f85be-9f3f-41ca-9599-704dce6c853f](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/0e5b489000f11bcbe8658f8c62c27852460387be.jpg){width=65px height=65px}| Savant of Diversity | Obtain a CR of 1000 or more in Arcade games. |
-|![592a2696-3d95-48b6-9718-9788652909f9](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/1de07b7c3740bd60421272c9b9779fe9e164b669.jpg){width=65px height=65px}| True Last Boss | Obtain a CR of 1000 or more in Bullet Hell games. |
-|![8aa7a255-0480-4003-a060-8440c66cce45](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/4760dbe9940b3cfff83ded39455cae560982f611.jpg){width=65px height=65px}| Weapon of Mass Destruction | Obtain a CR of 1000 or more in Action games. |
-|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1500 or more in a single category. |
-|![dc5e3598-bb08-46a1-9d6c-fbdc02797496](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/62d1323f74770e4bceaa2023df1aa345b1cb2046.jpg){width=65px height=65px}| Off the Charts | Obtain an overall CR of 5000 or more. |
+|![17f057ed-7cce-4c70-ae45-6d40d9a63d46](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/be9faea9417e920aeee47e8f50992868c14b5308.jpg){width=65px height=65px}| Apex Instinct | Obtain a CR of 1,000 or more in First Person games. |
+|![3c1f1170-271b-4411-bd22-e1666a1f124c](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/b7ac0ab2acb5196196b8e29f9d2ae01f326a75c2.jpg){width=65px height=65px}| Immortal Wanderer | Obtain a CR of 1,000 or more in Platformer games. |
+|![871aa97d-6f28-48fa-a237-23b5bb53be02](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/7c37487fa126b788f6b02d193652e71c6a7b43ae.jpg){width=65px height=65px}| Omniscient  | Obtain a CR of 1,000 or more in Strategy games. |
+|![a55f85be-9f3f-41ca-9599-704dce6c853f](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/0e5b489000f11bcbe8658f8c62c27852460387be.jpg){width=65px height=65px}| Savant of Diversity | Obtain a CR of 1,000 or more in Arcade games. |
+|![592a2696-3d95-48b6-9718-9788652909f9](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/1de07b7c3740bd60421272c9b9779fe9e164b669.jpg){width=65px height=65px}| True Last Boss | Obtain a CR of 1,000 or more in Bullet Hell games. |
+|![8aa7a255-0480-4003-a060-8440c66cce45](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/1142710/4760dbe9940b3cfff83ded39455cae560982f611.jpg){width=65px height=65px}| Weapon of Mass Destruction | Obtain a CR of 1,000 or more in Action games. |
+|![d0f03d39-0d7b-45ea-bf73-e34a66a0f979](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/d8ab5716df374dc658b4fc311cf549d1da64fd3a.jpg){width=65px height=65px}| Over Rated | Obtain a CR of 1,500 or more in a single category. Exceptions exist for Strategy (1,100+) and Action (1,000+), due to available high-valued games. |
+|![dc5e3598-bb08-46a1-9d6c-fbdc02797496](https://cdn.akamai.steamstatic.com/steamcommunity/public/images/apps/289070/62d1323f74770e4bceaa2023df1aa345b1cb2046.jpg){width=65px height=65px}| Off the Charts | Obtain an overall CR of 5,000 or more. |
+
+
+## Genre tags
+
+At present there are 36 site achievements relating to [genre tags](/general/details/tags#genre-tags). Each requires earning 250 points across at least 10 games in the named genre.
+
+| Name | Genre |
+| :-- | :-- |
+| Adventurer | Action-Adventure |
+| Aiming Low, Shooting High | Vertical Shoot 'Em Up |
+| Arena Champion | Arena Shooter |
+| Brawler | Beat 'Em Up |
+| Darkest Soul | Souls-like |
+| Deep Thinker | Puzzle |
+| Environmentally Aware | Puzzle Platformer |
+| Fearless | Horror |
+| Final Boss | Boss Rush |
+| Hack Slinging Slasher | Hack & Slash |
+| Heart of the Cards | Deck-Builder |
+| Juggle Act | Multitasking |
+| Jumpman | 2D Platformer |
+| Kusogod | Awkward Movement |
+| Metroidvaniac | Metroidvania |
+| Mini-Gamer | Mini-games |
+| Mountain Climber | Foddian |
+| Olympian | Sports |
+| Perpetual Motion Machine | Autorunner |
+| Persistent Reincarnator | Rogue-like |
+| Polyglot | Miscellaneous |
+| Quick Thinker | (Arcade/Action) Puzzler |
+| Run 'n Gunner | Run & Gun |
+| Score Attacker | Score Attack |
+| Sharpshooter | First Person Shooter |
+| Sideways Shooter | Horizontal Shoot 'Em Up |
+| Spatial Navigator | 3D Platformer |
+| Sticking Around | Twin Stick |
+| Stomper | Action-Platformer |
+| Swinger | Grappler |
+| Symphony Master | Rhythm |
+| Table Turner | Turn-Based |
+| Top Gear | Racing |
+| Traceur | First Person Movement |
+| Ultra Instinct | Reflex/Reaction |
+| Well Rounded | Marble |

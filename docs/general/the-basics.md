@@ -11,14 +11,14 @@ description: Basic information regarding the site's features.
 
 ## Using the CE website
 
-Using the CE site does not require an account\* - using/filtering database of games, checking the objectives for individual games, browsing profiles etc can be accessed by anyone.
+Using the CE site does not require an account\* - using/filtering database of games, checking the objectives for individual games, browsing profiles etc. can be accessed by anyone.
 
-To track your game/objective completions, gain points / ranks, earn roles etc though, you will need to link a Steam account to the CE website.
+To track your game/objective completions, gain [points](/general/details/points-tiers) / [ranks](/general/details/titles-roles#rank), earn [roles](/general/details/titles-roles) etc. though, you will need to link a Steam account to the CE website.
 
 -----
 ### Basic notes
 - The "games" section displays a list of games that CE has deemed challenging enough to add to the website. Each game has its own dedicated page where one or more objectives may be listed with a set point value. 
-- The "leaderboards" section showcases any user who has logged into the website and their point total across all six categories. Leaderboards can be sorted by total points, Challenge Rating (CR), or total completions.
+- The "leaderboards" section showcases any user who has logged into the website and their point total across all [six categories](/general/details/categories). Leaderboards can be sorted by total points, [CE Rating (CR)](/general/details/ce-rating), or total completions.
 - We have a [Steam curator](https://store.steampowered.com/curator/36185934-Challenge-Enthusiasts/), which operates slightly differently than the website. The curator on Steam is a place where high quality games are recommended to players who like engaging with challenging content. 
 
 #### Languages
@@ -51,10 +51,10 @@ At any point down the track, assuming the Steam Privacy settings are in line wit
 
 This will do a full check of your Steam profile, and update your CE profile accordingly with:
 - Games in your Steam account
-   - [See below for syncing games played using Family Share](/general/#family-share-games)
+   - [See below for syncing games played using Family Share](/general/the-basics#family-share-games)
 - Achievements unlocked for those games
 
-::: warning UPDATE FREQUENCY
+::: warning Update frequency
 A full account sync may only be requested every 15 minutes.
 
 This is in-part due to the limits placed upon external site access by Steam, and to assist the site manage its queue of requests to Steam.
@@ -64,7 +64,7 @@ This is in-part due to the limits placed upon external site access by Steam, and
 #### Manual game sync
 
 In addition to a full Steam account sync, you can also sync games individually.  
-(Assuming the Steam Privacy settings are in line with [step 2 above](/general/#ce-profile-creation)).
+(Assuming the Steam Privacy settings are in line with [step 3 of creating a profile](/general/creating-profile#steps-to-create-a-profile)).
 
 ![05](/pages/Basics05.png)
 
@@ -72,7 +72,7 @@ A manual sync is typically faster than a full Steam account sync, given the amou
 
 Games not linked to your CE profile can be added individually this way, and the achievements associated with the game can likewise be synced.
 
-::: info UPDATE FREQUENCY
+::: info Update frequency
 Individual game syncing can be initiated a few times every 2 minutes.
 :::
 

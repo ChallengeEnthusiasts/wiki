@@ -3,8 +3,6 @@ title: Rules and Administration
 description: Full list of rules for the CE website and Discord server, as well as their principles and consequences of breaking them.
 ---
 
-# Rules and Administration
-
 This page sets out the rules for the use of both the CE Website and CE Discord server, as well as the principles governing these rules.
 
 [[toc]]
@@ -17,9 +15,9 @@ The use of the CE Website is predicated on adherence to the rules as set out bel
 
 ## Rules - CE Website
 
-1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc).  
+1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc.).  
 
-   {1.1} Should objectives have been earned on the CE Website arising from previous instances of cheating (or similar), continued use of the CE Website is permitted only if a [ticket](/general/ticketing) is raised with the Moderation team, identifying impacted games/objectives. The Moderation team will look to work with you to rectify your CE profile.  
+   {1.1} Should objectives have been earned on the CE Website arising from previous instances of [cheating](/general/details/other-considerations#cheating) (or similar), continued use of the CE Website is permitted only if a [ticket](/general/ticketing) is raised with the Moderation team, identifying impacted games/objectives. The Moderation team will look to work with you to rectify your CE profile.  
    
    {1.2} Where this process is not followed, if your account is identified as having obtained objectives illegitimately, your profile will be flagged as [Removed](/general/details/rules-admin#leaderboard-removal), and you will not appear on any leaderboard.
 
@@ -71,7 +69,7 @@ This includes transparency of when 'cheese' is used in a game, where Steam-repor
 	The use of cheating software, or other means of illegitimately obtaining objectives on CE, while being part of this community is not accepted, and will result in a ban from the leaderboards.
 	
     {5.2} If you notice suspicious activity, do not call out or attack the user in question publicly.  
-    Please raise a ticket (see: ```#support```) with the Mod team, who will be happy to discuss with you and/or investigate further, as required.
+    Please raise a ticket (see: ```#support```) with the [Mod team](/general/staff#moderators), who will be happy to discuss with you and/or investigate further, as required.
 
 6) We require all users to follow the Discord Community Guidelines when engaging with the server: https://discord.com/guidelines  
 Further to these guidelines, the below points are to be followed when utilising the CE discord:
@@ -82,7 +80,7 @@ Further to these guidelines, the below points are to be followed when utilising 
 	
     {6.3} Messages suggesting suicidal ideation, whether intended only as a joke or otherwise, are not permitted.
 	
-	{6.4} Arguments over things related to CE are going to be fine if kept civil, but if things start getting heated or the conversation relates to a divisive non-gaming topic (eg: politics, the use of AI, etc), we will ask people to take it elsewhere or find another format for discussion
+	{6.4} Arguments over things related to CE are going to be fine if kept civil, but if things start getting heated or the conversation relates to a divisive non-gaming topic (e.g. politics, the use of AI, etc.), we will ask people to take it elsewhere or find another format for discussion
 
 7) The CE Discord is an English language server, so you're encouraged to communicate in English within the server.  
 Messages in other languages aren't prohibited, but sustained conversation in a language other than English is not allowed; all members should be able to follow conversation.  
@@ -108,7 +106,7 @@ Separate to the rules that apply to the use of the CE Discord server, as set out
 1. The server should be a place where users' gaming accomplishments are celebrated, whether big or small, and frustrations expressed en route to success are responded to in a supportive and uplifting manner.  
 
 2. All community members should feel safe and comfortable being present within the community.  
-   To the extent this is not the case, we welcome users to raise a Moderator or Admin ticket, as deemed appropriate by the user raising the ticket.
+   To the extent this is not the case, we welcome users to raise a [Moderator](/general/staff#moderators) or [Admin](/general/staff#administrators) ticket, as deemed appropriate by the user raising the ticket.
   
 3. How a user engages outside of the CE community is not in itself grounds for removal from the CE community.  
    There may, however, be repercussions to the extent that this outside engagement could be reasonably argued to:  
@@ -119,7 +117,7 @@ Separate to the rules that apply to the use of the CE Discord server, as set out
    Subject to the above guiding principles and rules being maintained, there should always be an avenue to reconciliation and reinstatement into the community.  
    Banned users seeking reinstatement should DM one of the admins.
 
-## Rule 0 / R0
+# Rule 0 / R0
 
 'Rule 0' is a process that can be summarised as 'an exceptions-based override of the standard CE guidelines documented in this wiki, subject to enough consensus that would warrant an exception'.
 
@@ -127,7 +125,7 @@ In the context of objective types, the R0 process relates to seeking a re-catego
 This may be from 'CO to SO', 'PO to CO' etc.
 
 The process by which this would be undertaken is as follows:
-- A member of at least A rank or higher must have a QA Team member create an override thread in #recommendations. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+- A member of A Rank or higher must ask a [QA Team](/general/staff#quality-assurance-staff-qa) member to create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
   - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
   - Once created, the Admins and the QA Team will be tagged into the thread.
 - A list of members eligible to vote will be established. An eligible member is one who:
@@ -139,7 +137,7 @@ The process by which this would be undertaken is as follows:
   - The answer and rationale of each person will be shared with the other Admins, and/or the QA Team if deemed relevant, for verification.
 
 Once the poll has concluded, the override may take place if:
-- the poll receives a super majority (75%+) of support in favor of the override; **AND**
+- the poll receives a supermajority (75%+) of support in favour of the override; **AND**
 - at least half of the QA Team at the time of the vote agree; **AND**
 - at least one Admin agrees.
 
@@ -147,17 +145,17 @@ Any game impacted by a Rule 0 override will be noted as an exception, and cannot
 
 Any other such changes would need to follow the same process, on their own specific merits.
 
-### Successful override
+## Successful override
 
 Should the outcome be in favour of an override being applied, the following will be actioned:
 
 1. The game's information box will be updated to note that particular objectives' categorisation has been overridden, and the date the override was made.
     - The impacted objective(s) will have information attached to them (the 'i' icon) specifying the same.
 2. The overall results of the poll will be shared publicly at an aggregate level; no individual user's response will be made known.
-3. An update will be provided via #game-additions.
+3. An update will be provided via ```#game-additions```.
 
-The outcome may not be challenged again, absent extenuating circumstances (eg: a material game update), for one year after the closing of the thread.
+The outcome may not be challenged again, absent extenuating circumstances (e.g. a material game update), for one year after the closing of the thread.
 
-### Unsuccessful override
+## Unsuccessful override
 
 The same override may not be polled again for one year after the closing of the previous thread.

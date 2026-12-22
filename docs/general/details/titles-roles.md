@@ -8,7 +8,7 @@ description: Explanation of all roles currently present on the server.
 Users registered on the site are eligible to earn titles that will appear on your profile.
 A number of these titles are also awarded as roles to a user's Discord profile on the CE server.
 
-::: warning IMPLEMENTATION
+::: warning Implementation
 As at the time of this page's writing, titles are not yet implemented on the site.
 
 This functionality is expected at a future point in time.
@@ -31,12 +31,12 @@ These titles / roles are awarded based on total points earned.
 | C Rank | 250+ total points | Green |
 | B Rank | 500+ total points | Blue |
 | A Rank | 1,000+ total points | Purple |
-| S Rank | 2,500 total points | Orange |
+| S Rank | 2,500+ total points | Orange |
 | SS Rank | 5,000+ total points | Yellow |
 | SSS Rank | 7,500+ total points | Red |
 | EX Rank | 10,000+ total points | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 These titles/ranks will be determined based on current point totals. Should a game change in value and a user's earned points reduce, the user will 'drop down' a rank (with an accompanying title/role change).
 :::
 
@@ -48,7 +48,7 @@ In addition to the total points-based ranks above, there are [Rank+ titles/roles
 
 These titles / roles are awarded based on position on the various leaderboards on CE.
 
-::: danger Title / Role retention
+::: danger Title / role retention
 These titles / roles are dynamic, and are only retained if currently meeting the criteria.  
 They can be lost.
 :::
@@ -57,24 +57,24 @@ They can be lost.
 | :----------- | :---- | :---- |
 | King of the Mountain | Be ranked #1 overall on the leaderboards. | Black |
 | Legendary Challenger | Be ranked in the top 5 in any category for CR (each category has a unique role icon). | Black |
-| Legendary Roller | Be ranked in the top 3 for the Casino. | Black |
+| Legendary Roller | Be ranked in the top 3 for the [Casino](/general/details/casino). | Black |
 
 
 
 ## Tier-specific
 
-These titles / roles are awarded based on points earned from completed games (all primary objectives earned), by Tier.
+These titles / roles are awarded based on points earned from completed games (all primary objectives earned), by [Tier](/general/details/points-tiers#tiers).
 
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | T1 Enthusiast | Obtain 500+ points from completed T1 games | Green |
-| T2 Enthusiast | Obtain 1000+ points from completed T2 games | Yellow |
-| T3 Enthusiast | Obtain 1500+ points from completed T3 games | Orange |
-| T4 Enthusiast | Obtain 2000+ points from completed T4 games | Red |
-| T5 Enthusiast | Obtain 2500+ points from completed T5 (or higher) games | Black |
+| T2 Enthusiast | Obtain 1,000+ points from completed T2 games | Yellow |
+| T3 Enthusiast | Obtain 1,500+ points from completed T3 games | Orange |
+| T4 Enthusiast | Obtain 2,000+ points from completed T4 games | Red |
+| T5 Enthusiast | Obtain 2,500+ points from completed T5 (or higher) games | Black |
 | Challenge Enthusiast | Obtain all other tier-enthusiast roles | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, these titles cannot be lost.  
 For example, if a game has a new PO added and moves from Tier 3 to Tier 4, 'T3 Enthusiast' would not be lost.
 :::
@@ -85,7 +85,7 @@ For the enthusiast roles, <u>all POs must be completed</u> for a game to be cons
 
 For games with SOs, if earning an SO (after having all POs earned) pushes the total earned points in a game above a certain tier, the game will count for that higher tier for the purposes of the enthusiast roles.
 
-::: info FOR EXAMPLE
+::: info For example
 - [Hollow Knight](https://cedb.me/game/ec1f8e58-b184-496c-a9aa-678876d9dc7b) has one SO worth 150, and POs worth 150.  
    Completing all POs (only) will mean the game contributes to the Tier 4 enthusiast role.  
    Completing the SO will mean the game contributes to the Tier 5 enthusiast role.
@@ -102,25 +102,25 @@ The category-specific titles/roles are awarded based on total earned points, irr
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | Action Expert | 500+ points in Action games | Red |
-| Action Master | 1000+ points in Action games | Red |
-| Action Grandmaster | 2000+ points in Action games | Black |
+| Action Master | 1,000+ points in Action games | Red |
+| Action Grandmaster | 2,000+ points in Action games | Black |
 | Arcade Expert | 500+ points in Arcade games | Red |
-| Arcade Master | 1000+ points in Arcade games | Red |
-| Arcade Grandmaster | 2000+ points in Arcade games | Black |
+| Arcade Master | 1,000+ points in Arcade games | Red |
+| Arcade Grandmaster | 2,000+ points in Arcade games | Black |
 | Bullet Hell Expert | 500+ points in Bullet Hell games | Red |
-| Bullet Hell Master | 1000+ points in Bullet Hell games | Red |
-| Bullet Hell Grandmaster | 2000+ points in Bullet Hell games | Black |
-| First-Person Expert | 500+ points in First-Person games | Red |
-| First-Person Master | 1000+ points in First-Person games | Red |
-| First-Person Grandmaster | 2000+ points in First-Person games | Black |
+| Bullet Hell Master | 1,000+ points in Bullet Hell games | Red |
+| Bullet Hell Grandmaster | 2,000+ points in Bullet Hell games | Black |
+| First Person Expert | 500+ points in First Person games | Red |
+| First Person Master | 1,000+ points in First Person games | Red |
+| First Person Grandmaster | 2,000+ points in First Person games | Black |
 | Platformer Expert | 500+ points in Platformer games | Red |
-| Platformer Master | 1000+ points in Platformer games | Red |
-| Platformer Grandmaster | 2000+ points in Platformer games | Black |
+| Platformer Master | 1,000+ points in Platformer games | Red |
+| Platformer Grandmaster | 2,000+ points in Platformer games | Black |
 | Strategy Expert | 500+ points in Strategy games | Red |
-| Strategy Master | 1000+ points in Strategy games | Red |
-| Strategy Grandmaster | 2000+ points in Strategy games | Black |
+| Strategy Master | 1,000+ points in Strategy games | Red |
+| Strategy Grandmaster | 2,000+ points in Strategy games | Black |
 
-It is possible to have an 'Expert' role without having fully cleared any individual game (eg: points from lower-POs in T5+ games)
+It is possible to have an 'Expert' role without having fully cleared any individual game (e.g. points from lower-POs in T5+ games).
 
 ::: warning Role hierarchy
 Within each category, higher threshold roles/titles will replace the one below it once achieved.  
@@ -134,33 +134,33 @@ In addition to the titles/roles above, there are a number of titles/roles that r
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
 | Master of All | 500+ points in all categories simultaneously | Orange |
-| Grandmaster of All | 1000+ points in all categories simultaneously | Black |
+| Grandmaster of All | 1,000+ points in all categories simultaneously | Black |
 | Overpowered | 3,000 or more points in a single category | Red |
 | Omnipotent | Complete\* a T4+ game in each category | Red |
 | Omnipotent | Complete\* a T5 game in each category | Black |
-| Sage of the Six Paths | See [Special Titles](#special-titles-roles) | White |
+| Sage of the Six Paths | See [Sage of the Six Paths](#sage-of-the-six-paths) | White |
 
 \* A game is considered 'completed' when all Primary Objectives are earned.
 
 Should a game have Secondary Objectives, and the point values from completed Secondary Objectives increase a user's earned points in a game above a given Tier threshold, the game will count towards the higher tier.
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, titles/roles from this section cannot be lost.  
-For example, if a game's value is later reduced and you fall below 2000 points in a category, the 'Grandmaster' title/role will be maintained.
+For example, if a game's value is later reduced and you fall below 2,000 points in a category, the 'Grandmaster' title/role will be maintained.
 :::
 
 
 ## CE Rating
 
-These titles / roles are awarded based on a user's CE Rating, either by category or in aggregate.
+These titles / roles are awarded based on a user's [CE Rating](/general/details/ce-rating), either by category or in aggregate.
 
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
-| Over Rated | CR of over 1,500 in any single category | Black |
+| Over Rated | CR of 1,500 or more in any single category. Exceptions exist for Strategy (1,100+) and Action (1,000+) | Black |
 | Legend | Have an overall CR of over 3,000, with a CR of 100 in each category (New TBD) | Red (TBD) |
 | Legend of Legends | Have an overall CR of over 5,000, with a CR of 250 in each category (Change TBD) | Black |
 
-::: tip Title / Role retention
+::: tip Title / role retention
 Once awarded, titles/roles from this section cannot be lost.
 :::
 
@@ -175,19 +175,19 @@ These are split into 4 categories based on point thresholds:
 - Black Roles: 400-795 Points
 - White Roles: 800+ Points
 
-::: danger Title / Role retention
+::: danger Title / role retention
 Unlike titles/roles in previous sections, if a game has additional POs or requirements added, the title/role will not be maintained; the game must be completed (all Primary Objectives earned) to be awarded.
 :::
 
 ::: warning Interactions with SOs
 To be eligible for a title/role from a high-valued game, the user <u>must have all POs earned</u>.  
-If a user with all POs earned completes Secondary Objectives that push the points earned in the game over a new title/role colour threshold (150, 200, 400 etc), the user will be eligible for the role with the 'higher colour'.
+If a user with all POs earned completes Secondary Objectives that push the points earned in the game over a new title/role colour threshold (150, 200, 400 etc.), the user will be eligible for the role with the 'higher colour'.
 
 A user <u>does not need to have earned all SOs</u> to be eligible for a higher title/role colour.
 
 For example, at the time of writing, [Rabi-Ribi](https://cedb.me/game/f349949e-5606-48c8-b9a0-12a78d9ed71f) has POs worth 100 points, and secondary objectives collectively worth over 300 points, bringing the game to over 400 total. Depending on the SOs earned, the 'Bunny Lover' role could be earned as an Orange, Yellow or Black title.
 
-These SO-dependant titles/roles will only be available on the site once implemented, rather than as a Discord role (due to role space limitations in the server).
+These SO-dependent titles/roles will only be available on the site once implemented, rather than as a Discord role (due to role space limitations in the server).
 :::
 
 
@@ -317,7 +317,7 @@ The following titles / roles relate to the completion of multiple games under a 
 | Zookeeper | Complete 15 different games where the main character is a non-human animal | Green |
 | Super | Complete 15 different games with "Super" somewhere in the game name | Green |
 | The Literate | For each letter of the English alphabet (A-Z), complete at least one game whose name starts with that letter | Green |
-| Quality Chaser | Obtain the site achievements "Word From the Wise", "Follow the Masses", and "Free Advertising" | Green |
+| Quality Chaser | Obtain the [site achievements](/general/details/site-achievements) "Word From the Wise", "Follow the Masses", and "Free Advertising" | Green |
 | Steam Roller | Complete all primary objectives in 100 separate games on Steam | Blue |
 | Time Traveller | Complete all primary objectives in 50 separate 'Retro' games | Blue |
 | Omnipresent | Complete at least one game from each console and platform (see: [Retro Potentials Sheet](https://docs.google.com/spreadsheets/d/1g_7GlGYtz0l4EV_WfWdhslcfYcUZph2-8G4lbHvF214/edit?usp=sharing)) | Black |
@@ -354,7 +354,7 @@ These titles / ranks relate to interaction with the ```#bounty-hub``` / ```#the-
 | Star of Extinction | Obtain the site achievement "Star of Extinction" | Blue |
 | Six Shooter | Obtain the site achievement "Six Shooter" | Blue |
 
-Beyond the interaction with the Bounty Hub, located within the Discord server, awards are also given to the first (CE, or global) clears of high tier games.
+Beyond the interaction with the [Bounty Hub](/general/details/bounty), located within the Discord server, awards are also given to the first (CE, or global) clears of high tier games.
 See the [Hall of Fame tab](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit?gid=1411221997#gid=1411221997) for further information.
 
 | Title / Role | Requirement | Colour |
@@ -367,13 +367,13 @@ In addition, the following Discord-only roles are available to be 'purchased' us
 
 | Role | Description | Colour |
 | :----------- | :---- | :---- |
-| Abyss | Purchaseable for 25 bounty points | Some kind of dark blue |
-| Aquamarine | Purchaseable for 25 bounty points | Some kind of light blue |
-| Blood | Purchaseable for 25 bounty points | Some kind of dark red |
-| Cotton Candy | Purchaseable for 25 bounty points | Some kind of pink |
-| Forest | Purchaseable for 25 bounty points | Some kind of dark green |
-| Ice | Purchaseable for 25 bounty points | Some kind of other blue |
-| Nuclear | Purchaseable for 25 bounty points | Some kind of fluoro green |
+| Abyss | Purchasable for 25 bounty points | Dark blue |
+| Aquamarine | Purchasable for 25 bounty points | Light blue |
+| Blood | Purchasable for 25 bounty points | Dark red |
+| Cotton Candy | Purchasable for 25 bounty points | Pink |
+| Forest | Purchasable for 25 bounty points | Dark green |
+| Ice | Purchasable for 25 bounty points | Blue |
+| Nuclear | Purchasable for 25 bounty points | Fluoro green |
 
 
 
@@ -402,19 +402,19 @@ As with rank/colour roles on the Discord, if you prefer the a lower-tier "Rank+"
 
 The requirements for these titles are set out below; each new tier's requirements build on previous. For completeness, the full cumulative requirements for a given rank are listed out.
 
-::: info NOTE
+::: info Note
 Games with multiple categories assigned **only count completions towards one of them** for these roles, to maintain consistency of a multiple of 6 games required. This category can be your choice.
 :::
 
 | Title / Role | Requirements |
 | :----------- | :---- |
-| C+ | • C Rank<br>• <u>5 point</u> game completed in every category |
-| B+ | • B Rank<br>• <u>5 point</u> game completed in every category<br>• 25 points in every category<br>• At least 1 T3 (or higher) game completed in any category<br>• 3 COs that are not site achievements |
-| A+ | • A Rank<br>• <u>5 point</u> game completed in every category<br>• 50 points in every category<br>• At least 1 T4 (or higher) game completed in any category<br>• 5 COs that are not site achievements<br>• 5 site achievements |
-| S+ | • S Rank<br>• <u>5 point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate genres (each game counts for only one of its genres) |
-| SS+ | • SS Rank<br>• <u>5 point</u> game completed in every category<br>• 250 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least two different categories</u> (min. 2 T5s+)<br>• 15 COs that are not site achievements<br>• 20 site achievements<br>• At least one objective earned from games of 20 separate genres (each game counts for only one of its genres)<br>• Either 25 Bounty Points or 25 Casino Score |
-| SSS+ | • SSS Rank<br>• <u>5 point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• 20 COs that are not site achievements<br>• 30 site achievements<br>• At least one objective earned from games of 30 separate genres (each game counts for only one of its genres)<br>• Either 50 Bounty Points or 50 Casino Score |
-| EX+ | • EX Rank<br>• <u>5 point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• At least 1 T4 or higher game in every category<br>• T4 Enthusiast OR T5 Enthusiast<br>• [Challenge Enthusiast](#tier-specific) OR [(Black) Omnipotent or Grandmaster of All](#category-specific)<br>• 25 COs that are not site achievements<br>• 35 site achievements<br>• At least one objective earned from games of 40 separate genres (each game counts for only one of its genres)<br>• Either 75 Bounty Points or 75 Casino Score, or 50 in both|
+| C+ | • C Rank<br>• <u>5-point</u> game completed in every category |
+| B+ | • B Rank<br>• <u>5-point</u> game completed in every category<br>• 25 points in every category<br>• At least 1 T3 (or higher) game completed in any category<br>• 3 COs that are not site achievements |
+| A+ | • A Rank<br>• <u>5-point</u> game completed in every category<br>• 50 points in every category<br>• At least 1 T4 (or higher) game completed in any category<br>• 5 COs that are not site achievements<br>• 5 site achievements |
+| S+ | • S Rank<br>• <u>5-point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate [genres](/general/details/tags#genre-tags) (each game counts for only one of its genres) |
+| SS+ | • SS Rank<br>• <u>5-point</u> game completed in every category<br>• 250 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least two different categories</u> (min. 2 T5s+)<br>• 15 COs that are not site achievements<br>• 20 site achievements<br>• At least one objective earned from games of 20 separate genres (each game counts for only one of its genres)<br>• Either 25 Bounty Points or 25 Casino Score |
+| SSS+ | • SSS Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• 20 COs that are not site achievements<br>• 30 site achievements<br>• At least one objective earned from games of 30 separate genres (each game counts for only one of its genres)<br>• Either 50 Bounty Points or 50 Casino Score |
+| EX+ | • EX Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• At least 1 T4 or higher game in every category<br>• T4 Enthusiast OR T5 Enthusiast<br>• [Challenge Enthusiast](#tier-specific) OR [(Black) Omnipotent or Grandmaster of All](#category-specific)<br>• 25 COs that are not site achievements<br>• 35 site achievements<br>• At least one objective earned from games of 40 separate genres (each game counts for only one of its genres)<br>• Either 75 Bounty Points or 75 Casino Score, or 50 in both|
 
 ### Sage of the Six Paths
 
@@ -446,8 +446,8 @@ These titles / roles relate to administrative designations.
 
 | Title / Role | Description | Colour |
 | :----------- | :---- | :---- |
-| Admin | Manages large scale direction and decision making | Grey |
-| Moderator | Manages one or more social aspects of the Discord server | Grey |
+| [Admin](/general/staff#administrators) | Manages large scale direction and decision making | Grey |
+| [Moderator](/general/staff#moderators) | Manages one or more social aspects of the Discord server | Grey |
 | Site Dev | Manages site development | Grey |
 | Game Dev | Create games/Be a dev of one of the games on the site | Grey |
 | Non-Steam | Does not have a Steam account. Rank is valued upon console clears. | Grey |

@@ -9,18 +9,15 @@ description: (deprecated outside of game keys)
 
 # Helpful links
 
-TBD - centralising documents that have been linked to across the Discord.
+Documents and spreadsheets referenced across the CE Discord.
 
-Unsure if this page will continue; placeholder for now.
 
 
 
 ### CE Roles
-All of the roles in the discord can be found at the following link. If there is something missing or incorrect, please let an admin know. 
+All of the roles in the Discord server are listed in the [CE roles spreadsheet](https://docs.google.com/spreadsheets/d/1BIxKr3vqiQ909u1xCZbJR-RgDdPBocoMafy0Ov7ep04/edit?usp=sharing). If there is something missing or incorrect, please let an admin know. See also [Site Titles and Roles](/general/details/titles-roles). 
 
-https://docs.google.com/spreadsheets/d/1BIxKr3vqiQ909u1xCZbJR-RgDdPBocoMafy0Ov7ep04/edit?usp=sharing
 
 ### Game Keys 
-List of keys we have available to hand out as rewards for events and other stuff.
+The [game keys spreadsheet](https://docs.google.com/spreadsheets/d/1dGF4czfBVvhKAsrJr1W8exsZK0NOUbwn2okNIF86TA4) lists the keys we have available to hand out as rewards for events and other things.
 
-https://docs.google.com/spreadsheets/d/1dGF4czfBVvhKAsrJr1W8exsZK0NOUbwn2okNIF86TA4

@@ -9,12 +9,12 @@ The foundational definition that informs the basis of the Challenge Enthusiasts 
 ## What is DIRE?
 
 ::: tip Definition
-DIRE stands for **D**eveloper **I**ntended, **R**ecognized, or **E**ncouraged, and is the fundamental principle behind what the site aims to catalogue.
+DIRE stands for **D**eveloper **I**ntended, **R**ecognised, or **E**ncouraged, and is the fundamental principle behind what the site aims to catalogue.
 :::
 
 The CE website aims to catalogue all **DIRE** challenges within games that meet a minimum threshold of difficulty.
 
-This threshold and the exact definition of "difficulty" are often debated and highly subjective. However there are some generally agreed upon facts. 
+This threshold and the exact definition of "difficulty" are often debated and highly subjective. However, there are some generally agreed upon facts. 
 
 - #1: Difficulty is some combination of time and effort. 
 - #2: Dark Souls is harder than Cookie Clicker. 
@@ -31,7 +31,7 @@ Typically the 'intended' and 'recognised' components of DIRE are less ambiguous,
 Developer-intended covers elements explicitly included in a game. This may come in the form of:
 - Completion of the game itself (where a finite end exists)
 - Beating in-game times on individual levels set out within the game
-- Finishing a challenging mode that is unlocked after first completion of the game (eg: a higher difficulty, etc)
+- Finishing a challenging mode that is unlocked after first completion of the game (e.g. a higher difficulty, etc.)
 
 #### Examples include:
 -------
@@ -50,11 +50,11 @@ The developer has created the game; beating the final boss on the highest diffic
 Developer-recognised elements of a game are those where something is provided to the player for accomplishing a feat.
 
 This may come in the form of:
-- A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (eg: Ubisoft Connect achievements for Trials Rising)
+- A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (e.g. Ubisoft Connect achievements for Trials Rising)
    - Achievements on the RetroAchievements (**RA**) platform do not in and of themselves represent developer recognition, as the achievements are (typically) set by 'RA developers' not associated with the original game.
    - To the extent that an RA achievement aligns with items intended / recognised / encouraged by the original developers though, these can be used as a proxy for a feat's completion.
-- In-game unlocks or rewards (eg: a new character skin, a medal next to your in-game profile, a new title screen background)
-- Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site.
+- In-game unlocks or rewards (e.g. a new character skin, a medal next to your in-game profile, a new title screen background)
+- Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site
 
 #### Examples include:
 -------
@@ -79,9 +79,9 @@ The 'encouraged' component of DIRE is arguably the least clear-cut.
 
 **Developer encouragement** may come in the form of:
 - Comments written within a game's manual
-- Text within credits (eg: "Bet you couldn't beat it under 100 deaths; we couldn't!")
+- Text within credits (e.g. "Bet you couldn't beat it under 100 deaths; we couldn't!")
 - Fixed target times/scores without a reward associated with their being beaten
-   - Where and how the the time/score is presented may impact whether it listed as a [Primary](/general/details/objectives#primary-objectives) or [Secondary](/general/details/objectives#secondary-objectives) objective.
+   - Where and how the time/score is presented may impact whether it is listed as a [Primary](/general/details/objectives#primary-objectives-pos) or [Secondary](/general/details/objectives#secondary-objectives-sos) objective.
    - Being displayed prominently through regular gameplay, or frequent exposure in a user interface which is encountered regularly and consistently throughout the game, would likely see it listed as a Primary Objective.
 
 An example of a developer-encouraged challenge is the game [BAIONLENJA](https://store.steampowered.com/app/3509160/BAIONLENJA/):
@@ -91,7 +91,7 @@ The end of each level has a 'CEO time' shown - beating it has no in-game, nor St
 
 
 #### What isn't developer encouragement?
-Where a challenge is implied or referenced by a character within the game (irrespective of whether that implication or reference is made in-character [eg: boasting/gloating], tongue-in-cheek, portrayed as a joke, or made in passing), and where the developer does not provide a reward/recognition for accomplishing the challenge.
+A challenge that is merely implied or referenced by a character in the game is not developer encouragement, whether the reference is made in-character (e.g. boasting or gloating), tongue-in-cheek, as a joke or in passing, provided the developer offers no reward or recognition for accomplishing it.
 
 
 #### Examples include:
@@ -116,8 +116,8 @@ This may come in the form of:
 - game modifications (see: [Map Packs for N++](https://cedb.me/game/1b3b090a-625f-40a4-9c61-c5f73fa3f430))
 - user-generated content (see: [Geometry Dash levels](https://cedb.me/game/1f67cb6d-926b-4af5-877e-73d3050d4684))
 - community-set challenges (see: [Neon White community medal times](https://cedb.me/game/23dfa792-591a-4f55-99ae-1c34180b22c8))
-- self-imposed restrictions recognised by the community (see: [A Hat in Time - Death Wish restrictions](https://cedb.me/game/21144d8d-c943-4130-8349-6e768220cfc9)).
+- self-imposed restrictions recognised by the community (see: [A Hat in Time - Death Wish restrictions](https://cedb.me/game/21144d8d-c943-4130-8349-6e768220cfc9))
 
-In each case, these can be recognised as [Community Objectives](/general/details/objectives#community-objectives), but as they do not fit the DIRE criteria, they will not have [points](/general/details/points-tiers) associated with them on the site.
+In each case, these can be recognised as [Community Objectives](/general/details/objectives#community-objectives-cos), but as they do not fit the DIRE criteria, they will not have [points](/general/details/points-tiers) associated with them on the site.
 
 

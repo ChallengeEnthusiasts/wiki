@@ -11,7 +11,7 @@ The moniker 'casino' comes from a game, or list of games, being randomly rolled 
 There is no gambling of real world currency involved, but there is a notional ```Casino Score``` (**CS**) which can be earned through completing rolls.  
 For many rolls, there is a CS cost associated with non-completion (in the case of timed rolls), or with re-rolling (in the case of rolls without time limits). 
 
-A user's first completion of each of which awards a corresponding [Site Achievement](/general/details/site-achievements).  
+A user's first completion of each roll awards a corresponding [Site Achievement](/general/details/site-achievements).  
 A user may also choose to undertake a given roll multiple times, to increase their CS (or for the fun of it!).
 
 Details on how to access the casino rolls are [set out in full at the end](/general/details/casino#accessing-casino-rolls).
@@ -20,7 +20,7 @@ A list of the available solo rolls, their criteria, the casino score bonuses/cos
 
 ## Solo rolls - Time-limited
 
-::: info COOLDOWNS
+::: info Cooldowns
 For timed rolls, the listed cooldown only comes into effect if a roll is not completed within the roll's timeframe.
 
 Should a given roll be completed successfully, a user can choose to roll again immediately if desired.
@@ -31,8 +31,8 @@ Should a given roll be completed successfully, a user can choose to roll again i
 | **Criteria** | **Info / Description** |
 | :----------- | :---- |
 | **Pre-requisites** | None |
-| **Roll info** | Rolls a T1 game from a random category |
-| **Requirement** | Complete all primary objectives from the rolled game |
+| **Roll info** | Rolls a T1 game from a random [category](/general/details/categories) |
+| **Requirement** | Complete all [primary objectives](/general/details/objectives#primary-objectives-pos) from the rolled game |
 | **Time Limit** | 24 hours |
 | **Default roll restrictions** | 10 hours \/ $10 USD|
 | **CS on Win \/ Fail** | +1 / ±0 |
@@ -114,7 +114,7 @@ Should a given roll be completed successfully, a user can choose to roll again i
 | **Roll info** | Complete a T1, T2, T3 and T4 in user-specified categories, consecutively |
 | **Requirements** | Pick a category -> a T1 is rolled in that category<br>-> complete all POs within a week<br><br>Pick a different category -> a T2 is rolled in that category<br>-> complete all POs within 2 weeks<br><br>Pick a category not chosen yet -> a T3 is rolled in that category<br>-> complete all POs within 3 weeks<br><br>Pick a category not chosen yet -> a T4 is rolled in that category<br>-> complete all POs within 4 weeks |
 | **Reroll tokens**<br><br>***A Fourward Thinking exclusive*** | You are granted a reroll token for each game you complete.<br>So you can have a max of 3 by the time of your T4 roll.<br><br>Using a reroll token resets the time you have to complete your current roll, and can be used anytime within your time limit.<br><br>Using a reroll token adds one month to your cooldown. |
-| **Time Limit** | 1 week per game tier (eg: 3 weeks for the T3) |
+| **Time Limit** | 1 week per game [tier](/general/details/points-tiers#tiers) (e.g. 3 weeks for the T3) |
 | **Default roll restrictions** | 40 hours (per game tier) \/ $20 USD per game|
 | **CS on Win \/ Fail** | +18 / -6 |
 | **Reroll cooldown** | Three months (from time of roll) |
@@ -151,7 +151,7 @@ Should a given roll be completed successfully, a user can choose to roll again i
 -----
 ### Russian Roulette
 
-::: warning BOT IMPLEMENTATION
+::: warning Bot implementation
 This is the only standard (non-event) roll which has yet to be implemented within the CE Bot.
 
 Please ping ```@folkius``` in ```#casino``` with your list of six games (see below).
@@ -172,7 +172,7 @@ Please ping ```@folkius``` in ```#casino``` with your list of six games (see bel
 
 ## Co-op rolls
 
-A list of the available co-operative rolls, their criteria, and the casino score bonus/cost are set out below. 
+A list of the available co-operative rolls, their criteria, and the casino score bonuses/costs are set out below. 
 
 ### Soul Mates
 
@@ -191,7 +191,7 @@ Various factors are impacted by the selected Tier, and are set out below:
 | **CS on Win \/ Fail** | +1 / -1 | +2 / -1 | +4 / -2 | +8 / -4 | +20 / -10 |
 | **Reroll cooldown** | 10 weeks | 8 weeks | 6 weeks | 4 weeks | 2 weeks |
 
-::: tip CONCURRENT ROLLS
+::: tip Concurrent rolls
 You may have up to 5 concurrent Soul Mates rolls, with different partners.
 
 Attempting to change tier with the same player will count as a reroll.
@@ -212,13 +212,13 @@ Attempting to change tier with the same player will count as a reroll.
 | **CS on Win \/ Fail** | +10 / -2 |
 | **Reroll cooldown** | Three months (from time of roll) |
 
-::: warning NOTE
-The two participants may choose how to split the games between them. Eg:
+::: warning Note
+The two participants may choose how to split the games between them. For example:
 
 Player A could complete 1 game and Player B completes 3 games.  
 Player A could complete all 4 games.
 
-Player A and B cannot split the objectives within a single game, however; all POs in a given game much be completed by a single person.
+Player A and B cannot split the objectives within a single game, however; all POs in a given game must be completed by a single person.
 :::
 
 -----
@@ -239,11 +239,11 @@ The casino score earned varies based on the tier of game rolled.
 | :----------- | :---- | :---- | :---- | :---- | :---- |
 | **CS on Win \/ Fail** | +1 / -1 | +2 / -1 | +4 / -2 | +8 / -3 | +20 / -7 |
 
-::: info NOTE
+::: info Note
 Each user will only earn the points associated with the game they rolled.
 :::
 
-::: tip CONCURRENT ROLLS
+::: tip Concurrent rolls
 You may have up to 5 concurrent Destiny Alignment rolls, with different partners.
 :::
 
@@ -252,9 +252,9 @@ You may have up to 5 concurrent Destiny Alignment rolls, with different partners
 
 ## Accessing Casino rolls
 
-The [CE Assistant Bot](/general/ce-bots.html#casino-rolls) is the way to access these Casino rolls, within the ```#casino``` channel of the CE Discord.
+The [CE Assistant Bot](/general/ce-bots#casino-rolls) is the way to access these Casino rolls, within the ```#casino``` channel of the CE Discord.
 
-Using the ```/solo-roll``` command, a user can select from any of the below-listed solo rolls.
+Using the ```/solo-roll``` command, a user can select from any of the above-listed solo rolls.
 
 ![Solo1](/casino/casino01.png)
 

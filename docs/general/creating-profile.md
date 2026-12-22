@@ -5,7 +5,7 @@ description: Steps to register and start chasing challenges.
 
 # Creating a profile on the site
 
-::: warning PLEASE NOTE
+::: warning Please note
 **A Steam account is required for your profile to appear on our site.** We don't support other login methods for the time being.
 :::
 
@@ -39,12 +39,12 @@ description: Steps to register and start chasing challenges.
 ## RetroAchievements linkage
 To add a [RetroAchievements (RA)](https://retroachievements.org/) profile to your CE profile, browse to "Settings" in your profile dropdown (top-right of the CE website).
 
-There is a field where you can enter the your RA account's username; once entered, click the "Verify" button.
+There is a field where you can enter your RA account's username; once entered, click the "Verify" button.
 
 A verification popup message will appear, requesting you enter a specific string of characters to your RA profile's 'motto'.
 ![RA verification Part One](/pages/RA_verification.png)
 
-A link to the RA user settings page is available here: [RA Settings](https://retroachievements.org/settings))
+A link to the RA user settings page is available here: [RA Settings](https://retroachievements.org/settings)
 
 Once the string of characters has been entered in the Motto field, click "Update" on the RA Settings page.
 ![RA verification Part Two](/pages/RA_verification2.png)
