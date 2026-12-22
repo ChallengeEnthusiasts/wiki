@@ -203,7 +203,7 @@ Examples:
 - ✅ Community recognised milestones, such as a sub-30 minute Celeste speedrun, or 1100 in [Devil Daggers](https://cedb.me/game/f572d3dd-20b2-4ef2-9dfb-067201c408fd).
 - ✅ Reaching the end, or otherwise maxing out something that is not developer recognised and is not an SO (Kill screen in arcade games, 150/100 purple coins in Mario Galaxy, etc.).
 - ✅ Stand-out modded content that is expansive enough to be worth a badge (such as Strawberry Jam in [Celeste](https://cedb.me/game/1e866995-6fec-452e-81ba-1e8f8594f4ea), or the pale court mod in [Hollow Knight](https://cedb.me/game/ec1f8e58-b184-496c-a9aa-678876d9dc7b)).
-- ✅ Self-imposed challenges, such as obtaining all collectibles during a YOLO.
+- ✅ Self-imposed challenges, such as obtaining all collectibles during a [YOLO](/general/details/other-considerations#quitting-to-menu-q2m).
 - ✅ Mode/Modifier combinations that don't fall under DIRE or are not otherwise PO/SO ([Hades](https://cedb.me/game/847d86f5-65c6-4f68-b5a7-ed0c8de895f4) 64 Heat).
 - ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5-point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
 - ✅ Beating a static developer time that is not recognised in-game or a well-known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
@@ -216,7 +216,7 @@ Examples:
 - 🚫 Excessive grind that doesn't offer anything new (Such as beating a game 50 times where it's the same experience/challenge every time.)
 - 🚫 Exceedingly arbitrary goals, at the discretion of the CO team
 
-Note that there may be exceptions to these rules at the discretion of the CO and game additions teams, and these guidelines do not necessarily cover every possible CO that could be added to the site. Especially in regards to grind, repetition, and whether these objectives reach the 5-point threshold, there may be certain objectives that "toe the line", but are deemed acceptable for a number of reasons at the discretion of the CO team.
+Note that there may be exceptions to these rules at the discretion of the [CO](/general/staff#community-objective-oversight-team-cooters) and [game additions](/general/staff#game-additions-staff-ga) teams, and these guidelines do not necessarily cover every possible CO that could be added to the site. Especially in regards to grind, repetition, and whether these objectives reach the 5-point threshold, there may be certain objectives that "toe the line", but are deemed acceptable for a number of reasons at the discretion of the CO team.
 
 ::: warning Difficulty thresholds
 Whilst objectives falling under the CO designation do not need to adhere to the DIRE framework, they still need to meet a notional '5 point' level of difficulty to be included as an objective.
@@ -249,7 +249,7 @@ If an RA achievement happens to align with our **DIRE** criteria and has no abst
 
 ### "There has been a proof change in an achievement-based objective but I still own it?"
 
-Usually this happens because we have "grandfathered" you in as a token of good gesture, so that you don't have to replay the game if it's not mandatory. Most likely, the objective or the game has not changed, but something has been found that requires the submission of proof for any future clearers.
+Usually this happens because we have "grandfathered" you in as a token of good gesture, so that you don't have to replay the game if it's not mandatory. Most likely, the objective or the game has not changed, but something has been found that requires the submission of [proof](/general/submitting-proof) for any future clearers.
 
 There have been rare cases, usually entire game overhauls, where we won't grandfather previous clearers of objectives, so it's not a given.
 

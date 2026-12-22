@@ -13,12 +13,12 @@ description: Basic information regarding the site's features.
 
 Using the CE site does not require an account\* - using/filtering database of games, checking the objectives for individual games, browsing profiles etc. can be accessed by anyone.
 
-To track your game/objective completions, gain points / ranks, earn roles etc. though, you will need to link a Steam account to the CE website.
+To track your game/objective completions, gain [points](/general/details/points-tiers) / [ranks](/general/details/titles-roles#rank), earn [roles](/general/details/titles-roles) etc. though, you will need to link a Steam account to the CE website.
 
 -----
 ### Basic notes
 - The "games" section displays a list of games that CE has deemed challenging enough to add to the website. Each game has its own dedicated page where one or more objectives may be listed with a set point value. 
-- The "leaderboards" section showcases any user who has logged into the website and their point total across all six categories. Leaderboards can be sorted by total points, CE Rating (CR), or total completions.
+- The "leaderboards" section showcases any user who has logged into the website and their point total across all [six categories](/general/details/categories). Leaderboards can be sorted by total points, [CE Rating (CR)](/general/details/ce-rating), or total completions.
 - We have a [Steam curator](https://store.steampowered.com/curator/36185934-Challenge-Enthusiasts/), which operates slightly differently than the website. The curator on Steam is a place where high quality games are recommended to players who like engaging with challenging content. 
 
 #### Languages

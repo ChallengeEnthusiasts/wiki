@@ -88,7 +88,7 @@ GA members handle all matters related to adding games to the site, from approval
 
 
 ## Quality Assurance staff (QA)
-QA members ensure games meet a quality standard (particularly fangames outside Steam), manage the curation of higher quality games, test new site features and handle edge cases in game additions and ruling, working alongside admins.
+QA members ensure games meet a quality standard (particularly fangames outside Steam), manage the curation of higher quality games, test new site features and handle edge cases in [game additions](/general/details/adding-games) and ruling, working alongside admins.
 - [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
 - [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
 - [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 - present)
@@ -99,7 +99,7 @@ QA members ensure games meet a quality standard (particularly fangames outside S
 - [Light](https://cedb.me/user/f0dcd33a-8ab3-417a-b317-8dc63943291f) (April 2026 - May 2026)
 
 ## Verifications
-Verifiers approve proof submissions done by people and contest cheating reports.
+Verifiers assess [proof submissions](/general/submitting-proof) made by people and contest [cheating reports](/general/ticketing#2-cheat-reports).
 - [Azathoth](https://cedb.me/user/fd31ebb2-c0fc-4276-8073-754638eeab6b) (April 2026 - present)
 - [Blizzy](https://cedb.me/user/d8503a78-4447-4a5c-865d-84f239f768e3) (April 2026 - present)
 - [Fireball](https://cedb.me/user/edb19b67-a4c7-4a51-84d4-97cd25f00d45) (April 2026 - present)
@@ -145,7 +145,7 @@ Potential managers scout and catalogue games that don't currently exist on CE, w
 - [Razman](https://cedb.me/user/345b76fd-759f-42b5-944c-e40a2aaf03a9) (April 2026 - July 2026)
 
 ## Community Objective Oversight Team (COOTers)
-COOTers are a separate branch from the Game Additions team that focuses on all matters related to adding fun / worthwhile COs into many new and old games in the site. (A rudimentary version of the CO rework)
+COOTers are a separate branch from the Game Additions team that focuses on all matters related to adding fun / worthwhile [COs](/general/details/objectives#community-objectives-cos) into many new and old games in the site. (A rudimentary version of the CO rework)
 - [Achrotone](https://cedb.me/user/ee70b232-754c-4501-9ce9-3dce6cd57c3a) (April 2026 - present)
 - [AkaraWa](https://cedb.me/user/c347141f-fb6c-4512-bc27-63292d943980) (April 2026 - present)
 - [Cirpacha](https://cedb.me/user/5832186a-2fb1-478f-a3e3-67f8e632ce82) (April 2026 - present)
@@ -266,7 +266,7 @@ The dates here determine their full time of roleship. These members have no lead
 - [Razman](https://cedb.me/user/345b76fd-759f-42b5-944c-e40a2aaf03a9) (April 2026 - July 2026)
 
 ## Community Developers
-There are projects that are unofficial to CE but nonetheless contribute to the ecosystem, and some of them may be endorsed by a site achievement. Instead of a date, these members will have the project they worked on highlighted.
+There are projects that are unofficial to CE but nonetheless contribute to the ecosystem, and some of them may be endorsed by a [site achievement](/general/details/site-achievements). Instead of a date, these members will have the project they worked on highlighted.
 
 - [Andy](https://cedb.me/user/d7cb0869-5ed9-465c-87bf-0fb95aaebbd5) - [CE Assistant](/general/ce-bots#ce-assistant)
 - [Link_Z](https://cedb.me/user/b25da9bc-760c-4cba-9869-a79f97c459c1) - [CE Yearly Recap](https://cesummary.vercel.app), [CE Quiz Bot](/general/ce-bots#ce-quiz-bot)

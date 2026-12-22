@@ -51,7 +51,7 @@ At present there are 13 site achievements relating to interacting with the CE si
 
 ## Game completions
 
-At present there are 15 site achievements relating to completing games (obtaining all POs).
+At present there are 15 site achievements relating to completing games (obtaining all [POs](/general/details/objectives#primary-objectives-pos)).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -115,7 +115,7 @@ At present there are 12 site achievements relating to Retro games.
 
 ## Casino
 
-At present there are 20 site achievements relating to Casino rolls.
+At present there are 20 site achievements relating to [Casino](/general/details/casino) rolls.
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -143,7 +143,7 @@ At present there are 20 site achievements relating to Casino rolls.
 
 ## Bounty
 
-At present there are 18 site achievements relating to Bounties.
+At present there are 18 site achievements relating to [Bounties](/general/details/bounty).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|
@@ -169,7 +169,7 @@ At present there are 18 site achievements relating to Bounties.
 
 ## CE Rating
 
-At present there are 8 site achievements relating to CE Rating.
+At present there are 8 site achievements relating to [CE Rating](/general/details/ce-rating).
 
 | Icon | Name | Description |
 | :-- | :-- | :--|

@@ -24,7 +24,7 @@ Genre tags are not pulled from Steam / RetroAchievements, but rather will be man
 
 They don't really have strict definitions like the categories, and are meant to help filter the site further into the types of games that a user might be interested in or looking for.
 
-Many of the genres have an associated [site achievement](/general/details/site-achievements#genre) and leaderboard.
+Many of the genres have an associated [site achievement](/general/details/site-achievements#genre-tags) and leaderboard.
 
 The current list of supported genres, and a brief description, are detailed below:
 
@@ -100,7 +100,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | Site Achievement | Female Protagonist | The main character is a human or anthropomorphic female. |
 | Site Achievement | Loop Featured | The game is used on the CE homepage, in one of the loops. |
 | Site Achievement | Mouse Focused | The game's primary means of control is with a mouse. |
-| Site Info | Casino Excluded | The game is not rollable in the Casino; this may be due to in-game exploits/cheese, quality reasons, or otherwise. |
+| Site Info | Casino Excluded | The game is not rollable in the [Casino](/general/details/casino); this may be due to in-game exploits/cheese, quality reasons, or otherwise. |
 | Site Info | Curated | The game is curated on the [CE Steam Curator](https://store.steampowered.com/curator/36185934-Challenge-Enthusiasts/). |
 | Site Info | Has Community Objectives | The game has [Community Objectives](/general/details/objectives#community-objectives-cos). |
 | Site Info | Has Secondary Objectives | The game has [Secondary Objectives](/general/details/objectives#secondary-objectives-sos). |

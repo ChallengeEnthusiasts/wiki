@@ -39,7 +39,7 @@ Consider two CE users, who are considering their CR within the Platformer catego
 
 User 1 has earned 100 points in 50 different games, for a total of 5,000 points earned.
 
-User 2 has earned a variety of points in 17 different games, totalling 1,165 points earned. However, User 2 has completed one Tier 6 game, one Tier 5 game, and a Tier 4 game worth 150 points.
+User 2 has earned a variety of points in 17 different games, totalling 1,165 points earned. However, User 2 has completed one [Tier 6](/general/details/points-tiers#tier-6) game, one Tier 5 game, and a Tier 4 game worth 150 points.
 
 The calculation of their Platformer CR is shown below, using the formula set out above.  
 As can be seen, despite User 2 having total points well below that of User 1, their CR is higher due to the extra weight given to the higher value clears.

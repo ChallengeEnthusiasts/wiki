@@ -57,13 +57,13 @@ They can be lost.
 | :----------- | :---- | :---- |
 | King of the Mountain | Be ranked #1 overall on the leaderboards. | Black |
 | Legendary Challenger | Be ranked in the top 5 in any category for CR (each category has a unique role icon). | Black |
-| Legendary Roller | Be ranked in the top 3 for the Casino. | Black |
+| Legendary Roller | Be ranked in the top 3 for the [Casino](/general/details/casino). | Black |
 
 
 
 ## Tier-specific
 
-These titles / roles are awarded based on points earned from completed games (all primary objectives earned), by Tier.
+These titles / roles are awarded based on points earned from completed games (all primary objectives earned), by [Tier](/general/details/points-tiers#tiers).
 
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
@@ -152,7 +152,7 @@ For example, if a game's value is later reduced and you fall below 2,000 points 
 
 ## CE Rating
 
-These titles / roles are awarded based on a user's CE Rating, either by category or in aggregate.
+These titles / roles are awarded based on a user's [CE Rating](/general/details/ce-rating), either by category or in aggregate.
 
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
@@ -317,7 +317,7 @@ The following titles / roles relate to the completion of multiple games under a 
 | Zookeeper | Complete 15 different games where the main character is a non-human animal | Green |
 | Super | Complete 15 different games with "Super" somewhere in the game name | Green |
 | The Literate | For each letter of the English alphabet (A-Z), complete at least one game whose name starts with that letter | Green |
-| Quality Chaser | Obtain the site achievements "Word From the Wise", "Follow the Masses", and "Free Advertising" | Green |
+| Quality Chaser | Obtain the [site achievements](/general/details/site-achievements) "Word From the Wise", "Follow the Masses", and "Free Advertising" | Green |
 | Steam Roller | Complete all primary objectives in 100 separate games on Steam | Blue |
 | Time Traveller | Complete all primary objectives in 50 separate 'Retro' games | Blue |
 | Omnipresent | Complete at least one game from each console and platform (see: [Retro Potentials Sheet](https://docs.google.com/spreadsheets/d/1g_7GlGYtz0l4EV_WfWdhslcfYcUZph2-8G4lbHvF214/edit?usp=sharing)) | Black |
@@ -354,7 +354,7 @@ These titles / ranks relate to interaction with the ```#bounty-hub``` / ```#the-
 | Star of Extinction | Obtain the site achievement "Star of Extinction" | Blue |
 | Six Shooter | Obtain the site achievement "Six Shooter" | Blue |
 
-Beyond the interaction with the Bounty Hub, located within the Discord server, awards are also given to the first (CE, or global) clears of high tier games.
+Beyond the interaction with the [Bounty Hub](/general/details/bounty), located within the Discord server, awards are also given to the first (CE, or global) clears of high tier games.
 See the [Hall of Fame tab](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit?gid=1411221997#gid=1411221997) for further information.
 
 | Title / Role | Requirement | Colour |
@@ -411,7 +411,7 @@ Games with multiple categories assigned **only count completions towards one of 
 | C+ | • C Rank<br>• <u>5-point</u> game completed in every category |
 | B+ | • B Rank<br>• <u>5-point</u> game completed in every category<br>• 25 points in every category<br>• At least 1 T3 (or higher) game completed in any category<br>• 3 COs that are not site achievements |
 | A+ | • A Rank<br>• <u>5-point</u> game completed in every category<br>• 50 points in every category<br>• At least 1 T4 (or higher) game completed in any category<br>• 5 COs that are not site achievements<br>• 5 site achievements |
-| S+ | • S Rank<br>• <u>5-point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate genres (each game counts for only one of its genres) |
+| S+ | • S Rank<br>• <u>5-point</u> game completed in every category<br>• 100 points in every category<br>• At least 1 T5 (or higher) game completed in any category<br>• 10 COs that are not site achievements<br>• 10 site achievements<br>• At least one objective earned from games of 10 separate [genres](/general/details/tags#genre-tags) (each game counts for only one of its genres) |
 | SS+ | • SS Rank<br>• <u>5-point</u> game completed in every category<br>• 250 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least two different categories</u> (min. 2 T5s+)<br>• 15 COs that are not site achievements<br>• 20 site achievements<br>• At least one objective earned from games of 20 separate genres (each game counts for only one of its genres)<br>• Either 25 Bounty Points or 25 Casino Score |
 | SSS+ | • SSS Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• 20 COs that are not site achievements<br>• 30 site achievements<br>• At least one objective earned from games of 30 separate genres (each game counts for only one of its genres)<br>• Either 50 Bounty Points or 50 Casino Score |
 | EX+ | • EX Rank<br>• <u>5-point</u> game completed in every category<br>• 500 points in every category<br>• At least 1 T5 (or higher) game completed in <u>at least three different categories</u> (min. 3 T5s+)<br>• At least 1 T4 or higher game in every category<br>• T4 Enthusiast OR T5 Enthusiast<br>• [Challenge Enthusiast](#tier-specific) OR [(Black) Omnipotent or Grandmaster of All](#category-specific)<br>• 25 COs that are not site achievements<br>• 35 site achievements<br>• At least one objective earned from games of 40 separate genres (each game counts for only one of its genres)<br>• Either 75 Bounty Points or 75 Casino Score, or 50 in both|
@@ -446,8 +446,8 @@ These titles / roles relate to administrative designations.
 
 | Title / Role | Description | Colour |
 | :----------- | :---- | :---- |
-| Admin | Manages large scale direction and decision making | Grey |
-| Moderator | Manages one or more social aspects of the Discord server | Grey |
+| [Admin](/general/staff#administrators) | Manages large scale direction and decision making | Grey |
+| [Moderator](/general/staff#moderators) | Manages one or more social aspects of the Discord server | Grey |
 | Site Dev | Manages site development | Grey |
 | Game Dev | Create games/Be a dev of one of the games on the site | Grey |
 | Non-Steam | Does not have a Steam account. Rank is valued upon console clears. | Grey |

@@ -41,7 +41,7 @@ After it's done, it will publish every relevant change done by the staff to our 
 
 ![A game addition message](/pages/ceassistant_message3.jpg)
 
-Once you're registered, whenever you hit a milestone, clear a casino roll, or clear a T4 game or higher, you will appear in our server's showcase channels.
+Once you're registered, whenever you hit a milestone, clear a [casino roll](/general/details/casino), or clear a T4 game or higher, you will appear in our server's showcase channels.
 
 ![Milestone notifications](/pages/ceassistant_message4.png)
 
@@ -60,7 +60,7 @@ By using the ```/profile``` command, you can see a summary of either your stats 
 Casino rolls are limited to our ```#casino``` channel for ease of tracking.
 :::
 
-You can see the following link for details on what the rolls are  ([spreadsheet](https://docs.google.com/spreadsheets/d/1-FUFnYZwT_GoJYdi63y1UAk39XTaErtnyabTmYgaOYo/edit?gid=2116929146#gid=2116929146)), but here are some simple descriptions.
+You can see the following link for details on what the rolls are  ([spreadsheet](https://docs.google.com/spreadsheets/d/1-FUFnYZwT_GoJYdi63y1UAk39XTaErtnyabTmYgaOYo/edit?gid=2116929146#gid=2116929146)), but here are some simple descriptions (full criteria are on the [Casino page](/general/details/casino)).
 
 For solo rolls, rollable with the ```/solo-roll``` command:
 - <u>One Hell of a Day:</u> Beat a random T1 game in under 24 hours.

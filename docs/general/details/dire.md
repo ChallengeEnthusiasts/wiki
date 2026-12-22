@@ -81,7 +81,7 @@ The 'encouraged' component of DIRE is arguably the least clear-cut.
 - Comments written within a game's manual
 - Text within credits (e.g. "Bet you couldn't beat it under 100 deaths; we couldn't!")
 - Fixed target times/scores without a reward associated with their being beaten
-   - Where and how the time/score is presented may impact whether it is listed as a [Primary](/general/details/objectives#primary-objectives-pos-pos) or [Secondary](/general/details/objectives#secondary-objectives-sos-sos) objective.
+   - Where and how the time/score is presented may impact whether it is listed as a [Primary](/general/details/objectives#primary-objectives-pos) or [Secondary](/general/details/objectives#secondary-objectives-sos) objective.
    - Being displayed prominently through regular gameplay, or frequent exposure in a user interface which is encountered regularly and consistently throughout the game, would likely see it listed as a Primary Objective.
 
 An example of a developer-encouraged challenge is the game [BAIONLENJA](https://store.steampowered.com/app/3509160/BAIONLENJA/):

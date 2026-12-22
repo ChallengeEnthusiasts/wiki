@@ -17,7 +17,7 @@ The use of the CE Website is predicated on adherence to the rules as set out bel
 
 1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc.).  
 
-   {1.1} Should objectives have been earned on the CE Website arising from previous instances of cheating (or similar), continued use of the CE Website is permitted only if a [ticket](/general/ticketing) is raised with the Moderation team, identifying impacted games/objectives. The Moderation team will look to work with you to rectify your CE profile.  
+   {1.1} Should objectives have been earned on the CE Website arising from previous instances of [cheating](/general/details/other-considerations#cheating) (or similar), continued use of the CE Website is permitted only if a [ticket](/general/ticketing) is raised with the Moderation team, identifying impacted games/objectives. The Moderation team will look to work with you to rectify your CE profile.  
    
    {1.2} Where this process is not followed, if your account is identified as having obtained objectives illegitimately, your profile will be flagged as [Removed](/general/details/rules-admin#leaderboard-removal), and you will not appear on any leaderboard.
 
@@ -69,7 +69,7 @@ This includes transparency of when 'cheese' is used in a game, where Steam-repor
 	The use of cheating software, or other means of illegitimately obtaining objectives on CE, while being part of this community is not accepted, and will result in a ban from the leaderboards.
 	
     {5.2} If you notice suspicious activity, do not call out or attack the user in question publicly.  
-    Please raise a ticket (see: ```#support```) with the Mod team, who will be happy to discuss with you and/or investigate further, as required.
+    Please raise a ticket (see: ```#support```) with the [Mod team](/general/staff#moderators), who will be happy to discuss with you and/or investigate further, as required.
 
 6) We require all users to follow the Discord Community Guidelines when engaging with the server: https://discord.com/guidelines  
 Further to these guidelines, the below points are to be followed when utilising the CE discord:
@@ -106,7 +106,7 @@ Separate to the rules that apply to the use of the CE Discord server, as set out
 1. The server should be a place where users' gaming accomplishments are celebrated, whether big or small, and frustrations expressed en route to success are responded to in a supportive and uplifting manner.  
 
 2. All community members should feel safe and comfortable being present within the community.  
-   To the extent this is not the case, we welcome users to raise a Moderator or Admin ticket, as deemed appropriate by the user raising the ticket.
+   To the extent this is not the case, we welcome users to raise a [Moderator](/general/staff#moderators) or [Admin](/general/staff#administrators) ticket, as deemed appropriate by the user raising the ticket.
   
 3. How a user engages outside of the CE community is not in itself grounds for removal from the CE community.  
    There may, however, be repercussions to the extent that this outside engagement could be reasonably argued to:  
@@ -125,7 +125,7 @@ In the context of objective types, the R0 process relates to seeking a re-catego
 This may be from 'CO to SO', 'PO to CO' etc.
 
 The process by which this would be undertaken is as follows:
-- A member of A Rank or higher must have a QA Team member create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+- A member of A Rank or higher must have a [QA Team](/general/staff#quality-assurance-staff-qa) member create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
   - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
   - Once created, the Admins and the QA Team will be tagged into the thread.
 - A list of members eligible to vote will be established. An eligible member is one who:

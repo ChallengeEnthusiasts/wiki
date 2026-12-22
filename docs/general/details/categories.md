@@ -111,13 +111,13 @@ There is a soft "60/40" threshold for the application of 2 categories - if the d
 ### Situations requiring Admin approval
 
 #### More than 2 categories
-Should the difficulty for a single game arise from more than 2 categories, and in equal ratios, Admin approval is required to have multiple categories applied.  
+Should the difficulty for a single game arise from more than 2 categories, and in equal ratios, [Admin](/general/staff#administrators) approval is required to have multiple categories applied.  
 This is due to the potential multiplier effect, and implications on leaderboards, [CR](/general/details/ce-rating), and other downstream impacts (e.g. the [Master of All role](/general/details/titles-roles#category-specific)).
 
 In an extreme hypothetical example, a 120-point game with all 6 categories applied would award 720 total points, or a 6x multiplier to any individual category's worth (20 points of difficulty per category, but 120 points earned in each category).  
 In this case, with no defining major category, it is most likely to fall into Arcade, under the "Remaining" R6 sub-category.
 
-Due to the implications set out above, it is unlikely a game higher than Tier 1 will be approved to have more than 2 categories.
+Due to the implications set out above, it is unlikely a game higher than [Tier 1](/general/details/points-tiers#tier-1) will be approved to have more than 2 categories.
 
 #### Applying multiple categories to a high-value game
 

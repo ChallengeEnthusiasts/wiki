@@ -23,7 +23,7 @@ A mod will add the objective to your profile once they get a chance, and if ever
 It may take time before your proof is accepted/added to your profile. Please bear with us; the mod team are only human!
 
 ::: tip 
-Before submitting proof, make sure you update your profile on the website and that the game in question is showing in your game list.
+Before submitting proof, make sure you [update your profile](/general/the-basics#full-steam-sync) on the website and that the game in question is showing in your game list.
 
 If it isn't on your game list, we can't add the objective for you.
 

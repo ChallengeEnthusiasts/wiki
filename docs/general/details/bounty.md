@@ -24,7 +24,7 @@ Retro bounties [can be found on this Google sheet document](https://docs.google.
 
 ### Retro and Unlisted bounties
 
-Bounties listed under the "Potentials" tab of the Retro sheet may increment in value over time, however any game on the sheet listed as a "-1" or "0" will grant 1 point for confirming (by playing) that it has no PO or SO capable challenges, and moving the status to "-2".
+Bounties listed under the "Potentials" tab of the Retro sheet may increment in value over time, however any game on the sheet listed as a "-1" or "0" will grant 1 point for confirming (by playing) that it has no [PO or SO](/general/details/objectives) capable challenges, and moving the status to "-2".
 
 If you add a game to the site and it's not on any list, you may earn 1 bounty point as long as you link to your thread in ```#the-saloon```.
 
@@ -42,11 +42,11 @@ Bounty points are the value assigned to "claiming" a given bounty. These would t
 
 Within a given season's list of bounty games:
 - Bounty points start at a value of 1, and increase over time.
-- Every Saturday, for each category 10 random bounties increase by 1 point, as well as 1 uncleared bounty by 5 points.
+- Every Saturday, for each [category](/general/details/categories) 10 random bounties increase by 1 point, as well as 1 uncleared bounty by 5 points.
 
 Users' bounty points are [tracked on a leaderboard](https://discord.com/channels/639112509445505044/1191585319179522208/1192474817606193313) within ```#the-mercantile``` on the CE Discord.
 
-Bounty points can be spent in [The Mercantile Shop](https://discord.com/channels/639112509445505044/1191585319179522208/1192341595371085874) for Game Keys, Steam Gift Cards, unique roles, Casino related benefits, and other things.
+Bounty points can be spent in [The Mercantile Shop](https://discord.com/channels/639112509445505044/1191585319179522208/1192341595371085874) for Game Keys, Steam Gift Cards, unique roles, [Casino](/general/details/casino) related benefits, and other things.
 
 In addition, there are a number of [Site Achievements](/general/details/site-achievements) that can be earned through participation in the Bounty Hub. There are various bounty-related achievements, including:
 - Claiming each of the five types of bounties
@@ -91,4 +91,4 @@ These bounties could be set with rewards in the form of:
 - Cute pics of your pet
 - Other rewards as you see fit (but please keep it PG-13...)
 
-Past bounties have included scouting out Sega Genesis potentials, for completing Deathless Dungeon (a 1.5h YOLO), Speedrun bounties in Celaria, traditional Rogue-likes (ADOM, and Rogue).
+Past bounties have included scouting out Sega Genesis potentials, for completing Deathless Dungeon (a 1.5h [YOLO](/general/details/other-considerations#quitting-to-menu-q2m)), Speedrun bounties in Celaria, traditional Rogue-likes (ADOM, and Rogue).

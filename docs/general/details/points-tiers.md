@@ -35,7 +35,7 @@ Where a game is only cleared by a single person, the point value will reflect *t
 :::
 
 ### A hypothetical example:
-A game's first clearer spends 100 hours on a single YOLO run, inclusive of finding new strategies, practice, and attempts. It is evaluated at 300 points.
+A game's first clearer spends 100 hours on a single [YOLO](/general/details/other-considerations#quitting-to-menu-q2m) run, inclusive of finding new strategies, practice, and attempts. It is evaluated at 300 points.
 
 Two more players clear the game, with one of them taking 50 hours, and one of them taking 200 hours. Not enough information on the distribution of clearers' efforts has been achieved, so the value is held at 300.
 

@@ -31,8 +31,8 @@ Should a given roll be completed successfully, a user can choose to roll again i
 | **Criteria** | **Info / Description** |
 | :----------- | :---- |
 | **Pre-requisites** | None |
-| **Roll info** | Rolls a T1 game from a random category |
-| **Requirement** | Complete all primary objectives from the rolled game |
+| **Roll info** | Rolls a T1 game from a random [category](/general/details/categories) |
+| **Requirement** | Complete all [primary objectives](/general/details/objectives#primary-objectives-pos) from the rolled game |
 | **Time Limit** | 24 hours |
 | **Default roll restrictions** | 10 hours \/ $10 USD|
 | **CS on Win \/ Fail** | +1 / ±0 |
@@ -114,7 +114,7 @@ Should a given roll be completed successfully, a user can choose to roll again i
 | **Roll info** | Complete a T1, T2, T3 and T4 in user-specified categories, consecutively |
 | **Requirements** | Pick a category -> a T1 is rolled in that category<br>-> complete all POs within a week<br><br>Pick a different category -> a T2 is rolled in that category<br>-> complete all POs within 2 weeks<br><br>Pick a category not chosen yet -> a T3 is rolled in that category<br>-> complete all POs within 3 weeks<br><br>Pick a category not chosen yet -> a T4 is rolled in that category<br>-> complete all POs within 4 weeks |
 | **Reroll tokens**<br><br>***A Fourward Thinking exclusive*** | You are granted a reroll token for each game you complete.<br>So you can have a max of 3 by the time of your T4 roll.<br><br>Using a reroll token resets the time you have to complete your current roll, and can be used anytime within your time limit.<br><br>Using a reroll token adds one month to your cooldown. |
-| **Time Limit** | 1 week per game tier (e.g. 3 weeks for the T3) |
+| **Time Limit** | 1 week per game [tier](/general/details/points-tiers#tiers) (e.g. 3 weeks for the T3) |
 | **Default roll restrictions** | 40 hours (per game tier) \/ $20 USD per game|
 | **CS on Win \/ Fail** | +18 / -6 |
 | **Reroll cooldown** | Three months (from time of roll) |

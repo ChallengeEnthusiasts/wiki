@@ -16,7 +16,7 @@ description: The CE Discord utilises a Ticket Tool for private communication wit
 The CE Discord utilises a Ticket Tool for communication with CE staff, which can be found in the ```#support``` channel of the Discord server.
 
 The general purpose of the Ticket Tool is to enable a private (but not anonymous) conversation on matters that warrant it. This includes, but is not limited to:
-- reports of potential cheating
+- reports of potential [cheating](/general/details/other-considerations#cheating)
 - reports of behaviour leading to uncomfortable situations
 - private suggestions (e.g. general feedback, ideas for events, recognition for users etc.) 
 
@@ -32,7 +32,7 @@ Accessing the ```#support``` channel in the CE Discord presents the following me
 Do note the text in the Tool's message box, which includes a link to the guidelines document (content detailed on this page, and also linked above).
 
 Clicking the button enables one of two different tickets to be raised:
-- With both the moderator and admin teams
+- With both the [moderator](/general/staff#moderators) and [admin](/general/staff#administrators) teams
 - With only the admin team
 
 ![Ticket02](/tickets/Ticket02.png)
@@ -107,7 +107,7 @@ Tickets may be handled at their own pace.
 
 ### 2. Cheat reports
 
-Cheat reports include insights into the potential doubt of the validity of proof submission of a member of the server, or the related achievements of any objective.
+Cheat reports include insights into the potential doubt of the validity of [proof submission](/general/submitting-proof) of a member of the server, or the related achievements of any objective.
 
 #### 2.1 Submitting a report
 
@@ -241,7 +241,7 @@ Additionally, the thread will be archived if allowed.
 
 **3.4.3 Quarantine**
 
-If the staff deems the circumstances surrounding the accused critical enough to take action, the accused will be quarantined (read: Q Rank) and unable to engage with text messages for a set amount of time. Voice engaging is still allowed on limited channels.
+If the staff deems the circumstances surrounding the accused critical enough to take action, the accused will be quarantined (read: [Q Rank](/general/details/rules-admin#discord-rule-enforcement)) and unable to engage with text messages for a set amount of time. Voice engaging is still allowed on limited channels.
 
 This usually comes with validation enough for a ban if enough further incidents happen.
 

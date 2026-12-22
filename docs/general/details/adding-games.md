@@ -11,7 +11,7 @@ We use a system of forum posts to add new games to our database or make changes 
 The following sections are an expanded ruling of what you would find in the forum.
 
 ::: warning Important
-Only users on *C Rank* and above can create a new recommendation post. 
+Only users on *[C Rank](/general/details/titles-roles#rank)* and above can create a new recommendation post. 
 
 It is very difficult to be able to talk about values properly when you lack a frame of reference for the value suggestion. As such, we require a user to be C Rank to ensure at least some familiarity with the CE values.
 
@@ -20,7 +20,7 @@ Thread discussions are open to everyone though - feel free to contribute!
 
 Not everyone is going to always agree with your suggestions or assessment of a game's difficulty<sup>[citation needed]</sup>.
 
-It is ultimately up to the mods to assess the merits brought forward in a recommendation thread - they will more than likely ask you clarifying questions before making a decision, as well as pinging other people who may have also played the game in the group, referencing clear times of other people, etc. 
+It is ultimately up to the [mods](/general/staff#moderators) to assess the merits brought forward in a recommendation thread - they will more than likely ask you clarifying questions before making a decision, as well as pinging other people who may have also played the game in the group, referencing clear times of other people, etc. 
 
 ::: danger Before creating a recommendation thread
 1. Check if a thread for the game already exists - reopen an old thread, rather than creating a new one, to consolidate relevant discussion!
@@ -54,9 +54,9 @@ You just have to list the achievements or in-game feats the game has, which woul
 
 This is the basis from the site is built upon.
 
-A game is a candidate for being added as long as the game presents enough challenge to meet at least the Tier 1 threshold.
+A game is a candidate for being added as long as the game presents enough challenge to meet at least the [Tier 1](/general/details/points-tiers#tier-1) threshold.
 
-Include the tier, category, and point estimate for the game along with the suggested objectives and which achievements / in game feats should be included. Optionally, you're free to include a suggested name and icon along with each objective.
+Include the [tier](/general/details/points-tiers#tiers), [category](/general/details/categories), and point estimate for the game along with the suggested objectives and which achievements / in game feats should be included. Optionally, you're free to include a suggested name and icon along with each objective.
 
 ### Details to consider
 - You must have completed ALL or AT LEAST ONE relevant challenge/objective in the game for your suggestion to be valid. This is meant both as a confirmation that you know about the game and its value, and because otherwise it's no different than suggesting it for potentials.
@@ -124,7 +124,7 @@ Include pertinent details as to why the game did not feel sufficiently difficult
 - "The game only took me an hour, and whilst there some level of challenge, it wasn't enough to be on the site imo"
 - "The PO(s) took me 2h - An update was made to the game that rebalanced the game, making it too easy"
 
-From there, the Rep(s) will seek further feedback, according to this general guidance:
+From there, the [GA staff](/general/staff#game-additions-staff-ga) will seek further feedback, according to this general guidance:
 - If there a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc).
 - If there a high number of clearers, active users may be pinged for input initially. If there a general consensus, no further pings to be required.
 
@@ -133,7 +133,7 @@ The number of clearers to ping will be at the discretion of the GA staff member 
 The next step will require a level of judgement, but may take one of several forms:
 - Game removal/maintenance if there broad consensus on that outcome
 - Seeking further input from clearers not pinged initially, if there is a sufficient user base
-- *(Hypothetical):* Application of the "Site Eligibility Under Dispute" information tag to the game should there be limited available input, or conflicting viewpoints
+- *(Hypothetical):* Application of the "Site Eligibility Under Dispute" [information tag](/general/details/tags#information-tags) to the game should there be limited available input, or conflicting viewpoints
   - The thread will remain open, and further input from new clearers will be required.
   - The number of new clearers' input should be informed by the user base (eg: a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3).
 
@@ -152,12 +152,12 @@ In general, there are three similar, but slightly distinct concepts:
 
 ### Poorly Designed 
 - The game has a myriad of exploits that result in the challenge being made trivial. This is indicative of lack of testing, and if the exploits are numerous enough, then the game was just not designed well. Exploits exist in many games, and the existence of a couple will not be an issue normally, we can just work around them for verification. However, if exploits are required or strongly recommended in being able to complete the challenge, or the game has so many that figuring out which to allow and which not to becomes a topic of discussion, the game is probably too complicated to be worthwhile. Quit to menu is a common enough oversight that it is not considered an exploit worth removing a game over, nor would save scumming.
-- The game has a challenge that is an obvious meme or was designed specifically to not be possible, or extremely unreasonable. An example of this might include a game where it is otherwise well made, but has a challenge to hit the same frame perfect jump every 10 seconds for an hour straight. In this case, if the game has other reasonable challenges, the one challenge in question may be excluded or made into a CO, and the rest of the challenges can be preserved.
+- The game has a challenge that is an obvious meme or was designed specifically to not be possible, or extremely unreasonable. An example of this might include a game where it is otherwise well made, but has a challenge to hit the same frame perfect jump every 10 seconds for an hour straight. In this case, if the game has other reasonable challenges, the one challenge in question may be excluded or made into a [CO](/general/details/objectives#community-objectives-cos), and the rest of the challenges can be preserved.
 
 ### Low Effort
 - The game is an obvious asset flip with barely any development put into it. The assets may be stock, the physics are poorly made or clunky, and the developer or series is well known for consistently pushing out similar quality games.
 - The game is identical to an already existing more popular game without adding in any kind of novelty. Getting Over It spawned a lot of clones, but in many cases, there are enough differences that they can be considered to have added enough novelty to be worthwhile. This will obviously be subject to context.
-- The game has little to no redeemable gameplay qualities. While this one is highly subjective, there are likely to be cases every so often where the game is just extremely bad all around despite being novel and coded properly. Let this point be reserved for admins and a unanimous Game Additions staff decision. A game simply not being fun is not nearly a justifiable enough reason for removing from the site.
+- The game has little to no redeemable gameplay qualities. While this one is highly subjective, there are likely to be cases every so often where the game is just extremely bad all around despite being novel and coded properly. Let this point be reserved for [admins](/general/staff#administrators) and a unanimous Game Additions staff decision. A game simply not being fun is not nearly a justifiable enough reason for removing from the site.
 
 ### Unauthorised use of content
 - If a given game contains content that has been used without permission, and can unequivocally be argued as infringing upon another party's copyrighted works or intellectual property, then it is not eligible for addition on CE; we do not wish to be seen as promoting products of that nature.  
@@ -171,6 +171,6 @@ While the above are guidelines, the decision to remove or block a game OR object
 
 To initiate the process of removal:
 - Make a thread pointing out the issues, and list which of the above categories it would fall under.
-- Then either an admin or the reps (by majority) can decide on it.
-- If an admin disagrees on the decision of the reps, or vice versa, the decision can be blocked.
+- Then either an admin or the GA staff (by majority) can decide on it.
+- If an admin disagrees on the decision of the GA staff, or vice versa, the decision can be blocked.
 
