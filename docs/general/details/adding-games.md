@@ -33,7 +33,7 @@ It is ultimately up to the mods to assess the merits brought forward in a recomm
 ## What can be suggested
 You may want to...
 - Suggest that a game could be challenging enough for the site (a [potential](#potentials)).
-- Suggest a game to be added (a [game addition](#game-additions)), subject to our [Quality Guidelines](#quality-guidelines).
+- Suggest a game to be added (a [game addition](#game-additions-1)), subject to our [Quality Guidelines](#quality-guidelines).
 - Suggest some aspects of the game or an objective to be added, changed, buffed or nerfed (an [adjustment](#adjustments)).
   - If these changes are purely aesthetic (icons, typos, wording, etc), move it to ```#aesthetic-feedback```, which is directly below the recommendations forum It also has more relaxed rules.
 - Suggest a removal of a game from the site (a [removal](#removals)).
@@ -106,7 +106,7 @@ Removals sound scary. They're certainly not a positive thing to bring up in any 
 
 There are various reasons to call for a site removal:
 - The game has gone through a massive overhaul, and none of the available challenges are worth a minimum anymore;
-- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations.html#tier-1-leniency) depending on the case);
+- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations#tier-1-leniency) depending on the case);
 - The game is extremely inconsistent for no reason and/or suffers from serious quality issues (random consistent crashes, extreme jank);
 - The game is directly not playable anymore (do not confuse with delisted games, which are a separate matter).
 
@@ -116,7 +116,7 @@ You must have played through the game enough for your removal to be valid for an
 
 If a user feels strongly that a game listed on the site does not meet the difficulty threshold to be included on the site, the process to instigate a review is as follows.
 
-Open a thread in ⁠```#recommendations``` titled ```Removal: [GAME NAME]```, and link the CE game page in the initial post.
+Open a thread in ```#recommendations``` titled ```Removal: [GAME NAME]```, and link the CE game page in the initial post.
 
 Include pertinent details as to why the game did not feel sufficiently difficult. In all cases, please provide an indication of play time, and then further commentary. For example:
 - "The PO(s) took me 10h - the time spent was high, but there was effectively no difficulty"

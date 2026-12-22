@@ -34,11 +34,11 @@ Bounty seasons are 3 month blocks of time in which the highest earner over the c
 
 Bounty seasons may have unique modifiers that give a different feel to each next season.
 
-You can see the current season in this hub by looking for a forum titled "CE Bounty Season" in ```#⁠bounty-hub```.
+You can see the current season in this hub by looking for a forum titled "CE Bounty Season" in ```#bounty-hub```.
 
 ## What are Bounty Points?
 
-Bounty points are the value assigned to "claiming" a given bounty. These would typically come from the current "CE Bounty Season", but community bounties (/general/details/bounty#community-bounties) can also offer Bounty Points as a reward (pending admin approval).
+Bounty points are the value assigned to "claiming" a given bounty. These would typically come from the current "CE Bounty Season", but [community bounties](#community-bounties) can also offer Bounty Points as a reward (pending admin approval).
 
 Within a given season's list of bounty games:
 - Bounty points start at a value of 1, and increase over time

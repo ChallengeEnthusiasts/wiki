@@ -51,7 +51,7 @@ At any point down the track, assuming the Steam Privacy settings are in line wit
 
 This will do a full check of your Steam profile, and update your CE profile accordingly with:
 - Games in your Steam account
-   - [See below for syncing games played using Family Share](/general/#family-share-games)
+   - [See below for syncing games played using Family Share](/general/the-basics#family-share-games)
 - Achievements unlocked for those games
 
 ::: warning UPDATE FREQUENCY
@@ -64,7 +64,7 @@ This is in-part due to the limits placed upon external site access by Steam, and
 #### Manual game sync
 
 In addition to a full Steam account sync, you can also sync games individually.  
-(Assuming the Steam Privacy settings are in line with [step 2 above](/general/#ce-profile-creation)).
+(Assuming the Steam Privacy settings are in line with [step 3 of creating a profile](/general/creating-profile#steps-to-create-a-profile)).
 
 ![05](/pages/Basics05.png)
 

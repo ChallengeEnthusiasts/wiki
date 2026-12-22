@@ -7,7 +7,7 @@ description: General steps and light troubleshooting.
 
 The most commonly asked question!
 
-For objectives that have no associated achievements, or which ask for video/screenshot proof, submitting the relevant proof can be done in ⁠```#proof-submission``` in our Discord server.
+For objectives that have no associated achievements, or which ask for video/screenshot proof, submitting the relevant proof can be done in ```#proof-submission``` in our Discord server.
 
 There is <u>no method of adding proof via the site</u> as at the time of this document's writing.
 

@@ -138,7 +138,7 @@ In addition to the titles/roles above, there are a number of titles/roles that r
 | Overpowered | 3,000 or more points in a single category | Red |
 | Omnipotent | Complete\* a T4+ game in each category | Red |
 | Omnipotent | Complete\* a T5 game in each category | Black |
-| Sage of the Six Paths | See [Special Titles](#special-titles-roles) | White |
+| Sage of the Six Paths | See [Sage of the Six Paths](#sage-of-the-six-paths) | White |
 
 \* A game is considered 'completed' when all Primary Objectives are earned.
 

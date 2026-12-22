@@ -1,7 +1,7 @@
 ---
 prev:
-    text: Edge-Cases and Exceptions
-    link: /general/details/edgecases-and-exceptions
+    text: Other Considerations
+    link: /general/details/other-considerations
 
 next:
     text: An introduction to our server bots
@@ -105,7 +105,7 @@ Verifiers approve proof submissions done by people and contest cheating reports.
 - [Kanra](https://cedb.me/user/10730cd6-fd4b-485d-ba32-6f8feb80fd40) (April 2026 -  present)
 - [hiya](https://cedb.me/user/0d9c9397-44e1-4545-b13e-3b6ec7fe30fb) (April 2026 - present)
 - [Miyu](https://cedb.me/user/99fe2f50-05ce-4ba1-8865-8399d84fed24) (April 2026 -  present)
-- [Ritsuki](https://cedb.me/user/5053c1de-d3cf-4c5e-92e8-ec90607cde11) (April 2026 -  present)
+- [Ritsuki](https://cedb.me/user/82117366-ed79-4c76-aa11-1c0cc0b03150) (April 2026 -  present)
 - [SakumaDrops](https://cedb.me/user/a2032443-ba6a-416a-8ee3-47e8ab918ff8) (April 2026 - present)
 - [Tayson](https://cedb.me/user/2c44af30-9caa-4019-ab18-37d412e09919) (October 2026 - present)
 ---

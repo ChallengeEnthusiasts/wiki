@@ -81,7 +81,7 @@ The 'encouraged' component of DIRE is arguably the least clear-cut.
 - Comments written within a game's manual
 - Text within credits (eg: "Bet you couldn't beat it under 100 deaths; we couldn't!")
 - Fixed target times/scores without a reward associated with their being beaten
-   - Where and how the the time/score is presented may impact whether it listed as a [Primary](/general/details/objectives#primary-objectives) or [Secondary](/general/details/objectives#secondary-objectives) objective.
+   - Where and how the the time/score is presented may impact whether it listed as a [Primary](/general/details/objectives#primary-objectives-pos) or [Secondary](/general/details/objectives#secondary-objectives-sos) objective.
    - Being displayed prominently through regular gameplay, or frequent exposure in a user interface which is encountered regularly and consistently throughout the game, would likely see it listed as a Primary Objective.
 
 An example of a developer-encouraged challenge is the game [BAIONLENJA](https://store.steampowered.com/app/3509160/BAIONLENJA/):
@@ -118,6 +118,6 @@ This may come in the form of:
 - community-set challenges (see: [Neon White community medal times](https://cedb.me/game/23dfa792-591a-4f55-99ae-1c34180b22c8))
 - self-imposed restrictions recognised by the community (see: [A Hat in Time - Death Wish restrictions](https://cedb.me/game/21144d8d-c943-4130-8349-6e768220cfc9)).
 
-In each case, these can be recognised as [Community Objectives](/general/details/objectives#community-objectives), but as they do not fit the DIRE criteria, they will not have [points](/general/details/points-tiers) associated with them on the site.
+In each case, these can be recognised as [Community Objectives](/general/details/objectives#community-objectives-cos), but as they do not fit the DIRE criteria, they will not have [points](/general/details/points-tiers) associated with them on the site.
 
 

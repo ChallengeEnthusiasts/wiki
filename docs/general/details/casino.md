@@ -252,7 +252,7 @@ You may have up to 5 concurrent Destiny Alignment rolls, with different partners
 
 ## Accessing Casino rolls
 
-The [CE Assistant Bot](/general/ce-bots.html#casino-rolls) is the way to access these Casino rolls, within the ```#casino``` channel of the CE Discord.
+The [CE Assistant Bot](/general/ce-bots#casino-rolls) is the way to access these Casino rolls, within the ```#casino``` channel of the CE Discord.
 
 Using the ```/solo-roll``` command, a user can select from any of the below-listed solo rolls.
 

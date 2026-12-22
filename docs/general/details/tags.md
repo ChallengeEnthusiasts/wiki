@@ -102,8 +102,8 @@ The current list of supported genres, and a brief description, are detailed belo
 | Site Achievement | Mouse Focused | The game's primary means of control is with a mouse. |
 | Site Info | Casino Excluded | The game is not rollable in the Casino; this may be due to in-game exploits/cheese, quality reasons, or otherwise. |
 | Site Info | Curated | The game is curated on the [CE Steam Curator](https://store.steampowered.com/curator/36185934-Challenge-Enthusiasts/). |
-| Site Info | Has Community Objectives | The game has [Community Objectives](/general/details/objectives#community-objectives). |
-| Site Info | Has Secondary Objectives | The game has [Secondary Objectives](/general/details/objectives#secondary-objectives). |
+| Site Info | Has Community Objectives | The game has [Community Objectives](/general/details/objectives#community-objectives-cos). |
+| Site Info | Has Secondary Objectives | The game has [Secondary Objectives](/general/details/objectives#secondary-objectives-sos). |
 | Site Info | Uncleared | The game has an objective that has not been cleared by anyone on CE, or that has not had a value determined. |
 | Steam Info | Delisted | The game is not available for purchase on Steam. |
 | Steam Info | Overwhelmingly Positive | The game has an Overwhelmingly Positive rating on Steam (95%+ positive reviews across *all languages*, with at least 500 reviews).<br>Once applied, the tag may be preserved if a game falls below the 95% threshold, but will be removed if it falls below 90%. |
