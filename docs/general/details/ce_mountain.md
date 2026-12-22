@@ -11,7 +11,7 @@ description: "Consider the structure for valuing a game like climbing a mountain
 
 ## The CE mountain (total game value)
 
-Imagine climbing a mountain is worth 100 points. There are two checkpoints before you reach the summit, so there are legs of the journey in total. The individual value of reaching each checkpoint should always add up to the total value of the game (let's say 20, 30, 50).
+Imagine climbing a mountain is worth 100 points. There are two checkpoints before you reach the summit, so there are three legs of the journey in total. The individual value of reaching each checkpoint should always add up to the total value of the game (let's say 20, 30, 50).
 
 Typically when games are valued, it's common for "the entire trip" to be valued at once, and then the total value is divided up amongst the checkpoints.  
 There are also cases where you hike to the first checkpoint, and consider it to be a trek worth 40 points, and then when you reach the top you are confident the total journey was 100 points, but you gained some perspective along the way that changed your mind about the difficulty of an earlier checkpoint.  
@@ -96,30 +96,22 @@ We highlight that this is only an illustrative example - this is ultimately not 
 
 ## Mountain characteristics (categories)
 
-<< WIP >>  
-<< WIP >>
+Different mountains have different terrain. Some are snowy, some are covered in loose gravel across the whole slope, and some have dense stretches of trees that need to be navigated.
 
-Different mountains have different characteristics. We might observe that several mountains are snowy, some might have loose gravel across the entire mountain, and some might have dense stretches of trees that need to be navigated.
+Each type of terrain represents a different CE category. What feels difficult on a tree-lined mountain (say, a Platformer game) won't be directly comparable to a mountain covered in loose gravel (say, a Bullet Hell game).
 
-Each of these mountains would represent a different CE category. What feels difficult for a tree-lined mountain (say, a Platformer game) won't be directly comparable to a mountain covered in loose gravel (say, a Bullet Hell game).
-
-Comparisons should not be 
-
-<< WIP >>  
-<< WIP >>
-
+Comparisons should not be made on the assumption that the same number of points means the same *kind* of difficulty. A 100-point mountain in one category and a 100-point mountain in another are meant to represent a similar overall amount of difficulty and effort for a climber who knows that terrain, but they won't represent an identical experience.
 
 ## Acquiring equipment (skill transfer)
 
-<< SOMETHING ON SKILL TRANSFER >>  
+Climbers don't start every mountain from scratch. Over time they pick up equipment: a pair of ice picks makes icy slopes far easier to climb, and once you own them, every icy mountain will feel that little bit easier to climb for you than it did before.
 
-Make the analogy something along the lines of getting equipment - pair of ice picks to climb icy sheets. Once you have those picks, your perception of the difficulty will be different.
+In CE terms, this is the impact of skill transfer. Mastering the skills from one game can noticeably impact how difficult related games feel. Commonly cited examples within the community include VSRGs, the mainline games from the Trials series, and aim trainers.
 
-This might be in VSRGs, Trials, Aim Trainers etc.
+It is very challenging (read: near-impossible) to 'accurately' account for the varying level of skill that clearers have going into a given game's challenges.  
+Skill transfer is therefore managed through reflecting the average experience of clearers, rather than attempting to 'correct for' equipment that some individuals may have obtained.
 
-<< WIP >>
-
-<< SOMETHING ON SKILL TRANSFER >>
+Assuming enough clearers of a game, the point value should normalise to the mean. Until such a time, a 10-point VSRG game which has been valued only by very experienced players, may feel like a 50-point game from someone without the relevant toolkit. 
 
 ## An example in practice
 [Cloudberry Kingdom](https://cedb.me/game/95dc81da-a00b-48f0-9d44-a6298fd22d4d){style="font-size: 1.4em"}
