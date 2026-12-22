@@ -49,9 +49,9 @@ The current list of supported genres, and a brief description, are detailed belo
 | First Person Shooter | Games that focus on shooting enemies in the first-person view. |
 | Foddian | Games characterised by a single large, typically vertical, map (may be multiple levels with single maps) characterised by the ability to fall and lose substantial progress without 'killing' the player. |
 | Grappler | Games where movement is made through use of a grappling hook (or similar object with similar behaviour). |
-| Hack & Slash | A game characterised by gameplay that emphasizes combat with melee-based weapons (such as swords or blades), and large hordes of enemies. |
+| Hack & Slash | A game characterised by gameplay that emphasises combat with melee-based weapons (such as swords or blades), and large hordes of enemies. |
 | Horizontal Shoot 'Em Up | Shoot 'Em Up games where the playable character fires/moves horizontally. |
-| Horror | Horror games are typically centered on horror fiction and is typically designed to scare the player, whether through jump-scares, or through atmospheric/supernatural themes. |
+| Horror | Horror games are typically centred on horror fiction and is typically designed to scare the player, whether through jump-scares, or through atmospheric/supernatural themes. |
 | Juggler | Jugglers are typically platformer games where the player's focus is on moving/controlling/manoeuvering an object through a level. |
 | Marble | Games whose gameplay focuses on controlling the motion of a marble or ball, which is affected by physics, through a game level. |
 | Metroidvania | A subgenre of action-adventure games defined by a large, interconnected world that players explore non-linearly, and gaining new abilities that unlock previously inaccessible areas that encourages backtracking. |
@@ -64,11 +64,11 @@ The current list of supported genres, and a brief description, are detailed belo
 | Racing | Games where the user controls a vehicle (such as a car, motorcycle, boat, or aircraft) to compete against opponents, or the clock. |
 | Real-Time Strategy | (RTS) games are a subgenre of Strategy games which do not progress incrementally in turns, but allow all players (whether human-controlled or otherwise) to play simultaneously, in "real time". |
 | Reflex/Reaction | Games with gameplay heavily characterised by a player responding quickly to randomly generated obstacles. |
-| Resource Management | Games with gameplay that heavily relies on the strategic allocation, collection, and utilization of various in-game assets, which can include time, currency, energy, or raw materials. |
+| Resource Management | Games with gameplay that heavily relies on the strategic allocation, collection, and utilisation of various in-game assets, which can include time, currency, energy, or raw materials. |
 | Rhythm | Music-themed games that challenges a player's sense of rhythm. Games typically focus on the simulated performance of musical instruments, and require players to press buttons in a dictated sequence in time with music |
 | Rhythm - VSRG | A subset of the Rhythm genre, relating to games with vertically-scrolling notes in defined lanes (Vertically Scrolling Rhythm Games). |
 | Rogue-like | Games characterised with in-game skills that may be acquired across a given run, but which are lost on player death, restarting you from the start of the game. May include "Roguelites", where persistent upgrades may span runs. |
-| Run & Gun | Games with gameplay characterized by fast-paced action and minimal emphasis on strategy; players typically control a character who moves quickly through levels or environments while continuously firing weapons at enemies. |
+| Run & Gun | Games with gameplay characterised by fast-paced action and minimal emphasis on strategy; players typically control a character who moves quickly through levels or environments while continuously firing weapons at enemies. |
 | Score Attack | Games where the aim is to achieve the highest possible score before time runs out, or another condition is met (eg: player death). |
 | Souls-like | Action games characterised by:<br>• Dying drops something that you can pick up again, unless you die before doing so.<br>• Respawning enemies on rest/HP replenishment.<br>• A focus on world exploration and bosses. |
 | Sports | Kick the ball, hit the ball, run with the ball. Move through water, down mountains, up walls. Games focusing on sports… |

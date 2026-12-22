@@ -59,9 +59,9 @@ If the user wants a quick read of what to know / expect before opening a ticket,
 
 **1.1.1 Purpose of the ticket system**
 
-The integration of the ticket system serves to create controlled environments dedicated to discussing ***complaints, accusations or any other type of required conversation*** without the risk of the discourse being disturbed by misinformation or disrespectful behavior.
+The integration of the ticket system serves to create controlled environments dedicated to discussing ***complaints, accusations or any other type of required conversation*** without the risk of the discourse being disturbed by misinformation or disrespectful behaviour.
 
-It furthermore serves to organize and preserve information provided for future use by the staff, if needed, as opposed to discourse taking place across several separate channels or DM conversations.
+It furthermore serves to organise and preserve information provided for future use by the staff, if needed, as opposed to discourse taking place across several separate channels or DM conversations.
 
 **1.1.2 Purpose of the ticketing/reporting guidelines**
 
@@ -73,7 +73,7 @@ These guidelines are not binding. However, their adherence is very much recommen
 
 ### 1.2 Code of conduct
 
-This section describes behavioral rules that should be followed.
+This section describes behavioural rules that should be followed.
 
 **1.2.1 Screencaps / message quotation**
 
@@ -122,7 +122,7 @@ The accuser is the person who opens the ticket and brings the subject into the t
 If the accuser is a mod or category representative, they will not function as a mod or rep within the context of the processing of the report.
 
 **2.2.2 Accused**
-The accused is the subject of the accusation and is incentivized to respond to it, once they are added to the conversation. Their participation, based on their preference, may either be in the form of being added to the thread or by having one mod or category rep act as a mediator between them and the thread.
+The accused is the subject of the accusation and is incentivised to respond to it, once they are added to the conversation. Their participation, based on their preference, may either be in the form of being added to the thread or by having one mod or category rep act as a mediator between them and the thread.
 
 If the accused is a moderator or a category representative, they will not serve as such within the processing of the report.
 
@@ -164,7 +164,7 @@ If the evidence against the accused is insufficient or all anomalies have been a
 
 **2.4.2 Warning**
 
-If the evidence against the accused is insufficient but the behavior of the accused still raises concerns they may receive a warning. This warning may be used against them in a future cheat report issued against them.
+If the evidence against the accused is insufficient but the behaviour of the accused still raises concerns they may receive a warning. This warning may be used against them in a future cheat report issued against them.
 
 **2.4.3 Proof invalidation**
 
@@ -184,7 +184,7 @@ Furthermore, a member banned in this way may not come back for an extended perio
 
 ## 3. Server reports
 
-Server reports include reports on the behavior of other server members.
+Server reports include reports on the behaviour of other server members.
 
 ### 3.1 Submitting a report
 
@@ -204,7 +204,7 @@ Unlike with cheat reports, the accuser issuing a server report is allowed to ask
 
 **3.2.2 Accused**
 
-The accused is the subject of the accusation. Due to the potentially sensitive nature of server reports, the accused is not allowed to participate in the conversation by being added to the thread, unless all accusers and staff members unanimously are in favor of it. By default, one of the staff members will act as a mediator between the thread and the accused.
+The accused is the subject of the accusation. Due to the potentially sensitive nature of server reports, the accused is not allowed to participate in the conversation by being added to the thread, unless all accusers and staff members unanimously are in favour of it. By default, one of the staff members will act as a mediator between the thread and the accused.
 
 **3.2.3 Mods**
 
@@ -236,7 +236,7 @@ Additionally, the thread will be deleted.
 
 If the staff deems the circumstances surrounding the accused not critical enough to enforce bigger consequences but also not worth ignoring, the accused may come off with a warning.
 
-There is no set limit after which it becomes a bigger consequence, but it essentially means that their behavior needs to get better.
+There is no set limit after which it becomes a bigger consequence, but it essentially means that their behaviour needs to get better.
 
 Additionally, the thread will be archived if allowed.
 

@@ -7,7 +7,7 @@ description: Definition of objectives and all their possible types and reasoning
 
 Objectives usually consist in one or several challenges grouped together under a game. Completing its requirements will award you the objective if you both can prove it and own the game.
 
-We follow the [**DIRE** framework](/general/details/dire), which stands for "<u>**D**</u>eveloper <u>**I**</u>ntended, <u>**R**</u>ecognized, or <u>**E**</u>ncouraged" - this is the overarching criteria for an objective to be point-valued on the site.
+We follow the [**DIRE** framework](/general/details/dire), which stands for "<u>**D**</u>eveloper <u>**I**</u>ntended, <u>**R**</u>ecognised, or <u>**E**</u>ncouraged" - this is the overarching criteria for an objective to be point-valued on the site.
 
 Objectives in games tend to be ordered top-to-bottom, with the intended progression meant to be starting from the bottom and climbing up.  
 In some rare cases, objectives may be grouped according to modes, but the objectives inside these modes will be sorted as previously described.
@@ -198,18 +198,18 @@ In all cases, the SO may be paired with difficulty (typically, the highest diffi
 
 ## Community Objectives (COs)
 
-COs are objectives that would be recognized on the site if they hypothetically fell within the DIRE framework, and are not otherwise PO or SO. You can imagine this as the community recognizing a challenge rather than the developer. Otherwise, these still follow some of the same rules as other objective types.
+COs are objectives that would be recognised on the site if they hypothetically fell within the DIRE framework, and are not otherwise PO or SO. You can imagine this as the community recognising a challenge rather than the developer. Otherwise, these still follow some of the same rules as other objective types.
 
 Examples:
-- ✅ Community recognized milestones, such as a sub-30 minute Celeste speedrun, or 1100 in [Devil Daggers](https://cedb.me/game/f572d3dd-20b2-4ef2-9dfb-067201c408fd).
-- ✅ Reaching the end, or otherwise maxing out something that is not developer recognized and is not an SO (Kill screen in arcade games, 150/100 purple coins in Mario Galaxy, etc.).
+- ✅ Community recognised milestones, such as a sub-30 minute Celeste speedrun, or 1100 in [Devil Daggers](https://cedb.me/game/f572d3dd-20b2-4ef2-9dfb-067201c408fd).
+- ✅ Reaching the end, or otherwise maxing out something that is not developer recognised and is not an SO (Kill screen in arcade games, 150/100 purple coins in Mario Galaxy, etc.).
 - ✅ Stand-out modded content that is expansive enough to be worth a badge (such as Strawberry Jam in [Celeste](https://cedb.me/game/1e866995-6fec-452e-81ba-1e8f8594f4ea), or the pale court mod in [Hollow Knight](https://cedb.me/game/ec1f8e58-b184-496c-a9aa-678876d9dc7b)).
 - ✅ Self-imposed challenges, such as obtaining all collectibles during a YOLO.
 - ✅ Mode/Modifier combinations that don't fall under DIRE or are not otherwise PO/SO ([Hades](https://cedb.me/game/847d86f5-65c6-4f68-b5a7-ed0c8de895f4) 64 Heat).
 - ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5 point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
-- ✅ Beating a static developer time that is not recognized in-game or a well known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
-- ✅ Obtaining all RetroAchievements, as these typically include content that is not recognized by the original developers.
-- ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognized)
+- ✅ Beating a static developer time that is not recognised in-game or a well known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
+- ✅ Obtaining all RetroAchievements, as these typically include content that is not recognised by the original developers.
+- ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognised)
 - ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (eg: [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
 
 - 🚫 PVP or other Dynamic Challenges, as even though these can fall under DIRE, the experience will differ for every player and doesn't provide a consistent challenge. (Subject to consideration)

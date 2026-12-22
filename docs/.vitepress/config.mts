@@ -38,7 +38,7 @@ export default defineConfig({
 	    {
         text: 'Adding / Valuing Games',
         items: [
-		  { text: 'Game Additions', link: '/general/details/adding-games' },
+		  { text: 'How to add games', link: '/general/details/adding-games' },
 		  { text: 'Valuing Games (an analogy)', link: '/general/details/ce_mountain' },
           { text: 'Other Considerations', link: '/general/details/other-considerations' },
 		  { text: 'Hacks, Mods, Fan Games', link: '/general/details/hacks-mods-fangames' }

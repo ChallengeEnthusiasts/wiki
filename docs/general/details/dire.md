@@ -9,7 +9,7 @@ The foundational definition that informs the basis of the Challenge Enthusiasts 
 ## What is DIRE?
 
 ::: tip Definition
-DIRE stands for **D**eveloper **I**ntended, **R**ecognized, or **E**ncouraged, and is the fundamental principle behind what the site aims to catalogue.
+DIRE stands for **D**eveloper **I**ntended, **R**ecognised, or **E**ncouraged, and is the fundamental principle behind what the site aims to catalogue.
 :::
 
 The CE website aims to catalogue all **DIRE** challenges within games that meet a minimum threshold of difficulty.

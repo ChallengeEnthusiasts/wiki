@@ -31,7 +31,7 @@ Administrators handle the system. They oversee elevated issues from lower teams 
 - [Vantier](https://cedb.me/user/150799a6-9f03-48e2-8724-25f69405ce27) (September 2022 - February 2023)
 
 ## Webmaster
-An unique, non-applicable position that handles the CE website server (hosting + security) and manages the CE GitHub organization. Essentially IT.
+An unique, non-applicable position that handles the CE website server (hosting + security) and manages the CE GitHub organisation. Essentially IT.
 - [lauriys](https://cedb.me/user/b760c114-ab77-46b3-be8b-cbda5aa8b3f9) (2020 - present)
 
 ## Moderators

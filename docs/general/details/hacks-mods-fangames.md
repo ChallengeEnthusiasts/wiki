@@ -24,7 +24,7 @@ This is content found within a game, made using tools created and provided by th
 ### Fan-games
 Games created using inspiration from the source material. There may be a sliding scale of similarities between the fan-game and the original work(s) on which it is based.
 
-These games are different from a hack in that a Fan-game is more likely to be built from scratch, and also be a standalone release, as opposed to having heavily leveraged (or outright plagiarized) most of the engine/assets as a base.
+These games are different from a hack in that a Fan-game is more likely to be built from scratch, and also be a standalone release, as opposed to having heavily leveraged (or outright plagiarised) most of the engine/assets as a base.
 
 Notably, <u>the term "Fan-game" (CE context) differs to "fangames" ('I Wanna' context)</u>.
 

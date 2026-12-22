@@ -1,11 +1,11 @@
 ---
 title: Game Categories 
-description: Describes how we categorize all games, and the definition of each category.
+description: Describes how we categorise all games, and the definition of each category.
 ---
 
 # Game Categories
 -----------
-CE organizes all games on the site into six distinct groups, which we call categories. These include Action, Arcade, Bullet Hell, First Person, Platformer, and Strategy.
+CE organises all games on the site into six distinct groups, which we call categories. These include Action, Arcade, Bullet Hell, First Person, Platformer, and Strategy.
 
 Categories exist to help people more easily find games that they might enjoy playing more, as well as keeping relatively similar skillsets contained within a similar set of games.
 
@@ -71,7 +71,7 @@ Site examples include: [DOOM Eternal](https://cedb.me/game/5d268c17-5bd0-4eeb-b4
 Platformer refers to any games where difficulty is primarily based on mastering movement through a hazardous environment or from learning how to control your character effectively.
 
 Generally speaking, platformers in CE follow a set of rules for inclusion:
-- Platformer games typically challenge the player by asking them to become familiar, comfortable, and or consistent with the physics, movement and environment. Usually requiring precision, memorization, or familiarity with difficult or non-traditional controls.
+- Platformer games typically challenge the player by asking them to become familiar, comfortable, and or consistent with the physics, movement and environment. Usually requiring precision, memorisation, or familiarity with difficult or non-traditional controls.
 - Some element of gravity must be affecting the player character, including situations where the player moves by controlling gravity itself (such as [VVVVVV](https://cedb.me/game/e7b09b01-e52f-443e-97a3-cd1aac854b3f) or [Gravity Den](https://cedb.me/game/3d9bbf65-b6f2-47e9-a552-952661ded96f)).
 - The character must interact with surfaces as a primary element of gameplay.
    - [Odium to the Core](https://cedb.me/game/5c0aced2-5141-4cf4-8eaa-cf15a673cf4c), for example, is a game where surface interaction is either non-existent or minimal. In these cases, a game may otherwise embody all of the characteristics of platformers, but are excluded on this rule.

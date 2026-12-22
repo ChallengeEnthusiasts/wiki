@@ -139,7 +139,7 @@ The process by which this would be undertaken is as follows:
   - The answer and rationale of each person will be shared with the other Admins, and/or the QA Team if deemed relevant, for verification.
 
 Once the poll has concluded, the override may take place if:
-- the poll receives a super majority (75%+) of support in favor of the override; **AND**
+- the poll receives a super majority (75%+) of support in favour of the override; **AND**
 - at least half of the QA Team at the time of the vote agree; **AND**
 - at least one Admin agrees.
 

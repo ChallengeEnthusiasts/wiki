@@ -6,7 +6,7 @@ icon: /icons/ce_points.png
 
 # Points and Tiers
 
-Points are the main metric used on the site. They are represented by a gray star. ![Gray star](/icons/ce_points.png){width=32px height=32px} 
+Points are the main metric used on the site. They are represented by a grey star. ![Grey star](/icons/ce_points.png){width=32px height=32px} 
 
 The primary use for points are:
 - positioning on the leaderboard (including filtered leaderboards by [category](/general/details/categories));
@@ -79,7 +79,7 @@ For the below definitions, a person new to the category would be considered anyo
 ![Tier 6](/tiers/tier6.png){width=32px height=32px} **400-795 points** -- Extremely hard games. Without extreme dedication, players may not be able to conquer them at all. Games in this category can start taking from 200 hours onwards to clear.
 
 ### Tier 7 
-![Tier 7](/tiers/tier7.png){width=32px height=32px} **800+ points** -- Being above and beyond the apex, these games will demand and monopolize the players' life for an extended period of time. They tend to take more than 700 hours on average. If you beat one of them, you will surely come out of it being a different person...?
+![Tier 7](/tiers/tier7.png){width=32px height=32px} **800+ points** -- Being above and beyond the apex, these games will demand and monopolise the players' life for an extended period of time. They tend to take more than 700 hours on average. If you beat one of them, you will surely come out of it being a different person...?
 
 --------
 ### Meaning of hours

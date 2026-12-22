@@ -25,7 +25,7 @@ The Challenge Enthusiasts staff does not manage these bots, and as a result is n
 
 ## CE Assistant
 
-CE Assistant is the bot companion of the Discord server, meant to enhance everyone's experience and automatize tasks that the staff can find tedious to do.
+CE Assistant is the bot companion of the Discord server, meant to enhance everyone's experience and automatise tasks that the staff can find tedious to do.
 
 ### Registering
 
@@ -34,7 +34,7 @@ __To use most features of the bot, you need to use the ```/register``` command__
 
 ### Automatic features
 
-The bot synchronizes with the site's database every 30 clock minutes.
+The bot synchronises with the site's database every 30 clock minutes.
 After it's done, it will publish every relevant change done by the staff to our public games. 
 
 <sup>\**Icon and game description changes are ignored*</sup>
