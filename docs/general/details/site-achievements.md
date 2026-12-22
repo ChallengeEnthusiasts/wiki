@@ -24,15 +24,9 @@ Some information may be present in the 'proof requirement' for each achievement,
 
 To be eligible for these achievements, please follow the below instructions:
 
-1. Download the game "[A CHALLENGE](http://store.steampowered.com/app/613920)", which is linked to the Site Achievements page on the site.
+1. While logged in to CE, browse to the [- Challenge Enthusiasts -](https://cedb.me/game/76574ec1-42df-4488-a511-b9f2d9290e5d) page.
 
-2. You might need to download ```Steam 360 Video Player```, which should already be in your Steam library under the "Tools" section, and run that first.
-
-3. Launch "A CHALLENGE" for a few minutes so it shows in your 'recently played' games list on your Steam profile.
-
-4. Update your CE profile - the site should then associate that page with your CE profile.
-
-
+2. Click the "add to game list" button, located under the Completion Progress information on the right side of the page.
 
 ## Community
 

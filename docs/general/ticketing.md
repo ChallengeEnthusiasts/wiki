@@ -146,15 +146,15 @@ However, even the mediator has to adhere to the Codes of Conduct, meaning that t
 
 **2.3.1 Accusation**
 
-[Accuser explains accusation]
+The accuser details the accusation, provides supporting evidence for their argument, and engages with the moderator team.
 
 **2.3.2 Rebuttal**
 
-[Accused gets notified and involved and may counter argue]
+The accused is notified of the accusation, and will be given an opportunity to counter argue if desired.
 
 **2.3.3 Decision**
 
-[The staff thinks about it and comes to a conclusion]
+Staff will consider all available information provided, and communications held, to reach a conclusion on the matter.
 
 ### 2.4 Possible consequences
 
@@ -174,7 +174,7 @@ If the evidence against the accused suggests that the proof provided by the accu
 
 If the evidence against the accused suggests that the accused is entirely untrustworthy, they shall be disqualified from the leaderboard and their server rank is reduced to E.
 
-Furthermore, a member disqualified from the leaderboard shall not be allowed to continue acting as a category representative if they were one.
+Furthermore, a member disqualified from the leaderboard shall not be allowed to continue acting in certain staff roles if they were previously.
 
 **2.4.5 Server ban**
 
