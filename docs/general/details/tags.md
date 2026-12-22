@@ -15,7 +15,7 @@ This may be used to help identify:
 - a particular subset of games in a given category (e.g. Foddian games within the Platformer category)
 - games that contribute to certain [Site Achievements](/general/details/site-achievements) (identified through Information tags)
 - games that are no longer able to be purchased through Steam
-- various other categorisations!
+- various other categorisations
 
 
 ## Genre tags

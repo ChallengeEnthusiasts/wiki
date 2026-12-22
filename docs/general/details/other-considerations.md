@@ -17,7 +17,7 @@ For T2+ games we simply require video/screenshot proof showing these options wer
 ## Tier 1 Leniency
 
 At its core, the concept of 'T1 Leniency' is that any game may have up to 15 points (the top of the 'Tier 1' threshold) of objectives awarded without proof where:
-- Full proof would be overly burdensome (e.g. 6 hours of video proof – please note though that there is no defined threshold for ‘overly burdensome’)
+- Full proof would be overly burdensome (e.g. 6 hours of video proof – please note though that there is no defined threshold for ‘overly burdensome’).
 - PO outcomes (e.g. achievement, other in-game recognition) can be obtained with assist options enabled.
    - This should not mean that a high valued YOLO (for example) should be awarded partial points up to 15 when the owner/player count is low and accessibility use is rampant (e.g. [Scoot Kaboom and the Tomb of Doom](https://cedb.me/game/b2396993-cef0-40b4-8635-99b13a015383))
 - Other complications exist, such as:
@@ -32,7 +32,7 @@ There are, however, situations where this leniency would not be applied, such as
    - This is likely subject to how simply proof can be provided to prove this method not utilised.
 - Points would be awarded to a high number of users that have clearly utilised a workaround within Steam (e.g. rolling back to an earlier build that awarded achievements with accessibility options).
    - This would be at the discretion of the moderators, and may change for an individual game over time depending on the circumstances.
-   - A token number of partial points may be awarded to recognise those that legitimately achieved the objective (e.g. [Sunblaze](https://cedb.me/game/58025692-ffe1-4996-8bae-dade878e8868))
+   - A token number of partial points may be awarded to recognise those that legitimately achieved the objective (e.g. [Sunblaze](https://cedb.me/game/58025692-ffe1-4996-8bae-dade878e8868)).
 
 ## Quitting to menu ('q2m')
 

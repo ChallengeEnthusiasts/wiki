@@ -57,11 +57,11 @@ It is worth noting that any such objective has the possibility to be promoted to
 ### Developer encouragement
 The following examples of developer encouragement are eligible as a basis for inclusion as an SO:
 - Challenges presented by a developer through the platform in which the game was published on. This includes:
-  - Developer made content through the Steam Workshop, with encouragement to attempt it found consistently and unambiguously **within the game** (i.e. not a developer post on Twitter, text in a Steam update, etc.)
-  - Challenges seen in officially published game manuals.
+  - Developer made content through the Steam Workshop, with encouragement to attempt it found consistently and unambiguously **within the game** (i.e. not a developer post on Twitter, text in a Steam update, etc)
+  - Challenges seen in officially published game manuals
 - Placement on a leaderboard **found in game** (the existence of a leaderboard acts as an official encouragement to <i>place on</i> the leaderboard)
-- Bonuses obtained through performance that are not directly associated with grades/ranks (e.g. 1-ups, extra lives, etc. if obtaining the bonus is hard enough)
-- Beating pre-loaded high scores / times that are set by the dev and *<u>consistently visible</u> in a context where beating them is encouraged*.
+- Bonuses obtained through performance that are not directly associated with grades/ranks (eg: 1-ups, extra lives, etc. if obtaining the bonus is hard enough)
+- Beating pre-loaded high scores / times that are set by the dev and *<u>consistently visible</u> in a context where beating them is encouraged*
   - [Disc Room](https://cedb.me/game/01c4fa87-42ec-41ab-9957-dc8dbec8e527)'s dev times do not appear when offline, and with enough friends with the game they can be buried pages deep on the leaderboards. These are not consistently visible, and therefore <u>not eligible</u> for an SO.
   - [Super Lumi Live](https://cedb.me/game/59658bac-7e98-4371-a5c6-0548ab331d8a)'s author (dev) ghosts are consistently presented within the replays/ghosts page, and can be raced against. This <u>is eligible</u> for an SO.
   - [Kururin Squash!](https://cedb.me/game/9b209163-a21a-462d-875e-f3cdd97dbe8e)'s Super Guide times are viewable in a movie theatre, separate to the levels. They are not presented as a time to beat, but rather, an example of how to move quickly through a level. Whilst consistently presented, the context in which it is presented means dev encouragement to beat the time is not deemed to be present, and <u>is not</u> eligible for an SO.
@@ -190,7 +190,7 @@ In all cases, the SO may be paired with difficulty (typically, the highest diffi
 
 ### SO criteria under consideration
 - Solo mode completions in games built for multiplayer where singleplayer is a selectable option (under consideration)
-- Rhythm ranks/grades which require timing/accuracy higher than that of an FC (subject to consideration / further refinement).
+- Rhythm ranks/grades which require timing/accuracy higher than that of an FC (subject to consideration / further refinement)
 - Quality-impacted objectives that would otherwise fall as PO
   - Examples currently on the site include [OCO](https://cedb.me/game/3e10efcb-68a9-4160-b478-be92c637de7d), and [Reckpunk](https://cedb.me/game/4922ebac-c21d-4e4b-8189-1bf017005c06)
 
@@ -208,8 +208,8 @@ Examples:
 - ✅ Objectives that do fall under DIRE, but are not PO/SO for reasons such as redundancy, or low overall difficulty (such as [Balatro](https://cedb.me/game/56be6b0c-365c-4741-a60f-84743133a55a)'s completionist achievements - Although these meet the 5-point threshold and are unique challenges, the amount of effort and grind required for such a low amount of points simply isn't worth having these be PO required for completion).
 - ✅ Beating a static developer time that is not recognised in-game or a well-known speedrun time (such as the [Splodey](https://cedb.me/game/eae35c55-f2b6-4696-a883-a117f20ec18a) event record).
 - ✅ Obtaining all RetroAchievements, as these typically include content that is not recognised by the original developers.
-- ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognised)
-- ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (e.g. [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
+- ✅ Milestones for harder objectives (such as doing all zones separately as practice for a tougher YOLO objective, where doing the individual zones/checkpoints deathless is not developer recognised).
+- ✅ Dev-created content that is no longer present in the latest version of a game. This could be in the form of content that is no longer officially available (eg: [TrackMania² Canyon](https://cedb.me/game/6e6edb7f-6def-45d1-af53-8af86535282f)'s Platform campaign), developer times that were previously harder and subsequently nerfed in the latest version (the current developer times would be eligible as PO), or similar.
 
 - 🚫 PVP or other Dynamic Challenges, as even though these can fall under DIRE, the experience will differ for every player and doesn't provide a consistent challenge. (Subject to consideration)
 - 🚫 Challenges that do not meet the 5-point threshold for difficulty on the site

@@ -53,8 +53,8 @@ This may come in the form of:
 - A Steam achievement (as these are set by the developer), or equivalent achievement on an alternate game platform (e.g. Ubisoft Connect achievements for Trials Rising)
    - Achievements on the RetroAchievements (**RA**) platform do not in and of themselves represent developer recognition, as the achievements are (typically) set by 'RA developers' not associated with the original game.
    - To the extent that an RA achievement aligns with items intended / recognised / encouraged by the original developers though, these can be used as a proxy for a feat's completion.
-- In-game unlocks or rewards (e.g. a new character skin, a medal next to your in-game profile, a new title screen background)
-- Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site.
+- In-game unlocks or rewards (eg: a new character skin, a medal next to your in-game profile, a new title screen background)
+- Unique text for completion of a feat, although how it is presented can impact what [type of objective](/general/details/objectives) it may be listed as on the site
 
 #### Examples include:
 -------
@@ -116,7 +116,7 @@ This may come in the form of:
 - game modifications (see: [Map Packs for N++](https://cedb.me/game/1b3b090a-625f-40a4-9c61-c5f73fa3f430))
 - user-generated content (see: [Geometry Dash levels](https://cedb.me/game/1f67cb6d-926b-4af5-877e-73d3050d4684))
 - community-set challenges (see: [Neon White community medal times](https://cedb.me/game/23dfa792-591a-4f55-99ae-1c34180b22c8))
-- self-imposed restrictions recognised by the community (see: [A Hat in Time - Death Wish restrictions](https://cedb.me/game/21144d8d-c943-4130-8349-6e768220cfc9)).
+- self-imposed restrictions recognised by the community (see: [A Hat in Time - Death Wish restrictions](https://cedb.me/game/21144d8d-c943-4130-8349-6e768220cfc9))
 
 In each case, these can be recognised as [Community Objectives](/general/details/objectives#community-objectives-cos), but as they do not fit the DIRE criteria, they will not have [points](/general/details/points-tiers) associated with them on the site.
 

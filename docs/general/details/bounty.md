@@ -10,11 +10,11 @@ The Bounty Hub (```#bounty-hub``` on the CE Discord) is a central place for user
 ## What are bounties?
 
 Bounties come in five types:
-1. **Potentials** bounties are not currently on the site, and have been identified as being potentially difficult enough to add
-2. **Uncleared** bounties are games that have an objective that has yet to be completed by a CE member
-3. **Low Clear** bounties are games that have been completed by less than 3 people (5 in some cases)
-4. **Retro** bounties are games that are found on RetroAchievements and work differently (See below)
-5. **Unlisted** bounties are games that are not listed on any sheet, and are always worth a static 1 bounty point. (See below)
+1. **Potentials** bounties are not currently on the site, and have been identified as being potentially difficult enough to add.
+2. **Uncleared** bounties are games that have an objective that has yet to be completed by a CE member.
+3. **Low Clear** bounties are games that have been completed by less than 3 people (5 in some cases).
+4. **Retro** bounties are games that are found on RetroAchievements and work differently (See below).
+5. **Unlisted** bounties are games that are not listed on any sheet, and are always worth a static 1 bounty point (See below).
 
 ### Where to find the current bounties
 
@@ -41,8 +41,8 @@ You can see the current season in this hub by looking for a forum titled "CE Bou
 Bounty points are the value assigned to "claiming" a given bounty. These would typically come from the current "CE Bounty Season", but [community bounties](#community-bounties) can also offer Bounty Points as a reward (pending admin approval).
 
 Within a given season's list of bounty games:
-- Bounty points start at a value of 1, and increase over time
-- Every Saturday, for each category 10 random bounties increase by 1 point, as well as 1 uncleared bounty by 5 points
+- Bounty points start at a value of 1, and increase over time.
+- Every Saturday, for each category 10 random bounties increase by 1 point, as well as 1 uncleared bounty by 5 points.
 
 Users' bounty points are [tracked on a leaderboard](https://discord.com/channels/639112509445505044/1191585319179522208/1192474817606193313) within ```#the-mercantile``` on the CE Discord.
 

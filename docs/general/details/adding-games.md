@@ -47,8 +47,8 @@ If you see any game that has hints of being challenging enough for our site (eit
 You just have to list the achievements or in-game feats the game has, which would make it a decent candidate for inclusion.
 
 ### Other notes
-- Check that the game isn't listed already as a potential ([Potential list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=1693629618))
-- Check that the game isn't rejected because of anything ([Rejection list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=664460343))
+- Check that the game isn't listed already as a potential ([Potential list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=1693629618)).
+- Check that the game isn't rejected because of anything ([Rejection list](https://docs.google.com/spreadsheets/d/1NeWYzeRi7NDrm9jvJKZgjrB6LLSjKskD3yNO0SYOVpk/edit#gid=664460343)).
 
 ## Game additions
 
@@ -64,16 +64,16 @@ Include the tier, category, and point estimate for the game along with the sugge
 
 ### Games that WILL be rejected
 Regardless of difficulty, we don't allow these games:
-- Asset spams (definition up to the staff);
-- Ludicrously expensive games (>200 USD on base game alone, for example, or if thousands of pricey DLCs);
-- Delisted games (exceptions made if keys are easily available);
-- Games with terrible performance (frequent crashes for everyone);
-- Direct duplicates (unless replacing delisted games);
-- Games existing outside of the paradigm of what's accepted by the categories (puzzles, PvP games, idlers, etc.);
-- Games where the challenge can be hidden between thousands of hours of casual gameplay.
-- Games that don't meet our [quality guidelines](#quality-guidelines).
-- Digitally-distributed games without a developer-provided download option for the game.
-  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc.), or hosted on a developer's website/similar.
+- Asset spams (definition up to the staff)
+- Ludicrously expensive games (>200 USD on base game alone, for example, or if thousands of pricey DLCs)
+- Delisted games (exceptions made if keys are easily available)
+- Games with terrible performance (frequent crashes for everyone)
+- Direct duplicates (unless replacing delisted games)
+- Games existing outside of the paradigm of what's accepted by the categories (puzzles, PvP games, idlers, etc.)
+- Games where the challenge can be hidden between thousands of hours of casual gameplay
+- Games that don't meet our [quality guidelines](#quality-guidelines)
+- Digitally-distributed games without a developer-provided download option for the game
+  - The download may be through a digital distribution platform (Steam, itch, Google Play Store, etc), or hosted on a developer's website/similar.
 
 Games on Early Access are subject to some scrutiny. It'd be better if **their core gameplay loop is finished or abandoned**, otherwise they may be left on hold.
 
@@ -91,9 +91,9 @@ Some other well-known titles that are low tier entry point comparisons would be:
 An "adjustment" is a broad term which includes any kind of non-aesthetic changes to a game that already exists on the site, excluding removals which have a separate category.
 
 There are several reasons you would want to make an adjustment to a game. Some of the most common examples:
-- A game has added challenging content in an update/DLC and you don't see it being included here;
-- You think some achievements are unnecessary to have, or have been nerfed too much to be worth a challenge;
-- An objective could have a different type of proof required due to any circumstances;
+- A game has added challenging content in an update/DLC and you don't see it being included here
+- You think some achievements are unnecessary to have, or have been nerfed too much to be worth a challenge
+- An objective could have a different type of proof required due to any circumstances
 - You have a proposal regarding point values, etc.
 
 The general rules still apply: talking about point values in any non-speculative manner would require you to clear a relevant objective for the game.
@@ -105,9 +105,9 @@ A removal is a term used to put a game into our [Rejection list](https://docs.go
 Removals sound scary. They're certainly not a positive thing to bring up in any case. And in the case of site removals, they're rather rare so it has to be justified.
 
 There are various reasons to call for a site removal:
-- The game has gone through a massive overhaul, and none of the available challenges are worth a minimum anymore;
-- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations#tier-1-leniency) depending on the case);
-- The game is extremely inconsistent for no reason and/or suffers from serious quality issues (random consistent crashes, extreme jank);
+- The game has gone through a massive overhaul, and none of the available challenges are worth a minimum anymore.
+- There's a core gameplay mechanic that's commonly used that trivialises all challenges present (this is subjective, and may still fall under [Tier 1 leniency](/general/details/other-considerations.html#tier-1-leniency) depending on the case).
+- The game is extremely inconsistent for no reason and/or suffers from serious quality issues (random consistent crashes, extreme jank).
 - The game is directly not playable anymore (do not confuse with delisted games, which are a separate matter).
 
 You must have played through the game enough for your removal to be valid for analysis, otherwise it will be ignored.
@@ -124,9 +124,9 @@ Include pertinent details as to why the game did not feel sufficiently difficult
 - "The game only took me an hour, and whilst there some level of challenge, it wasn't enough to be on the site imo"
 - "The PO(s) took me 2h - An update was made to the game that rebalanced the game, making it too easy"
 
-From there, the Game Additions (GA) staff will seek further feedback, according to this general guidance:
-- If there is a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc.)
-- If there is a high number of clearers, active users may be pinged for input initially. If there is a general consensus, no further pings to be required.
+From there, the Rep(s) will seek further feedback, according to this general guidance:
+- If there a low number of clearers, all clearers to be pinged and asked for input (hours, perspective on the level of challenge, etc).
+- If there a high number of clearers, active users may be pinged for input initially. If there a general consensus, no further pings to be required.
 
 The number of clearers to ping will be at the discretion of the GA staff member handling the matter, but shouldn't be less than 10-20% of the total number.
  
@@ -135,7 +135,7 @@ The next step will require a level of judgement, but may take one of several for
 - Seeking further input from clearers not pinged initially, if there is a sufficient user base
 - *(Hypothetical):* Application of the "Site Eligibility Under Dispute" information tag to the game should there be limited available input, or conflicting viewpoints
   - The thread will remain open, and further input from new clearers will be required.
-  - The number of new clearers' input should be informed by the user base (e.g. a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3)
+  - The number of new clearers' input should be informed by the user base (eg: a game with 3 clearers may only need 1 additional user's input, whilst a game with 50 might require 3).
 
 
 ## Quality Guidelines
@@ -170,7 +170,7 @@ In general, there are three similar, but slightly distinct concepts:
 While the above are guidelines, the decision to remove or block a game OR objective from the site will still come down to a consensus among the Game Additions staff. Judgement will still be necessary on a case by case basis. A game may also suffer from one or more of the above issues, and still be allowed on the site, again being a decision made by the Game Additions staff or admins.
 
 To initiate the process of removal:
-- Make a thread pointing out the issues, and list which of the above categories it would fall under;
-- Then either an admin or the Game Additions staff (by majority) can decide on it;
-- If an admin disagrees on the decision of the Game Additions staff, or vice versa, the decision can be blocked.
+- Make a thread pointing out the issues, and list which of the above categories it would fall under.
+- Then either an admin or the reps (by majority) can decide on it.
+- If an admin disagrees on the decision of the reps, or vice versa, the decision can be blocked.
 
