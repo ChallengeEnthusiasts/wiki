@@ -57,7 +57,7 @@ The 'tier' of a game is informed by its total value. Once the total value of a g
 Tiers aim to group games of broadly similar difficulties/efforts. Whilst there may be debate as to the total value of a given game, unless a game is right on the threshold of moving up/down a tier, there should generally be a consensus that games of a higher tier will require more effort, or be more difficult to fully complete, than a game in a lower tier.
 
 ::: info
-For the below definitions, a person new to the category would be considered anyone who has played few or no games in that category before. A category expert would be someone who has completed a few high tiered games in that category or is at the "master” level (1,000+ points).
+For the below definitions, a person new to the category would be considered anyone who has played few or no games in that category before. A category expert would be someone who has completed a few high tiered games in that category or is at the "master" level (1,000+ points).
 :::
 
 ### Tier 1 

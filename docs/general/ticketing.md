@@ -219,7 +219,7 @@ However, even the mediator has to adhere to the Codes of Conduct, meaning that t
 
 #### 3.3 Process
 
-The general process has yet to be detailed, but it would generally involve time, many questions being asked and an opportunity for any party to speak to their heart’s content.
+The process for server reports has not yet been formally defined. In general, it involves time, thorough questioning and an opportunity for every party to be heard.
 
 After enough information is recompiled, the staff team will come up with a conclusion and announce it to all parties.
 

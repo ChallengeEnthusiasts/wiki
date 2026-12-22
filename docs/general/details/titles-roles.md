@@ -156,7 +156,7 @@ These titles / roles are awarded based on a user's CE Rating, either by category
 
 | Title / Role | Requirement | Colour |
 | :----------- | :---- | :---- |
-| Over Rated | CR of over 1,500 in any single category | Black |
+| Over Rated | CR of 1,500 or more in any single category. Exceptions exist for Strategy (1,100+) and Action (1,000+) | Black |
 | Legend | Have an overall CR of over 3,000, with a CR of 100 in each category (New TBD) | Red (TBD) |
 | Legend of Legends | Have an overall CR of over 5,000, with a CR of 250 in each category (Change TBD) | Black |
 
@@ -367,13 +367,13 @@ In addition, the following Discord-only roles are available to be 'purchased' us
 
 | Role | Description | Colour |
 | :----------- | :---- | :---- |
-| Abyss | Purchasable for 25 bounty points | Some kind of dark blue |
-| Aquamarine | Purchasable for 25 bounty points | Some kind of light blue |
-| Blood | Purchasable for 25 bounty points | Some kind of dark red |
-| Cotton Candy | Purchasable for 25 bounty points | Some kind of pink |
-| Forest | Purchasable for 25 bounty points | Some kind of dark green |
-| Ice | Purchasable for 25 bounty points | Some kind of other blue |
-| Nuclear | Purchasable for 25 bounty points | Some kind of fluoro green |
+| Abyss | Purchasable for 25 bounty points | Dark blue |
+| Aquamarine | Purchasable for 25 bounty points | Light blue |
+| Blood | Purchasable for 25 bounty points | Dark red |
+| Cotton Candy | Purchasable for 25 bounty points | Pink |
+| Forest | Purchasable for 25 bounty points | Dark green |
+| Ice | Purchasable for 25 bounty points | Blue |
+| Nuclear | Purchasable for 25 bounty points | Fluoro green |
 
 
 
