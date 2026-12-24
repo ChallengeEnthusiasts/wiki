@@ -197,7 +197,7 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | :----------- | :---- | :---- |
 | Akashic Fighter | [∀kashicverse -Malicious Wake-](https://cedb.me/game/3879e3c7-8467-466e-9037-c1f524c336b2) | Orange |
 | Melody Master | [A Dance of Fire and Ice](https://cedb.me/game/22177e06-2002-488a-8c90-fe3ff3849647) | Yellow |
-| \<TBD\> | [Aero Chimera](https://cedb.me/game/e8c65a28-69ff-46bf-8c4f-53122b837a7f) \* | Orange/Yellow |
+| Chimera Saviour | [Aero Chimera](https://cedb.me/game/e8c65a28-69ff-46bf-8c4f-53122b837a7f) \* | Orange/Yellow |
 | Miracle Merchant | [AMPANIC](https://cedb.me/game/e175a23e-7ed7-4ba9-a7c7-705cffbe6973) | Orange |
 | Angry Nerd | [Angry Video Game Nerd Adventures](https://cedb.me/game/2ede7bcf-66b2-4531-b396-c351f063e4ba) | Orange |
 | Lord of the Nerds | [Angry Video Game Nerd I & II Deluxe](https://cedb.me/game/a2fd702d-8896-4e0e-88e6-84104898ff8f) | Yellow |
@@ -219,7 +219,7 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | Type Z | [Crimzon Clover World EXplosion](https://cedb.me/game/197d8bb9-8fb5-4015-b32a-4cecec7a3c42) | Yellow |
 | Type Z | [Crimzon Clover WORLD IGNITION](https://cedb.me/game/cf18fbe3-95bd-4252-bf3c-2f8938f9b597) | Yellow |
 | Dancing Queen | [Crypt of the NecroDancer](https://cedb.me/game/222dbb63-3e42-4bd8-9528-216dd1f82ffb) \* | Black/White |
-| \<TBD\> | [Dead](https://cedb.me/game/1914f149-5eeb-4671-9874-4b907692c68b) \* | Orange/Yellow |
+| Universe Ender | [Dead](https://cedb.me/game/1914f149-5eeb-4671-9874-4b907692c68b) \* | Orange/Yellow |
 | Reaper for Hire | [DEADBOLT](https://cedb.me/game/2d159713-6aa9-4a8c-a0af-45db7a020f93) \* | Orange |
 | Dungeon Master | [Deathless Dungeon](https://cedb.me/game/43dc8349-6d7e-452e-9d07-879573c6bbcb) | Yellow |
 | True Tyrant | [Deathsmiles](https://cedb.me/game/a774fef0-fb99-4f11-8cc5-ac39c9591220) | Yellow |
@@ -249,19 +249,19 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | Icebreaker | [How I Learned to Skate](https://cedb.me/game/8a6f7a68-c2f2-4df9-b798-a854dff09996) | Yellow |
 | DEIFIED | [HYPER DEMON](https://cedb.me/game/a5a57dd8-8dc5-4f83-8438-801321969d41) | Black |
 | Hyperboloid Prodigy | [HyperRogue](https://cedb.me/game/0783e71a-eade-4803-a961-87ae7e277978) | Yellow |
-| \<TBD\> | [I Wanna Maker](https://cedb.me/game/56d0314e-a40a-4024-98d0-e05bb742ee6a) \* | Orange |
+| The Kid | [I Wanna Maker](https://cedb.me/game/56d0314e-a40a-4024-98d0-e05bb742ee6a) \* | Orange |
 | Final Form | [Jamestown](https://cedb.me/game/6c11d221-db46-443f-b1d1-84e351b95b5f) | Yellow |
 | Jump King | [Jump King](https://cedb.me/game/4217e27f-a6c9-4389-b219-8711a25b0886) | Yellow |
-| The Harbringer | [Jupiter Hell](https://cedb.me/game/ee810c8f-d5c8-4a4b-9200-b89ea4a83901) | Yellow |
+| The Harbinger | [Jupiter Hell](https://cedb.me/game/ee810c8f-d5c8-4a4b-9200-b89ea4a83901) | Yellow |
 | Kensei | [Katana ZERO](https://cedb.me/game/1d41d4eb-b72f-42cf-a02c-e356edb5442e) | Yellow |
 | Empress of Enbu | [Koihime Enbu RyoRaiRai](https://cedb.me/game/e41bbd12-aecc-4ce4-96d8-2cafdd92abeb) | Yellow |
 | Aimbot | [KovaaK's](https://cedb.me/game/081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20) | Orange |
 | Movement Perfectionist | [Kreedz Climbing](https://cedb.me/game/37e2dea6-b6ef-4799-86b0-a3906c17eb85) | White |
-| \<TBD\> | [Like Dreamer](https://cedb.me/game/dac3414d-7f7f-4903-a33b-eb6a13ffd032) \* | Orange |
+| Chaotic Dreamer | [Like Dreamer](https://cedb.me/game/dac3414d-7f7f-4903-a33b-eb6a13ffd032) \* | Orange |
 | Bitcrusher | [Lost Location Custom Night](https://cedb.me/game/d72d68b3-aca0-4d2c-9a5b-ac5dbeb9bf5a) | Yellow |
 | Lovesick | [LOVE 3](https://cedb.me/game/d3b7e30c-cbe5-4404-8013-d79ef7b624ff) | Orange |
 | Robot Master | [Mega Man: Powered Up](https://cedb.me/game/82476c60-d2f5-4a2f-844a-bdbb023d9124) | Yellow |
-| Fabled Savior | [MineRalph](https://cedb.me/game/b7c0b762-b9f2-43bd-9cd7-d45d3fbdf374) | Yellow |
+| Mineralized | [MineRalph](https://cedb.me/game/b7c0b762-b9f2-43bd-9cd7-d45d3fbdf374) | Yellow |
 | Custodian of the Sea | [Minesweeper Plus](https://cedb.me/game/dcfa3b2d-3a32-405a-a6a8-fe4331647a0d) | Yellow |
 | Sleepwalker | [Muse Dash](https://cedb.me/game/6b161c1c-20f1-4e47-a951-d6cb48c7398a) | Black |
 | Koujuu Queen | [Mushihimesama](https://cedb.me/game/5c38966c-a509-46ec-b09a-8289bb8f655c) \* | Yellow/Black |
@@ -272,7 +272,7 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | Nex Humanus | [Nex Machina](https://cedb.me/game/7c27ea8d-ad3c-4a61-888b-6fe8519a0e2a) | Orange |
 | Master Ninja | [NINJA GAIDEN Σ](https://cedb.me/game/f722baf5-4c1a-4fa3-9482-5ce6db203c73) | Orange |
 | Void Vanquisher | [NOISZ](https://cedb.me/game/39f6d210-1320-49ca-8038-964cc4fe4ad8) | Black |
-| \<TBD\> | [Nuclear Throne](https://cedb.me/game/560f90ca-7cc0-421e-8082-41cd3e178827) \* | Orange |
+| Ultra Mutant | [Nuclear Throne](https://cedb.me/game/560f90ca-7cc0-421e-8082-41cd3e178827) \* | Orange |
 | Catfisher | [Nyaruru Fishy Fight](https://cedb.me/game/a088700a-9de9-4e92-9ecd-b2ecb9df66c9) | Orange |
 | Spirographic Designer | [OCO](https://cedb.me/game/3e10efcb-68a9-4160-b478-be92c637de7d) | Orange |
 | Eight-Faced Rogue | [Octahedron: Transfixed Edition](https://cedb.me/game/4d09b04c-33f5-4c96-8a5d-a7789af95758) | Yellow |
@@ -320,7 +320,7 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | Super Track Master | [TrackMania Turbo](https://cedb.me/game/56b11b90-aa75-41b6-8378-ef243d0e865b) | White |
 | Super Soldier | [Trepang2](https://cedb.me/game/f61954cd-1d07-4af4-b8cc-3db6a22f3b09) | Yellow |
 | The Phoenix | [Trials Evolution](https://cedb.me/game/c65c5160-1eeb-4ffe-bf59-891e4eb68579) | Yellow |
-| Berserker (TBC) | [Trials Frontier™](https://cedb.me/game/20131ea1-ec6f-42aa-90c7-a29a7c2224ff) \* | Orange |
+| Wasteland Rider | [Trials Frontier™](https://cedb.me/game/20131ea1-ec6f-42aa-90c7-a29a7c2224ff) \* | Orange |
 | Pit Viper | [Trials Fusion™](https://cedb.me/game/b94450d9-99a1-4139-abca-8cbb86493535) \* | Yellow/Black |
 | Titan on Two Wheels | [Trials® Rising](https://cedb.me/game/1e9a0bcc-4211-4ec4-8e93-6cc275dab6db) | White |
 | The First Observer | [vivid/stasis](https://cedb.me/game/493bdf6a-3596-4f16-ac67-de8372682370) | Black |
