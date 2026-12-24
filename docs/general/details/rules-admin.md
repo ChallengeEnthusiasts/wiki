@@ -7,13 +7,9 @@ This page sets out the rules for the use of both the CE Website and CE Discord s
 
 [[toc]]
 
-----
-  
-# CE Website
+## Rules - CE Website
 
 The use of the CE Website is predicated on adherence to the rules as set out below.
-
-## Rules - CE Website
 
 1. [Objectives](/general/details/objectives) registered with the CE Website on a user's profile need to have been legitimately obtained (i.e. not earned through use of cheats, external programs, through another user playing on your account, etc.).  
 
@@ -40,15 +36,11 @@ The process to have this flag applied is involved, and should be considered a pe
 
 Profiles with this flag applied will not appear on leaderboards, and their individual game completions will not appear on game pages.
 
-----
-
-# CE Discord
+## Rules - CE Discord
 
 The use of the CE Discord is predicated on good faith engagement with other community members, and adherence to the rules as set out below.
 
 Throughout the sections below we use ```'the community'``` to refer to those interacting with CE through the Discord server (```CE Discord``` or ```the server```).
-
-## Rules - CE Discord
 
 1) No racism, sexism, homophobia, transphobia, or other similar forms of discriminatory behaviour.  
 We accept **any** person who seeks out challenging gaming content, subject to adherence to our rules and principles, and hateful or derogatory comments that would make others feel unwelcome are not accepted within the community.
@@ -117,35 +109,41 @@ Separate to the rules that apply to the use of the CE Discord server, as set out
    Subject to the above guiding principles and rules being maintained, there should always be an avenue to reconciliation and reinstatement into the community.  
    Banned users seeking reinstatement should DM one of the admins.
 
-# Rule 0 / R0
+## Rule 0 / R0
 
 'Rule 0' is a process that can be summarised as 'an exceptions-based override of the standard CE guidelines documented in this wiki, subject to enough consensus that would warrant an exception'.
 
 In the context of objective types, the R0 process relates to seeking a re-categorisation of an objective from its guidelines-based categorisation.  
 This may be from 'CO to SO', 'PO to CO' etc.
 
-The process by which this would be undertaken is as follows:
-- A member of A Rank or higher must ask a [QA Team](/general/staff#quality-assurance-staff-qa) member to create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
-  - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present.
-  - Once created, the Admins and the QA Team will be tagged into the thread.
-- A list of members eligible to vote will be established. An eligible member is one who:
-  - is C Rank or higher; **AND**
-  - has >0 points in the game **OR** has meaningfully explored/engaged with the content of the game (i.e. not just watched someone play the game); **AND**
-  - has been in the server for at least 6 months prior to the creation of the override thread.
-- Once eligible voting members are identified, a poll will be conducted by one of the Admins via DMs.
-  - Each person is permitted to submit only one vote. In addition to the vote on the binary outcome, additional commentary may be provided as part of the voting process.
-  - The answer and rationale of each person will be shared with the other Admins, and/or the QA Team if deemed relevant, for verification.
+The use of Rule 0 may also apply to other CE features or processes, including game removals/additions, application of the unranked game designation, etc.
 
-Once the poll has concluded, the override may take place if:
-- the poll receives a supermajority (75%+) of support in favour of the override; **AND**
-- at least half of the QA Team at the time of the vote agree; **AND**
-- at least one Admin agrees.
+### R0 process
+
+The process by which this would be undertaken is as follows:
+1. A member of A Rank or higher must ask a [QA Team](/general/staff#quality-assurance-staff-qa) member to create an override thread in ```#recommendations```. This provides the QA Team a chance to assess the argument/rationale brought forward prior to commencing the process.
+    - This does not require the QA Team member to agree with the proposal, necessarily; this step aims to ensure a cohesive and well-articulated rationale is present to initiate the process.
+    - Once created, the Admins and the QA Team will be tagged into the thread.
+2. The QA Team will be asked to vote, with responses required within 3 days.
+    - If at least 50% of the QA Team at the time of the vote agree to the proposal, the next step will be initiated.
+3. A list of members eligible to vote will be established.  
+An eligible member is one who:
+    - is C Rank or higher; **AND**
+    - has >0 points in the game **OR** has meaningfully explored/engaged with the content of the game (i.e. not just watched someone play the game); **AND**
+    - has been in the server for at least 6 months prior to the creation of the override thread, and has been reasonably active in discussion outside of the topic for change; **AND**
+    - has earned points on the site within the last 12 months.
+4. Eligible voting members will be asked to complete a Google Form, prepared by the Admin team.
+    - The form will include a 'yes' and 'no' option, and an optional free-form comment box for additional commentary as desired.
+    - The answer and rationale of each person will be shared with the other Admins, and/or the QA Team if deemed relevant, for verification.
+    - If the <u>voting results in a <b>supermajority (75%+)</b></u> in support of the override, the next step will be initiated.
+5. The Admin team will hold a final vote, giving due consideration to the arguments raised, any broader community sentiment and reactions, and potential impacts on the system more broadly.
+    - If at least 33% of the Admin team agree, then the override will be successful.
 
 Any game impacted by a Rule 0 override will be noted as an exception, and cannot be used as a reference or justification for any other game or objective on the site.
 
 Any other such changes would need to follow the same process, on their own specific merits.
 
-## Successful override
+### Successful override
 
 Should the outcome be in favour of an override being applied, the following will be actioned:
 
@@ -156,6 +154,6 @@ Should the outcome be in favour of an override being applied, the following will
 
 The outcome may not be challenged again, absent extenuating circumstances (e.g. a material game update), for one year after the closing of the thread.
 
-## Unsuccessful override
+### Unsuccessful override
 
 The same override may not be polled again for one year after the closing of the previous thread.
