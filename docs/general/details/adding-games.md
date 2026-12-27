@@ -65,8 +65,6 @@ Include the [tier](/general/details/points-tiers#tiers), [category](/general/det
 ### Games that WILL be rejected
 Regardless of difficulty, we don't allow these games:
 - Asset spams (definition up to the staff)
-- Ludicrously expensive games (>200 USD on base game alone, for example, or if thousands of pricey DLCs)
-- Delisted games (exceptions made if keys are easily available)
 - Games with terrible performance (frequent crashes for everyone)
 - Direct duplicates (unless replacing delisted games)
 - Games existing outside of the paradigm of what's accepted by the categories (puzzles, PvP games, idlers, etc.)
@@ -78,6 +76,9 @@ Regardless of difficulty, we don't allow these games:
   - As examples, this may take the form of a gamified sit up exercise game, a punching bag strength testing game, or a Rubik's cube game that connects to a smart cube. In all instances, the game acts as a 'wrapper' for the external activity, rather than inherently being a "video game" in and of itself.
 
 Games on Early Access are subject to some scrutiny. It'd be better if **their core gameplay loop is finished or abandoned**, otherwise they may be left on hold.
+
+Games that are ludicrously expensive, or delisted, **may** be added.  
+However, if these games house a significant number of points such that they create problems for [leaderboard competitiveness](/general/details/other-considerations#leaderboard-competitiveness), they may be designated as ['unranked' games](/general/details/other-considerations#unranked-games). 
 
 Games that have online-only content are allowed too, but your points are not guaranteed to stay if they're taken down.
 
