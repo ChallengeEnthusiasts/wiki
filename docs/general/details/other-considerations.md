@@ -190,7 +190,7 @@ Beyond specialised devices (as with maimai), examples of circumstances where the
 | Restricted distribution | A game only made available to a select group, such as backers of a crowdfunding campaign or participants in a closed test. |
 | Unreasonably expensive | A game that costs ridiculous amounts; this may be via a pay-per-play mechanic (e.g. at arcades), many pricey DLCs, or a single exorbitant fee. |
 
-This is not an exhaustive list, and meeting one of these descriptions does not automatically result in a game being unranked. Each case is considered on its merits, taking into account:
+This is not an exhaustive list, and meeting one of the above descriptions does not automatically result in a game being marked as unranked. Each case will be considered on its merits, taking into account:
 - how restricted access to the game is
 - whether there are alternative high-value games available, reducing a user's "need" to complete the specific game to place on a leaderboard
   - for example, [Cloudberry Kingdom](https://cedb.me/game/95dc81da-a00b-48f0-9d44-a6298fd22d4d) is delisted, with limited Steam keys remaining, but the Platformer category has many alternative high-valued games.
