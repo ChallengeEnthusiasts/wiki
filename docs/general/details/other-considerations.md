@@ -140,3 +140,60 @@ This may arise in the form of:
 - Reaching the top "x" ranks, or top "y%" of scores on an in-game leaderboard.
 - Challenges where the developer commits to adjusting the difficulty over time.
 - Defeating someone with a particular rank, or a certain number of opponents, in a PvP setting.
+
+## Leaderboard competitiveness
+
+### Background
+At its core, CE aims to be a catalogue of challenging feats within video games, as presented by the games' developers (see: [DIRE framework](/general/details/dire)).
+
+The various leaderboards are an overlay to that core purpose, potentially providing incentives for users to stretch their capabilities, and/or to try gaming challenges that might otherwise not be in their wheelhouse.
+
+That said, CE's leaderboards are only meaningful if users have a (broadly) comparable opportunity to complete feats that will place them on the various available leaderboards.
+
+Not every user will own every game, nor be able to complete every challenge. There are, however, some games where the *ability to attempt them at all* is restricted by factors largely outside of a user's control.  
+Where such a game offers a significant number of points, it can create:
+- an unfair **advantage** for those able to play it
+- an unfair **disadvantage** for those unable to do so
+
+### 'Unranked' games
+To address this, a game may be designated as **unranked**.
+
+An unranked game is one where:
+- the game may appear on a user's profile
+- its objectives may be earned
+- its objectives may have point values assigned to them
+- <b>points earned from those objectives <u>do not</u> contribute</b> to a user's total points, nor to points-based leaderboards (e.g. the [CE Rating (CR)](/general/details/ce-rating) leaderboard)
+
+::: info For example
+[maimai DX](https://cedb.me/game/33fd7cc2-3f6e-4c38-8470-eab88b955df2) is a rhythm game that requires the use of a specialised device, found only in select game centres/arcade facilities in certain parts of the world. 
+
+A user with access to one of these locations could earn a high number of points that other users may have no realistic means of earning. As a result, maimai is designated as unranked.
+
+![you spin me right round](/pages/unranked_maimai.png)
+
+At the time of writing, it is the only game on CE with this designation. There are six uncleared/unvalued objectives for the game that are anticipated to significantly increase the game's value.
+:::
+
+### What games might be unranked?
+
+The key question is whether the points on offer create a leaderboard (dis)advantage that stems from **access**, rather than from a user's skill or dedication.
+
+Beyond specialised devices (as with maimai), examples of circumstances where the designation *may* be considered include:
+
+| Situation | Description |
+| :----------- | :------ |
+| Specialised or prohibitively expensive hardware | A game that can only be played with a bespoke controller or peripheral that had a limited production run. |
+| Geographic restrictions | A game that is region-locked, or only officially available in certain countries. |
+| Discontinued availability | A delisted game, where existing owners retain access but new players have no reasonable means of obtaining it. |
+| Discontinued platforms or services | A challenge that relies on hardware, a storefront, or online services that are no longer available to new players. |
+| Limited-time availability | A game, mode, or challenge that could only be played during a specific event or period. |
+| Restricted distribution | A game only made available to a select group, such as backers of a crowdfunding campaign or participants in a closed test. |
+
+This is not an exhaustive list, and meeting one of these descriptions does not automatically result in a game being unranked. Each case is considered on its merits, taking into account:
+- how restricted access to the game is
+- whether there are alternative high-value games available, reducing a user's "need" to complete the specific game to place on a leaderboard
+  - for example, [Cloudberry Kingdom](https://cedb.me/game/95dc81da-a00b-48f0-9d44-a6298fd22d4d) is delisted, with limited Steam keys remaining, but the Platformer category has many alternative high-valued games.
+- the scale of the potential leaderboard impact
+  - a 5-point game will not have the unranked tag applied; a game offering a thousand points will be of more concern.
+
+The designation is also separate from the eligibility of a game to be listed on CE in the first place; the usual [Game Additions](/general/details/adding-games) requirements still apply.

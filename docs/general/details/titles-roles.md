@@ -257,7 +257,7 @@ Games listed with an asterisk (```*```) are impacted by Secondary Objectives/SOs
 | Empress of Enbu | [Koihime Enbu RyoRaiRai](https://cedb.me/game/e41bbd12-aecc-4ce4-96d8-2cafdd92abeb) | Yellow |
 | Aimbot | [KovaaK's](https://cedb.me/game/081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20) | Orange |
 | Movement Perfectionist | [Kreedz Climbing](https://cedb.me/game/37e2dea6-b6ef-4799-86b0-a3906c17eb85) | White |
-| Chaotic Dreamer | [Like Dreamer](https://cedb.me/game/dac3414d-7f7f-4903-a33b-eb6a13ffd032) \* | Orange |
+| Bullet Streamer | [Like Dreamer](https://cedb.me/game/dac3414d-7f7f-4903-a33b-eb6a13ffd032) \* | Orange |
 | Bitcrusher | [Lost Location Custom Night](https://cedb.me/game/d72d68b3-aca0-4d2c-9a5b-ac5dbeb9bf5a) | Yellow |
 | Lovesick | [LOVE 3](https://cedb.me/game/d3b7e30c-cbe5-4404-8013-d79ef7b624ff) | Orange |
 | Robot Master | [Mega Man: Powered Up](https://cedb.me/game/82476c60-d2f5-4a2f-844a-bdbb023d9124) | Yellow |
