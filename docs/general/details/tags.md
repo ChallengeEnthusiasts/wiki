@@ -91,6 +91,7 @@ The current list of supported genres, and a brief description, are detailed belo
 | Category | Info Tag | Description |
 | :-- | :-- | :-- |
 | Game Info | Free | The game can be completed without spending any money. |
+| Game Info | Mobile Supported | The game can be progressed with a mobile phone version and there's content and has content & balance parity with the original version (or is a mobile exclusive). |
 | Game Info | Not English Supported | The game does not natively support the English language. The tag would apply even if mods enable English support. |
 | Game Info | Requires Co-op | Completion requires or strongly implies the assistance of another player. |
 | Game Info | VR Required | The game, or an objective from the game, *requires* VR to obtain. |
